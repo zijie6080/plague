@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|rpn-site",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-11-29T10:47:57.167Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-site"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · press releases unreachable (314 attempts)",
+   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 314 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-11-29T10:47:34.653Z",
+  "active": true
+ },
+ {
   "id": "source_down|irkobl",
   "rule": "source_down",
   "severity": "info",
@@ -18,7 +40,7 @@
    "zh": "HTTP 403"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-11-29T10:37:34.756Z",
+  "lastSeen": "2026-11-29T10:47:34.653Z",
   "active": true
  },
  {
@@ -43,7 +65,7 @@
    "zh": "有现货商品 16 款（72 小时峰值 18 款）；可购量 24（峰值 1317）。"
   },
   "firstSeen": "2026-10-08T08:46:10.687Z",
-  "lastSeen": "2026-11-29T10:37:34.756Z",
+  "lastSeen": "2026-11-29T10:47:34.653Z",
   "active": true
  },
  {
@@ -68,7 +90,7 @@
    "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 63（峰值 202）。"
   },
   "firstSeen": "2026-10-08T02:25:39.889Z",
-  "lastSeen": "2026-11-29T10:37:34.756Z",
+  "lastSeen": "2026-11-29T10:47:34.653Z",
   "active": true
  },
  {
@@ -93,7 +115,7 @@
    "zh": "有现货商品 6 款（72 小时峰值 6 款）；可购量 44（峰值 824）。"
   },
   "firstSeen": "2026-10-14T16:39:22.601Z",
-  "lastSeen": "2026-11-29T10:37:34.756Z",
+  "lastSeen": "2026-11-29T10:47:34.653Z",
   "active": true
  },
  {
@@ -118,7 +140,7 @@
    "zh": "有现货商品 21 款（72 小时峰值 21 款）；可购量 459（峰值 2559）。"
   },
   "firstSeen": "2026-10-09T06:58:44.680Z",
-  "lastSeen": "2026-11-29T10:37:34.756Z",
+  "lastSeen": "2026-11-29T10:47:34.653Z",
   "active": true
  },
  {
@@ -143,7 +165,7 @@
    "zh": "有现货商品 1 款（72 小时峰值 1 款）；可购量 1（峰值 267）。"
   },
   "firstSeen": "2026-10-08T02:25:39.889Z",
-  "lastSeen": "2026-11-29T10:37:34.756Z",
+  "lastSeen": "2026-11-29T10:47:34.653Z",
   "active": true
  },
  {
@@ -168,29 +190,7 @@
    "zh": "有现货商品 11 款（72 小时峰值 11 款）；可购量 823（峰值 3139）。"
   },
   "firstSeen": "2026-10-14T04:06:03.385Z",
-  "lastSeen": "2026-11-29T10:37:34.756Z",
-  "active": true
- },
- {
-  "id": "source_down|rpn-site",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-11-29T06:46:44.335Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-site"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · press releases unreachable (313 attempts)",
-   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 313 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-11-29T10:37:34.756Z",
+  "lastSeen": "2026-11-29T10:47:34.653Z",
   "active": true
  },
  {
@@ -216,7 +216,7 @@
    "Профилактика гриппа и ОРВИ у беременных 29.11.26"
   ],
   "firstSeen": "2026-11-29T01:26:21.414Z",
-  "lastSeen": "2026-11-29T10:37:34.756Z",
+  "lastSeen": "2026-11-29T10:47:34.653Z",
   "active": true
  },
  {
