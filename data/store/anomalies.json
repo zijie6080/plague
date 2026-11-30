@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|irkobl",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-11-30T18:24:04.568Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "irkobl"
+  },
+  "title": {
+   "en": "Irkutsk Oblast Ministry of Health unreachable (322 attempts)",
+   "zh": "伊尔库茨克州卫生部无法访问（连续 322 次）"
+  },
+  "detail": {
+   "en": "HTTP 403",
+   "zh": "HTTP 403"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-11-30T18:24:00.873Z",
+  "active": true
+ },
+ {
   "id": "stock|amoxiclav|shelekhov",
   "rule": "availability_drop",
   "severity": "watch",
@@ -21,7 +43,7 @@
    "zh": "有现货商品 16 款（72 小时峰值 16 款）；可购量 358（峰值 1591）。"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-11-30T18:14:00.369Z",
+  "lastSeen": "2026-11-30T18:24:00.873Z",
   "active": true
  },
  {
@@ -46,7 +68,7 @@
    "zh": "有现货商品 5 款（72 小时峰值 5 款）；可购量 40（峰值 217）。"
   },
   "firstSeen": "2026-10-08T21:27:39.700Z",
-  "lastSeen": "2026-11-30T18:14:00.369Z",
+  "lastSeen": "2026-11-30T18:24:00.873Z",
   "active": true
  },
  {
@@ -68,29 +90,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-11-30T18:14:00.369Z",
-  "active": true
- },
- {
-  "id": "source_down|irkobl",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-11-30T14:23:12.924Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "irkobl"
-  },
-  "title": {
-   "en": "Irkutsk Oblast Ministry of Health unreachable (321 attempts)",
-   "zh": "伊尔库茨克州卫生部无法访问（连续 321 次）"
-  },
-  "detail": {
-   "en": "HTTP 403",
-   "zh": "HTTP 403"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-11-30T18:14:00.369Z",
+  "lastSeen": "2026-11-30T18:24:00.873Z",
   "active": true
  },
  {
@@ -114,7 +114,7 @@
    "zh": "“…инимальные количества возбудителя и рассчитан на выполнение 50 исследований . Время проведения анализа прево……”（机器提取，尚未计入顶部数字）"
   },
   "firstSeen": "2026-11-30T11:23:07.484Z",
-  "lastSeen": "2026-11-30T18:14:00.369Z",
+  "lastSeen": "2026-11-30T18:24:00.873Z",
   "active": true
  },
  {
@@ -265,7 +265,7 @@
    "Топ-5 правил гигиены при общении с домашними животными 30.11.26"
   ],
   "firstSeen": "2026-11-30T06:12:19.827Z",
-  "lastSeen": "2026-11-30T18:14:00.369Z",
+  "lastSeen": "2026-11-30T18:24:00.873Z",
   "active": true
  },
  {
@@ -291,7 +291,7 @@
    "Об эпидемиологической ситуации по заболеваемости острыми респираторными вирусными инфекциями и гриппом в Иркутской области 30.11.26"
   ],
   "firstSeen": "2026-11-30T05:12:19.996Z",
-  "lastSeen": "2026-11-30T18:14:00.369Z",
+  "lastSeen": "2026-11-30T18:24:00.873Z",
   "active": true
  },
  {
@@ -366,7 +366,7 @@
    "Профилактика гриппа и ОРВИ у беременных 29.11.26"
   ],
   "firstSeen": "2026-11-29T01:26:21.414Z",
-  "lastSeen": "2026-11-30T18:14:00.369Z",
+  "lastSeen": "2026-11-30T18:24:00.873Z",
   "active": true
  },
  {
