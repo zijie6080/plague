@@ -782,6 +782,14 @@
  "rpn-site": {
   "runs": [
    {
+    "t": "2026-12-01T19:28:35.142Z",
+    "ok": false,
+    "ms": 10495,
+    "n": 0,
+    "fresh": 0,
+    "status": 0
+   },
+   {
     "t": "2026-12-01T15:27:46.295Z",
     "ok": false,
     "ms": 10493,
@@ -1540,22 +1548,14 @@
     "n": 0,
     "fresh": 0,
     "status": 0
-   },
-   {
-    "t": "2026-11-15T13:58:22.457Z",
-    "ok": false,
-    "ms": 10495,
-    "n": 0,
-    "fresh": 0,
-    "status": 0
    }
   ],
-  "lastRun": "2026-12-01T15:27:46.295Z",
+  "lastRun": "2026-12-01T19:28:35.142Z",
   "lastStatus": 0,
-  "lastMs": 10493,
+  "lastMs": 10495,
   "lastError": "UND_ERR_CONNECT_TIMEOUT",
   "idle": false,
-  "consecutiveFailures": 327,
+  "consecutiveFailures": 328,
   "lastItems": 0
  },
  "rpn-38": {
