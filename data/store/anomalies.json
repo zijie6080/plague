@@ -1,5 +1,255 @@
 [
  {
+  "id": "stock|doxycycline|belarus",
+  "rule": "availability_drop",
+  "severity": "alert",
+  "t": "2026-12-02T04:02:51.903Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "doxycycline",
+   "city": "belarus"
+  },
+  "value": 0,
+  "baseline": 3,
+  "title": {
+   "en": "Doxycycline: no in-stock listings in Belarus (national)",
+   "zh": "白俄罗斯全国多西环素已无现货在售"
+  },
+  "detail": {
+   "en": "In-stock products 0 vs 72h peak 3; availability count 0 vs peak 9230.",
+   "zh": "有现货商品 0 款（72 小时峰值 3 款）；可购量 0（峰值 9230）。"
+  },
+  "firstSeen": "2026-11-30T20:24:01.202Z",
+  "lastSeen": "2026-12-02T04:00:46.782Z",
+  "active": true
+ },
+ {
+  "id": "stock|ciprofloxacin|belarus",
+  "rule": "availability_drop",
+  "severity": "alert",
+  "t": "2026-12-02T04:02:51.903Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "ciprofloxacin",
+   "city": "belarus"
+  },
+  "value": 0,
+  "baseline": 10,
+  "title": {
+   "en": "Ciprofloxacin: no in-stock listings in Belarus (national)",
+   "zh": "白俄罗斯全国环丙沙星已无现货在售"
+  },
+  "detail": {
+   "en": "In-stock products 0 vs 72h peak 10; availability count 0 vs peak 14371.",
+   "zh": "有现货商品 0 款（72 小时峰值 10 款）；可购量 0（峰值 14371）。"
+  },
+  "firstSeen": "2026-11-30T20:24:01.202Z",
+  "lastSeen": "2026-12-02T04:00:46.782Z",
+  "active": true
+ },
+ {
+  "id": "stock|levofloxacin|belarus",
+  "rule": "availability_drop",
+  "severity": "alert",
+  "t": "2026-12-02T04:02:51.903Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "levofloxacin",
+   "city": "belarus"
+  },
+  "value": 0,
+  "baseline": 4,
+  "title": {
+   "en": "Levofloxacin: no in-stock listings in Belarus (national)",
+   "zh": "白俄罗斯全国左氧氟沙星已无现货在售"
+  },
+  "detail": {
+   "en": "In-stock products 0 vs 72h peak 4; availability count 0 vs peak 5069.",
+   "zh": "有现货商品 0 款（72 小时峰值 4 款）；可购量 0（峰值 5069）。"
+  },
+  "firstSeen": "2026-11-30T20:24:01.202Z",
+  "lastSeen": "2026-12-02T04:00:46.782Z",
+  "active": true
+ },
+ {
+  "id": "stock|gentamicin|belarus",
+  "rule": "availability_drop",
+  "severity": "alert",
+  "t": "2026-12-02T04:02:51.903Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "gentamicin",
+   "city": "belarus"
+  },
+  "value": 0,
+  "baseline": 1,
+  "title": {
+   "en": "Gentamicin: no in-stock listings in Belarus (national)",
+   "zh": "白俄罗斯全国庆大霉素已无现货在售"
+  },
+  "detail": {
+   "en": "In-stock products 0 vs 72h peak 1; availability count 0 vs peak 916.",
+   "zh": "有现货商品 0 款（72 小时峰值 1 款）；可购量 0（峰值 916）。"
+  },
+  "firstSeen": "2026-11-30T20:24:01.202Z",
+  "lastSeen": "2026-12-02T04:00:46.782Z",
+  "active": true
+ },
+ {
+  "id": "stock|azithromycin|belarus",
+  "rule": "availability_drop",
+  "severity": "alert",
+  "t": "2026-12-02T04:02:51.903Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "azithromycin",
+   "city": "belarus"
+  },
+  "value": 0,
+  "baseline": 14,
+  "title": {
+   "en": "Azithromycin: no in-stock listings in Belarus (national)",
+   "zh": "白俄罗斯全国阿奇霉素已无现货在售"
+  },
+  "detail": {
+   "en": "In-stock products 0 vs 72h peak 14; availability count 0 vs peak 27122.",
+   "zh": "有现货商品 0 款（72 小时峰值 14 款）；可购量 0（峰值 27122）。"
+  },
+  "firstSeen": "2026-11-30T20:24:01.202Z",
+  "lastSeen": "2026-12-02T04:00:46.782Z",
+  "active": true
+ },
+ {
+  "id": "stock|amoxiclav|belarus",
+  "rule": "availability_drop",
+  "severity": "alert",
+  "t": "2026-12-02T04:02:51.903Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "amoxiclav",
+   "city": "belarus"
+  },
+  "value": 0,
+  "baseline": 11,
+  "title": {
+   "en": "Amoxicillin/clavulanate: no in-stock listings in Belarus (national)",
+   "zh": "白俄罗斯全国阿莫西林克拉维酸已无现货在售"
+  },
+  "detail": {
+   "en": "In-stock products 0 vs 72h peak 11; availability count 0 vs peak 31511.",
+   "zh": "有现货商品 0 款（72 小时峰值 11 款）；可购量 0（峰值 31511）。"
+  },
+  "firstSeen": "2026-11-30T20:24:01.202Z",
+  "lastSeen": "2026-12-02T04:00:46.782Z",
+  "active": true
+ },
+ {
+  "id": "stock|paracetamol|belarus",
+  "rule": "availability_drop",
+  "severity": "alert",
+  "t": "2026-12-02T04:02:51.903Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "paracetamol",
+   "city": "belarus"
+  },
+  "value": 0,
+  "baseline": 4,
+  "title": {
+   "en": "Paracetamol (control): no in-stock listings in Belarus (national)",
+   "zh": "白俄罗斯全国对乙酰氨基酚（对照）已无现货在售"
+  },
+  "detail": {
+   "en": "In-stock products 0 vs 72h peak 4; availability count 0 vs peak 11297.",
+   "zh": "有现货商品 0 款（72 小时峰值 4 款）；可购量 0（峰值 11297）。"
+  },
+  "firstSeen": "2026-11-30T20:24:01.202Z",
+  "lastSeen": "2026-12-02T04:00:46.782Z",
+  "active": true
+ },
+ {
+  "id": "stock|amoxiclav|shelekhov",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-02T04:02:27.207Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "amoxiclav",
+   "city": "shelekhov"
+  },
+  "value": 16,
+  "baseline": 16,
+  "title": {
+   "en": "Amoxicillin/clavulanate availability down 84% in Shelekhov",
+   "zh": "舍列霍夫阿莫西林克拉维酸可购量下降 84%"
+  },
+  "detail": {
+   "en": "In-stock products 16 vs 72h peak 16; availability count 246 vs peak 1585.",
+   "zh": "有现货商品 16 款（72 小时峰值 16 款）；可购量 246（峰值 1585）。"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-02T04:00:46.782Z",
+  "active": true
+ },
+ {
+  "id": "stock|paracetamol|shelekhov",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-02T04:02:27.207Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "paracetamol",
+   "city": "shelekhov"
+  },
+  "value": 5,
+  "baseline": 5,
+  "title": {
+   "en": "Paracetamol (control) availability down 83% in Shelekhov",
+   "zh": "舍列霍夫对乙酰氨基酚（对照）可购量下降 83%"
+  },
+  "detail": {
+   "en": "In-stock products 5 vs 72h peak 5; availability count 37 vs peak 213.",
+   "zh": "有现货商品 5 款（72 小时峰值 5 款）；可购量 37（峰值 213）。"
+  },
+  "firstSeen": "2026-10-08T21:27:39.700Z",
+  "lastSeen": "2026-12-02T04:00:46.782Z",
+  "active": true
+ },
+ {
+  "id": "stock|paracetamol|moscow",
+  "rule": "availability_drop",
+  "severity": "info",
+  "t": "2026-12-02T04:02:27.207Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "paracetamol",
+   "city": "moscow"
+  },
+  "value": 4,
+  "baseline": 4,
+  "title": {
+   "en": "Paracetamol (control) availability down 86% in Moscow",
+   "zh": "莫斯科对乙酰氨基酚（对照）可购量下降 86%"
+  },
+  "detail": {
+   "en": "In-stock products 4 vs 72h peak 4; availability count 23 vs peak 167.",
+   "zh": "有现货商品 4 款（72 小时峰值 4 款）；可购量 23（峰值 167）。"
+  },
+  "firstSeen": "2026-10-12T01:35:41.188Z",
+  "lastSeen": "2026-12-02T04:00:46.782Z",
+  "active": true
+ },
+ {
   "id": "source_down|rpn-site",
   "rule": "source_down",
   "severity": "info",
@@ -18,7 +268,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-02T03:50:47.340Z",
+  "lastSeen": "2026-12-02T04:00:46.782Z",
   "active": true
  },
  {
@@ -44,7 +294,7 @@
    "Профилактика холодовой травмы 02.12.26"
   ],
   "firstSeen": "2026-12-02T03:20:47.148Z",
-  "lastSeen": "2026-12-02T03:50:47.340Z",
+  "lastSeen": "2026-12-02T04:00:46.782Z",
   "active": true
  },
  {
@@ -66,257 +316,7 @@
    "zh": "HTTP 403"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-02T03:50:47.340Z",
-  "active": true
- },
- {
-  "id": "stock|doxycycline|belarus",
-  "rule": "availability_drop",
-  "severity": "alert",
-  "t": "2026-12-02T01:00:12.580Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "doxycycline",
-   "city": "belarus"
-  },
-  "value": 0,
-  "baseline": 3,
-  "title": {
-   "en": "Doxycycline: no in-stock listings in Belarus (national)",
-   "zh": "白俄罗斯全国多西环素已无现货在售"
-  },
-  "detail": {
-   "en": "In-stock products 0 vs 72h peak 3; availability count 0 vs peak 9230.",
-   "zh": "有现货商品 0 款（72 小时峰值 3 款）；可购量 0（峰值 9230）。"
-  },
-  "firstSeen": "2026-11-30T20:24:01.202Z",
-  "lastSeen": "2026-12-02T03:50:47.340Z",
-  "active": true
- },
- {
-  "id": "stock|ciprofloxacin|belarus",
-  "rule": "availability_drop",
-  "severity": "alert",
-  "t": "2026-12-02T01:00:12.580Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "ciprofloxacin",
-   "city": "belarus"
-  },
-  "value": 0,
-  "baseline": 10,
-  "title": {
-   "en": "Ciprofloxacin: no in-stock listings in Belarus (national)",
-   "zh": "白俄罗斯全国环丙沙星已无现货在售"
-  },
-  "detail": {
-   "en": "In-stock products 0 vs 72h peak 10; availability count 0 vs peak 14371.",
-   "zh": "有现货商品 0 款（72 小时峰值 10 款）；可购量 0（峰值 14371）。"
-  },
-  "firstSeen": "2026-11-30T20:24:01.202Z",
-  "lastSeen": "2026-12-02T03:50:47.340Z",
-  "active": true
- },
- {
-  "id": "stock|levofloxacin|belarus",
-  "rule": "availability_drop",
-  "severity": "alert",
-  "t": "2026-12-02T01:00:12.580Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "levofloxacin",
-   "city": "belarus"
-  },
-  "value": 0,
-  "baseline": 4,
-  "title": {
-   "en": "Levofloxacin: no in-stock listings in Belarus (national)",
-   "zh": "白俄罗斯全国左氧氟沙星已无现货在售"
-  },
-  "detail": {
-   "en": "In-stock products 0 vs 72h peak 4; availability count 0 vs peak 5069.",
-   "zh": "有现货商品 0 款（72 小时峰值 4 款）；可购量 0（峰值 5069）。"
-  },
-  "firstSeen": "2026-11-30T20:24:01.202Z",
-  "lastSeen": "2026-12-02T03:50:47.340Z",
-  "active": true
- },
- {
-  "id": "stock|gentamicin|belarus",
-  "rule": "availability_drop",
-  "severity": "alert",
-  "t": "2026-12-02T01:00:12.580Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "gentamicin",
-   "city": "belarus"
-  },
-  "value": 0,
-  "baseline": 1,
-  "title": {
-   "en": "Gentamicin: no in-stock listings in Belarus (national)",
-   "zh": "白俄罗斯全国庆大霉素已无现货在售"
-  },
-  "detail": {
-   "en": "In-stock products 0 vs 72h peak 1; availability count 0 vs peak 916.",
-   "zh": "有现货商品 0 款（72 小时峰值 1 款）；可购量 0（峰值 916）。"
-  },
-  "firstSeen": "2026-11-30T20:24:01.202Z",
-  "lastSeen": "2026-12-02T03:50:47.340Z",
-  "active": true
- },
- {
-  "id": "stock|azithromycin|belarus",
-  "rule": "availability_drop",
-  "severity": "alert",
-  "t": "2026-12-02T01:00:12.580Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "azithromycin",
-   "city": "belarus"
-  },
-  "value": 0,
-  "baseline": 14,
-  "title": {
-   "en": "Azithromycin: no in-stock listings in Belarus (national)",
-   "zh": "白俄罗斯全国阿奇霉素已无现货在售"
-  },
-  "detail": {
-   "en": "In-stock products 0 vs 72h peak 14; availability count 0 vs peak 27122.",
-   "zh": "有现货商品 0 款（72 小时峰值 14 款）；可购量 0（峰值 27122）。"
-  },
-  "firstSeen": "2026-11-30T20:24:01.202Z",
-  "lastSeen": "2026-12-02T03:50:47.340Z",
-  "active": true
- },
- {
-  "id": "stock|amoxiclav|belarus",
-  "rule": "availability_drop",
-  "severity": "alert",
-  "t": "2026-12-02T01:00:12.580Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "amoxiclav",
-   "city": "belarus"
-  },
-  "value": 0,
-  "baseline": 11,
-  "title": {
-   "en": "Amoxicillin/clavulanate: no in-stock listings in Belarus (national)",
-   "zh": "白俄罗斯全国阿莫西林克拉维酸已无现货在售"
-  },
-  "detail": {
-   "en": "In-stock products 0 vs 72h peak 11; availability count 0 vs peak 31511.",
-   "zh": "有现货商品 0 款（72 小时峰值 11 款）；可购量 0（峰值 31511）。"
-  },
-  "firstSeen": "2026-11-30T20:24:01.202Z",
-  "lastSeen": "2026-12-02T03:50:47.340Z",
-  "active": true
- },
- {
-  "id": "stock|paracetamol|belarus",
-  "rule": "availability_drop",
-  "severity": "alert",
-  "t": "2026-12-02T01:00:12.580Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "paracetamol",
-   "city": "belarus"
-  },
-  "value": 0,
-  "baseline": 4,
-  "title": {
-   "en": "Paracetamol (control): no in-stock listings in Belarus (national)",
-   "zh": "白俄罗斯全国对乙酰氨基酚（对照）已无现货在售"
-  },
-  "detail": {
-   "en": "In-stock products 0 vs 72h peak 4; availability count 0 vs peak 11297.",
-   "zh": "有现货商品 0 款（72 小时峰值 4 款）；可购量 0（峰值 11297）。"
-  },
-  "firstSeen": "2026-11-30T20:24:01.202Z",
-  "lastSeen": "2026-12-02T03:50:47.340Z",
-  "active": true
- },
- {
-  "id": "stock|amoxiclav|shelekhov",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-02T00:59:48.461Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "amoxiclav",
-   "city": "shelekhov"
-  },
-  "value": 16,
-  "baseline": 16,
-  "title": {
-   "en": "Amoxicillin/clavulanate availability down 84% in Shelekhov",
-   "zh": "舍列霍夫阿莫西林克拉维酸可购量下降 84%"
-  },
-  "detail": {
-   "en": "In-stock products 16 vs 72h peak 16; availability count 246 vs peak 1585.",
-   "zh": "有现货商品 16 款（72 小时峰值 16 款）；可购量 246（峰值 1585）。"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-02T03:50:47.340Z",
-  "active": true
- },
- {
-  "id": "stock|paracetamol|shelekhov",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-02T00:59:48.461Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "paracetamol",
-   "city": "shelekhov"
-  },
-  "value": 5,
-  "baseline": 5,
-  "title": {
-   "en": "Paracetamol (control) availability down 83% in Shelekhov",
-   "zh": "舍列霍夫对乙酰氨基酚（对照）可购量下降 83%"
-  },
-  "detail": {
-   "en": "In-stock products 5 vs 72h peak 5; availability count 37 vs peak 213.",
-   "zh": "有现货商品 5 款（72 小时峰值 5 款）；可购量 37（峰值 213）。"
-  },
-  "firstSeen": "2026-10-08T21:27:39.700Z",
-  "lastSeen": "2026-12-02T03:50:47.340Z",
-  "active": true
- },
- {
-  "id": "stock|paracetamol|moscow",
-  "rule": "availability_drop",
-  "severity": "info",
-  "t": "2026-12-02T00:59:48.461Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "paracetamol",
-   "city": "moscow"
-  },
-  "value": 4,
-  "baseline": 4,
-  "title": {
-   "en": "Paracetamol (control) availability down 86% in Moscow",
-   "zh": "莫斯科对乙酰氨基酚（对照）可购量下降 86%"
-  },
-  "detail": {
-   "en": "In-stock products 4 vs 72h peak 4; availability count 23 vs peak 167.",
-   "zh": "有现货商品 4 款（72 小时峰值 4 款）；可购量 23（峰值 167）。"
-  },
-  "firstSeen": "2026-10-12T01:35:41.188Z",
-  "lastSeen": "2026-12-02T03:50:47.340Z",
+  "lastSeen": "2026-12-02T04:00:46.782Z",
   "active": true
  },
  {
@@ -367,7 +367,7 @@
    "1 декабря – Всемирный день борьбы со СПИДом 01.12.26"
   ],
   "firstSeen": "2026-12-01T09:06:29.176Z",
-  "lastSeen": "2026-12-02T03:50:47.340Z",
+  "lastSeen": "2026-12-02T04:00:46.782Z",
   "active": true
  },
  {
@@ -391,7 +391,7 @@
    "zh": "“…инимальные количества возбудителя и рассчитан на выполнение 50 исследований . Время проведения анализа прево……”（机器提取，尚未计入顶部数字）"
   },
   "firstSeen": "2026-11-30T11:23:07.484Z",
-  "lastSeen": "2026-12-02T03:50:47.340Z",
+  "lastSeen": "2026-12-02T04:00:46.782Z",
   "active": true
  },
  {
@@ -542,7 +542,7 @@
    "Топ-5 правил гигиены при общении с домашними животными 30.11.26"
   ],
   "firstSeen": "2026-11-30T06:12:19.827Z",
-  "lastSeen": "2026-12-02T03:50:47.340Z",
+  "lastSeen": "2026-12-02T04:00:46.782Z",
   "active": true
  },
  {
@@ -568,7 +568,7 @@
    "Об эпидемиологической ситуации по заболеваемости острыми респираторными вирусными инфекциями и гриппом в Иркутской области 30.11.26"
   ],
   "firstSeen": "2026-11-30T05:12:19.996Z",
-  "lastSeen": "2026-12-02T03:50:47.340Z",
+  "lastSeen": "2026-12-02T04:00:46.782Z",
   "active": true
  },
  {
