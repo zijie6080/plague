@@ -1,5 +1,55 @@
 [
  {
+  "id": "stock|amoxiclav|shelekhov",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-03T21:11:59.908Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "amoxiclav",
+   "city": "shelekhov"
+  },
+  "value": 16,
+  "baseline": 16,
+  "title": {
+   "en": "Amoxicillin/clavulanate availability down 67% in Shelekhov",
+   "zh": "舍列霍夫阿莫西林克拉维酸可购量下降 67%"
+  },
+  "detail": {
+   "en": "In-stock products 16 vs 72h peak 16; availability count 141 vs peak 430.",
+   "zh": "有现货商品 16 款（72 小时峰值 16 款）；可购量 141（峰值 430）。"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-03T21:09:48.274Z",
+  "active": true
+ },
+ {
+  "id": "stock|paracetamol|moscow",
+  "rule": "availability_drop",
+  "severity": "info",
+  "t": "2026-12-03T21:11:59.908Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "paracetamol",
+   "city": "moscow"
+  },
+  "value": 4,
+  "baseline": 4,
+  "title": {
+   "en": "Paracetamol (control) availability down 84% in Moscow",
+   "zh": "莫斯科对乙酰氨基酚（对照）可购量下降 84%"
+  },
+  "detail": {
+   "en": "In-stock products 4 vs 72h peak 4; availability count 27 vs peak 166.",
+   "zh": "有现货商品 4 款（72 小时峰值 4 款）；可购量 27（峰值 166）。"
+  },
+  "firstSeen": "2026-10-12T01:35:41.188Z",
+  "lastSeen": "2026-12-03T21:09:48.274Z",
+  "active": true
+ },
+ {
   "id": "source_down|rpn-site",
   "rule": "source_down",
   "severity": "info",
@@ -18,7 +68,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-03T20:59:47.734Z",
+  "lastSeen": "2026-12-03T21:09:48.274Z",
   "active": true
  },
  {
@@ -40,57 +90,7 @@
    "zh": "HTTP 403"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-03T20:59:47.734Z",
-  "active": true
- },
- {
-  "id": "stock|amoxiclav|shelekhov",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-03T18:02:35.219Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "amoxiclav",
-   "city": "shelekhov"
-  },
-  "value": 16,
-  "baseline": 16,
-  "title": {
-   "en": "Amoxicillin/clavulanate availability down 67% in Shelekhov",
-   "zh": "舍列霍夫阿莫西林克拉维酸可购量下降 67%"
-  },
-  "detail": {
-   "en": "In-stock products 16 vs 72h peak 16; availability count 141 vs peak 430.",
-   "zh": "有现货商品 16 款（72 小时峰值 16 款）；可购量 141（峰值 430）。"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-03T20:59:47.734Z",
-  "active": true
- },
- {
-  "id": "stock|paracetamol|moscow",
-  "rule": "availability_drop",
-  "severity": "info",
-  "t": "2026-12-03T18:02:35.219Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "paracetamol",
-   "city": "moscow"
-  },
-  "value": 4,
-  "baseline": 4,
-  "title": {
-   "en": "Paracetamol (control) availability down 83% in Moscow",
-   "zh": "莫斯科对乙酰氨基酚（对照）可购量下降 83%"
-  },
-  "detail": {
-   "en": "In-stock products 4 vs 72h peak 4; availability count 28 vs peak 166.",
-   "zh": "有现货商品 4 款（72 小时峰值 4 款）；可购量 28（峰值 166）。"
-  },
-  "firstSeen": "2026-10-12T01:35:41.188Z",
-  "lastSeen": "2026-12-03T20:59:47.734Z",
+  "lastSeen": "2026-12-03T21:09:48.274Z",
   "active": true
  },
  {
@@ -116,7 +116,7 @@
   },
   "firstSeen": "2026-12-02T16:42:53.186Z",
   "lastSeen": "2026-12-03T20:59:47.734Z",
-  "active": true
+  "active": false
  },
  {
   "id": "stock|doxycycline|belarus",
@@ -389,7 +389,7 @@
    "Короткий световой день: как помочь организму и сохранить бодрость 02.12.26"
   ],
   "firstSeen": "2026-12-02T06:20:46.400Z",
-  "lastSeen": "2026-12-03T20:59:47.734Z",
+  "lastSeen": "2026-12-03T21:09:48.274Z",
   "active": true
  },
  {
@@ -415,7 +415,7 @@
    "Профилактика холодовой травмы 02.12.26"
   ],
   "firstSeen": "2026-12-02T03:20:47.148Z",
-  "lastSeen": "2026-12-03T20:59:47.734Z",
+  "lastSeen": "2026-12-03T21:09:48.274Z",
   "active": true
  },
  {
