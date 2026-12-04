@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|rpn-site",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-04T04:24:20.116Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-site"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · press releases unreachable (342 attempts)",
+   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 342 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-04T04:23:57.061Z",
+  "active": true
+ },
+ {
   "id": "jump|levofloxacin|shelekhov|2026-12-04T03",
   "rule": "price_jump",
   "severity": "watch",
@@ -20,7 +42,7 @@
    "zh": "涨幅最大：Левофлоксацин 500мг 10 шт. таблетки покрытые пленочной оболочкой，₽156 → ₽253。"
   },
   "firstSeen": "2026-12-04T03:23:56.990Z",
-  "lastSeen": "2026-12-04T04:13:57.310Z",
+  "lastSeen": "2026-12-04T04:23:57.061Z",
   "active": true
  },
  {
@@ -42,29 +64,7 @@
    "zh": "HTTP 403"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-04T04:13:57.310Z",
-  "active": true
- },
- {
-  "id": "source_down|rpn-site",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-04T00:23:36.726Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-site"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · press releases unreachable (341 attempts)",
-   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 341 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-04T04:13:57.310Z",
+  "lastSeen": "2026-12-04T04:23:57.061Z",
   "active": true
  },
  {
@@ -413,7 +413,7 @@
    "Короткий световой день: как помочь организму и сохранить бодрость 02.12.26"
   ],
   "firstSeen": "2026-12-02T06:20:46.400Z",
-  "lastSeen": "2026-12-04T04:13:57.310Z",
+  "lastSeen": "2026-12-04T04:23:57.061Z",
   "active": true
  },
  {
