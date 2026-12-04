@@ -1,5 +1,29 @@
 [
  {
+  "id": "jump|levofloxacin|shelekhov|2026-12-04T03",
+  "rule": "price_jump",
+  "severity": "watch",
+  "t": "2026-12-04T03:26:08.870Z",
+  "subject": {
+   "type": "drug",
+   "drug": "levofloxacin",
+   "city": "shelekhov"
+  },
+  "value": 253,
+  "baseline": 156,
+  "title": {
+   "en": "1 Levofloxacin product(s) jumped ≥15% in Shelekhov",
+   "zh": "舍列霍夫有 1 款左氧氟沙星商品单次涨幅 ≥15%"
+  },
+  "detail": {
+   "en": "Largest: Левофлоксацин 500мг 10 шт. таблетки покрытые пленочной оболочкой ₽156 → ₽253.",
+   "zh": "涨幅最大：Левофлоксацин 500мг 10 шт. таблетки покрытые пленочной оболочкой，₽156 → ₽253。"
+  },
+  "firstSeen": "2026-12-04T03:23:56.990Z",
+  "lastSeen": "2026-12-04T03:23:56.990Z",
+  "active": true
+ },
+ {
   "id": "source_down|irkobl",
   "rule": "source_down",
   "severity": "info",
@@ -18,7 +42,7 @@
    "zh": "HTTP 403"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-04T03:13:56.406Z",
+  "lastSeen": "2026-12-04T03:23:56.990Z",
   "active": true
  },
  {
@@ -40,7 +64,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-04T03:13:56.406Z",
+  "lastSeen": "2026-12-04T03:23:56.990Z",
   "active": true
  },
  {
@@ -389,7 +413,7 @@
    "Короткий световой день: как помочь организму и сохранить бодрость 02.12.26"
   ],
   "firstSeen": "2026-12-02T06:20:46.400Z",
-  "lastSeen": "2026-12-04T03:13:56.406Z",
+  "lastSeen": "2026-12-04T03:23:56.990Z",
   "active": true
  },
  {
@@ -416,7 +440,7 @@
   ],
   "firstSeen": "2026-12-02T03:20:47.148Z",
   "lastSeen": "2026-12-04T03:13:56.406Z",
-  "active": true
+  "active": false
  },
  {
   "id": "stock|levofloxacin|shelekhov",
