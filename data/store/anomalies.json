@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|irkobl",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-04T03:04:04.355Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "irkobl"
+  },
+  "title": {
+   "en": "Irkutsk Oblast Ministry of Health unreachable (342 attempts)",
+   "zh": "伊尔库茨克州卫生部无法访问（连续 342 次）"
+  },
+  "detail": {
+   "en": "HTTP 403",
+   "zh": "HTTP 403"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-04T03:03:57.196Z",
+  "active": true
+ },
+ {
   "id": "source_down|rpn-site",
   "rule": "source_down",
   "severity": "info",
@@ -18,7 +40,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-04T02:53:56.835Z",
+  "lastSeen": "2026-12-04T03:03:57.196Z",
   "active": true
  },
  {
@@ -45,28 +67,6 @@
   "firstSeen": "2026-10-12T01:35:41.188Z",
   "lastSeen": "2026-12-04T02:43:56.838Z",
   "active": false
- },
- {
-  "id": "source_down|irkobl",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-03T23:03:19.308Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "irkobl"
-  },
-  "title": {
-   "en": "Irkutsk Oblast Ministry of Health unreachable (341 attempts)",
-   "zh": "伊尔库茨克州卫生部无法访问（连续 341 次）"
-  },
-  "detail": {
-   "en": "HTTP 403",
-   "zh": "HTTP 403"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-04T02:53:56.835Z",
-  "active": true
  },
  {
   "id": "stock|amoxiclav|shelekhov",
@@ -389,7 +389,7 @@
    "Короткий световой день: как помочь организму и сохранить бодрость 02.12.26"
   ],
   "firstSeen": "2026-12-02T06:20:46.400Z",
-  "lastSeen": "2026-12-04T02:53:56.835Z",
+  "lastSeen": "2026-12-04T03:03:57.196Z",
   "active": true
  },
  {
@@ -415,7 +415,7 @@
    "Профилактика холодовой травмы 02.12.26"
   ],
   "firstSeen": "2026-12-02T03:20:47.148Z",
-  "lastSeen": "2026-12-04T02:53:56.835Z",
+  "lastSeen": "2026-12-04T03:03:57.196Z",
   "active": true
  },
  {
