@@ -1,5 +1,78 @@
 [
  {
+  "id": "stock|masks|shelekhov",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-04T22:21:43.616Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "masks",
+   "city": "shelekhov"
+  },
+  "value": 1,
+  "baseline": 3,
+  "title": {
+   "en": "Medical masks availability down 67% in Shelekhov",
+   "zh": "舍列霍夫医用口罩可购量下降 67%"
+  },
+  "detail": {
+   "en": "In-stock products 1 vs 72h peak 3; availability count 133 vs peak 135.",
+   "zh": "有现货商品 1 款（72 小时峰值 3 款）；可购量 133（峰值 135）。"
+  },
+  "firstSeen": "2026-11-17T07:45:11.612Z",
+  "lastSeen": "2026-12-04T22:19:16.463Z",
+  "active": true
+ },
+ {
+  "id": "jump|ciprofloxacin|irkutsk|2026-12-04T22",
+  "rule": "price_jump",
+  "severity": "watch",
+  "t": "2026-12-04T22:21:43.616Z",
+  "subject": {
+   "type": "drug",
+   "drug": "ciprofloxacin",
+   "city": "irkutsk"
+  },
+  "value": 582,
+  "baseline": 172,
+  "title": {
+   "en": "1 Ciprofloxacin product(s) jumped ≥15% in Irkutsk",
+   "zh": "伊尔库茨克有 1 款环丙沙星商品单次涨幅 ≥15%"
+  },
+  "detail": {
+   "en": "Largest: Цифран ст 500мг + 600мг 10 шт. таблетки покрытые оболочкой ₽172 → ₽582.",
+   "zh": "涨幅最大：Цифран ст 500мг + 600мг 10 шт. таблетки покрытые оболочкой，₽172 → ₽582。"
+  },
+  "firstSeen": "2026-12-04T22:19:16.463Z",
+  "lastSeen": "2026-12-04T22:19:16.463Z",
+  "active": true
+ },
+ {
+  "id": "jump|ciprofloxacin|shelekhov|2026-12-04T22",
+  "rule": "price_jump",
+  "severity": "watch",
+  "t": "2026-12-04T22:21:43.616Z",
+  "subject": {
+   "type": "drug",
+   "drug": "ciprofloxacin",
+   "city": "shelekhov"
+  },
+  "value": 674,
+  "baseline": 172,
+  "title": {
+   "en": "1 Ciprofloxacin product(s) jumped ≥15% in Shelekhov",
+   "zh": "舍列霍夫有 1 款环丙沙星商品单次涨幅 ≥15%"
+  },
+  "detail": {
+   "en": "Largest: Цифран ст 500мг + 600мг 10 шт. таблетки покрытые оболочкой ₽172 → ₽674.",
+   "zh": "涨幅最大：Цифран ст 500мг + 600мг 10 шт. таблетки покрытые оболочкой，₽172 → ₽674。"
+  },
+  "firstSeen": "2026-12-04T22:19:16.463Z",
+  "lastSeen": "2026-12-04T22:19:16.463Z",
+  "active": true
+ },
+ {
   "id": "source_down|rpn-site",
   "rule": "source_down",
   "severity": "info",
@@ -18,7 +91,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-04T22:09:17.041Z",
+  "lastSeen": "2026-12-04T22:19:16.463Z",
   "active": true
  },
  {
@@ -44,7 +117,7 @@
   },
   "firstSeen": "2026-12-04T12:54:41.436Z",
   "lastSeen": "2026-12-04T22:09:17.041Z",
-  "active": true
+  "active": false
  },
  {
   "id": "stock|levofloxacin|shelekhov",
@@ -69,7 +142,7 @@
   },
   "firstSeen": "2026-10-09T06:58:44.680Z",
   "lastSeen": "2026-12-04T22:09:17.041Z",
-  "active": true
+  "active": false
  },
  {
   "id": "source_down|irkobl",
@@ -90,7 +163,7 @@
    "zh": "HTTP 403"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-04T22:09:17.041Z",
+  "lastSeen": "2026-12-04T22:19:16.463Z",
   "active": true
  },
  {
@@ -1754,31 +1827,6 @@
   ],
   "firstSeen": "2026-11-19T03:06:16.030Z",
   "lastSeen": "2026-11-21T02:57:53.205Z",
-  "active": false
- },
- {
-  "id": "stock|masks|shelekhov",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-11-18T15:16:35.208Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "masks",
-   "city": "shelekhov"
-  },
-  "value": 2,
-  "baseline": 4,
-  "title": {
-   "en": "Medical masks availability down 50% in Shelekhov",
-   "zh": "舍列霍夫医用口罩可购量下降 50%"
-  },
-  "detail": {
-   "en": "In-stock products 2 vs 72h peak 4; availability count 138 vs peak 174.",
-   "zh": "有现货商品 2 款（72 小时峰值 4 款）；可购量 138（峰值 174）。"
-  },
-  "firstSeen": "2026-11-17T07:45:11.612Z",
-  "lastSeen": "2026-11-18T18:15:21.170Z",
   "active": false
  },
  {
