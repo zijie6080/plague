@@ -1,5 +1,104 @@
 [
  {
+  "id": "price|masks|shelekhov",
+  "rule": "price_index",
+  "severity": "alert",
+  "t": "2026-12-04T16:07:51.170Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "masks",
+   "city": "shelekhov"
+  },
+  "value": 129.7,
+  "baseline": 100,
+  "title": {
+   "en": "Medical masks price +29.7% in Shelekhov",
+   "zh": "舍列霍夫医用口罩价格 +29.7%"
+  },
+  "detail": {
+   "en": "Median same-product price relative to first observation is 129.7 (100 = baseline). Thresholds: +10% watch, +25% alert.",
+   "zh": "同款商品价格中位数较首次观测为 129.7（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
+  },
+  "firstSeen": "2026-12-04T12:54:41.436Z",
+  "lastSeen": "2026-12-04T16:05:22.298Z",
+  "active": true
+ },
+ {
+  "id": "stock|levofloxacin|shelekhov",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-04T16:07:51.170Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "levofloxacin",
+   "city": "shelekhov"
+  },
+  "value": 6,
+  "baseline": 14,
+  "title": {
+   "en": "Levofloxacin availability down 87% in Shelekhov",
+   "zh": "舍列霍夫左氧氟沙星可购量下降 87%"
+  },
+  "detail": {
+   "en": "In-stock products 6 vs 72h peak 14; availability count 190 vs peak 1506.",
+   "zh": "有现货商品 6 款（72 小时峰值 14 款）；可购量 190（峰值 1506）。"
+  },
+  "firstSeen": "2026-10-09T06:58:44.680Z",
+  "lastSeen": "2026-12-04T16:05:22.298Z",
+  "active": true
+ },
+ {
+  "id": "stock|azithromycin|shelekhov",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-04T16:07:51.170Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "azithromycin",
+   "city": "shelekhov"
+  },
+  "value": 17,
+  "baseline": 21,
+  "title": {
+   "en": "Azithromycin availability down 92% in Shelekhov",
+   "zh": "舍列霍夫阿奇霉素可购量下降 92%"
+  },
+  "detail": {
+   "en": "In-stock products 17 vs 72h peak 21; availability count 57 vs peak 752.",
+   "zh": "有现货商品 17 款（72 小时峰值 21 款）；可购量 57（峰值 752）。"
+  },
+  "firstSeen": "2026-10-09T06:58:44.680Z",
+  "lastSeen": "2026-12-04T16:05:22.298Z",
+  "active": true
+ },
+ {
+  "id": "jump|ciprofloxacin|shelekhov|2026-12-04T16",
+  "rule": "price_jump",
+  "severity": "watch",
+  "t": "2026-12-04T16:07:51.170Z",
+  "subject": {
+   "type": "drug",
+   "drug": "ciprofloxacin",
+   "city": "shelekhov"
+  },
+  "value": 674,
+  "baseline": 172,
+  "title": {
+   "en": "1 Ciprofloxacin product(s) jumped ≥15% in Shelekhov",
+   "zh": "舍列霍夫有 1 款环丙沙星商品单次涨幅 ≥15%"
+  },
+  "detail": {
+   "en": "Largest: Цифран ст 500мг + 600мг 10 шт. таблетки покрытые оболочкой ₽172 → ₽674.",
+   "zh": "涨幅最大：Цифран ст 500мг + 600мг 10 шт. таблетки покрытые оболочкой，₽172 → ₽674。"
+  },
+  "firstSeen": "2026-12-04T16:05:22.298Z",
+  "lastSeen": "2026-12-04T16:05:22.298Z",
+  "active": true
+ },
+ {
   "id": "source_down|irkobl",
   "rule": "source_down",
   "severity": "info",
@@ -18,32 +117,7 @@
    "zh": "HTTP 403"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-04T15:55:21.984Z",
-  "active": true
- },
- {
-  "id": "price|masks|shelekhov",
-  "rule": "price_index",
-  "severity": "alert",
-  "t": "2026-12-04T12:57:29.493Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "masks",
-   "city": "shelekhov"
-  },
-  "value": 129.7,
-  "baseline": 100,
-  "title": {
-   "en": "Medical masks price +29.7% in Shelekhov",
-   "zh": "舍列霍夫医用口罩价格 +29.7%"
-  },
-  "detail": {
-   "en": "Median same-product price relative to first observation is 129.7 (100 = baseline). Thresholds: +10% watch, +25% alert.",
-   "zh": "同款商品价格中位数较首次观测为 129.7（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
-  },
-  "firstSeen": "2026-12-04T12:54:41.436Z",
-  "lastSeen": "2026-12-04T15:55:21.984Z",
+  "lastSeen": "2026-12-04T16:05:22.298Z",
   "active": true
  },
  {
@@ -65,7 +139,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-04T15:55:21.984Z",
+  "lastSeen": "2026-12-04T16:05:22.298Z",
   "active": true
  },
  {
@@ -468,31 +542,6 @@
   "active": false
  },
  {
-  "id": "stock|levofloxacin|shelekhov",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-01T18:39:17.192Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "levofloxacin",
-   "city": "shelekhov"
-  },
-  "value": 12,
-  "baseline": 14,
-  "title": {
-   "en": "Levofloxacin availability down 69% in Shelekhov",
-   "zh": "舍列霍夫左氧氟沙星可购量下降 69%"
-  },
-  "detail": {
-   "en": "In-stock products 12 vs 72h peak 14; availability count 491 vs peak 1566.",
-   "zh": "有现货商品 12 款（72 小时峰值 14 款）；可购量 491（峰值 1566）。"
-  },
-  "firstSeen": "2026-10-09T06:58:44.680Z",
-  "lastSeen": "2026-12-01T21:38:12.904Z",
-  "active": false
- },
- {
   "id": "page|rpn-38|b7e4014556",
   "rule": "page_change",
   "severity": "info",
@@ -589,31 +638,6 @@
    "zh": "有现货商品 6 款（72 小时峰值 6 款）；可购量 44（峰值 821）。"
   },
   "firstSeen": "2026-10-14T16:39:22.601Z",
-  "lastSeen": "2026-11-30T10:23:08.162Z",
-  "active": false
- },
- {
-  "id": "stock|azithromycin|shelekhov",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-11-30T07:54:09.214Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "azithromycin",
-   "city": "shelekhov"
-  },
-  "value": 21,
-  "baseline": 21,
-  "title": {
-   "en": "Azithromycin availability down 82% in Shelekhov",
-   "zh": "舍列霍夫阿奇霉素可购量下降 82%"
-  },
-  "detail": {
-   "en": "In-stock products 21 vs 72h peak 21; availability count 434 vs peak 2469.",
-   "zh": "有现货商品 21 款（72 小时峰值 21 款）；可购量 434（峰值 2469）。"
-  },
-  "firstSeen": "2026-10-09T06:58:44.680Z",
   "lastSeen": "2026-11-30T10:23:08.162Z",
   "active": false
  },
