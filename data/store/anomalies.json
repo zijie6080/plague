@@ -1,5 +1,54 @@
 [
  {
+  "id": "stock|masks|shelekhov",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-05T14:14:36.195Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "masks",
+   "city": "shelekhov"
+  },
+  "value": 1,
+  "baseline": 3,
+  "title": {
+   "en": "Medical masks availability down 67% in Shelekhov",
+   "zh": "舍列霍夫医用口罩可购量下降 67%"
+  },
+  "detail": {
+   "en": "In-stock products 1 vs 72h peak 3; availability count 133 vs peak 135.",
+   "zh": "有现货商品 1 款（72 小时峰值 3 款）；可购量 133（峰值 135）。"
+  },
+  "firstSeen": "2026-11-17T07:45:11.612Z",
+  "lastSeen": "2026-12-05T14:12:10.651Z",
+  "active": true
+ },
+ {
+  "id": "jump|amoxiclav|irkutsk|2026-12-05T14",
+  "rule": "price_jump",
+  "severity": "watch",
+  "t": "2026-12-05T14:14:36.195Z",
+  "subject": {
+   "type": "drug",
+   "drug": "amoxiclav",
+   "city": "irkutsk"
+  },
+  "value": 145,
+  "baseline": 99,
+  "title": {
+   "en": "1 Amoxicillin/clavulanate product(s) jumped ≥15% in Irkutsk",
+   "zh": "伊尔库茨克有 1 款阿莫西林克拉维酸商品单次涨幅 ≥15%"
+  },
+  "detail": {
+   "en": "Largest: Амоксициллин+Клавулановая Кислота Экспресс 125мг+31,25мг 14 шт. таблетки диспергируемые ₽99 → ₽145.",
+   "zh": "涨幅最大：Амоксициллин+Клавулановая Кислота Экспресс 125мг+31,25мг 14 шт. таблетки диспергируемые，₽99 → ₽145。"
+  },
+  "firstSeen": "2026-12-05T14:12:10.651Z",
+  "lastSeen": "2026-12-05T14:12:10.651Z",
+  "active": true
+ },
+ {
   "id": "source_down|rpn-site",
   "rule": "source_down",
   "severity": "info",
@@ -18,7 +67,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-05T14:02:11.083Z",
+  "lastSeen": "2026-12-05T14:12:10.651Z",
   "active": true
  },
  {
@@ -40,32 +89,7 @@
    "zh": "HTTP 0"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-05T14:02:11.083Z",
-  "active": true
- },
- {
-  "id": "stock|masks|shelekhov",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-05T11:04:22.624Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "masks",
-   "city": "shelekhov"
-  },
-  "value": 1,
-  "baseline": 3,
-  "title": {
-   "en": "Medical masks availability down 67% in Shelekhov",
-   "zh": "舍列霍夫医用口罩可购量下降 67%"
-  },
-  "detail": {
-   "en": "In-stock products 1 vs 72h peak 3; availability count 133 vs peak 135.",
-   "zh": "有现货商品 1 款（72 小时峰值 3 款）；可购量 133（峰值 135）。"
-  },
-  "firstSeen": "2026-11-17T07:45:11.612Z",
-  "lastSeen": "2026-12-05T14:02:11.083Z",
+  "lastSeen": "2026-12-05T14:12:10.651Z",
   "active": true
  },
  {
