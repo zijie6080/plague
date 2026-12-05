@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|rpn-site",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-05T04:50:54.165Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-site"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · press releases unreachable (348 attempts)",
+   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 348 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-05T04:50:31.078Z",
+  "active": true
+ },
+ {
   "id": "stock|masks|shelekhov",
   "rule": "availability_drop",
   "severity": "watch",
@@ -21,7 +43,7 @@
    "zh": "有现货商品 1 款（72 小时峰值 3 款）；可购量 133（峰值 135）。"
   },
   "firstSeen": "2026-11-17T07:45:11.612Z",
-  "lastSeen": "2026-12-05T04:40:30.761Z",
+  "lastSeen": "2026-12-05T04:50:31.078Z",
   "active": true
  },
  {
@@ -46,7 +68,7 @@
    "zh": "有现货商品 28 款（72 小时峰值 28 款）；可购量 61（峰值 154）。"
   },
   "firstSeen": "2026-12-02T16:42:53.186Z",
-  "lastSeen": "2026-12-05T04:40:30.761Z",
+  "lastSeen": "2026-12-05T04:50:31.078Z",
   "active": true
  },
  {
@@ -68,7 +90,7 @@
    "zh": "HTTP 403"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-05T04:40:30.761Z",
+  "lastSeen": "2026-12-05T04:50:31.078Z",
   "active": true
  },
  {
@@ -91,29 +113,7 @@
   },
   "firstSeen": "2026-11-05T12:51:40.030Z",
   "lastSeen": "2026-12-05T04:40:30.761Z",
-  "active": true
- },
- {
-  "id": "source_down|rpn-site",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-05T00:49:39.982Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-site"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · press releases unreachable (347 attempts)",
-   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 347 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-05T04:40:30.761Z",
-  "active": true
+  "active": false
  },
  {
   "id": "jump|ciprofloxacin|irkutsk|2026-12-04T22",
