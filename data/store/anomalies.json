@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|who-news",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-05T02:50:37.809Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "who-news"
+  },
+  "title": {
+   "en": "WHO · News unreachable (3 attempts)",
+   "zh": "世界卫生组织 · 新闻无法访问（连续 3 次）"
+  },
+  "detail": {
+   "en": "HTTP 503",
+   "zh": "HTTP 503"
+  },
+  "firstSeen": "2026-11-05T12:51:40.030Z",
+  "lastSeen": "2026-12-05T02:50:31.525Z",
+  "active": true
+ },
+ {
   "id": "stock|masks|shelekhov",
   "rule": "availability_drop",
   "severity": "watch",
@@ -21,7 +43,7 @@
    "zh": "有现货商品 1 款（72 小时峰值 3 款）；可购量 133（峰值 135）。"
   },
   "firstSeen": "2026-11-17T07:45:11.612Z",
-  "lastSeen": "2026-12-05T02:40:31.228Z",
+  "lastSeen": "2026-12-05T02:50:31.525Z",
   "active": true
  },
  {
@@ -43,7 +65,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-05T02:40:31.228Z",
+  "lastSeen": "2026-12-05T02:50:31.525Z",
   "active": true
  },
  {
@@ -65,7 +87,7 @@
    "zh": "HTTP 403"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-05T02:40:31.228Z",
+  "lastSeen": "2026-12-05T02:50:31.525Z",
   "active": true
  },
  {
@@ -2284,28 +2306,6 @@
   },
   "firstSeen": "2026-10-08T02:25:39.889Z",
   "lastSeen": "2026-11-10T04:47:42.153Z",
-  "active": false
- },
- {
-  "id": "source_down|who-news",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-11-05T12:52:05.256Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "who-news"
-  },
-  "title": {
-   "en": "WHO · News unreachable (3 attempts)",
-   "zh": "世界卫生组织 · 新闻无法访问（连续 3 次）"
-  },
-  "detail": {
-   "en": "HTTP 503",
-   "zh": "HTTP 503"
-  },
-  "firstSeen": "2026-11-05T12:51:40.030Z",
-  "lastSeen": "2026-11-05T14:51:39.750Z",
   "active": false
  },
  {
