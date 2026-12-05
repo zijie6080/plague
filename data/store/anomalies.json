@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|irkobl",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-05T15:12:43.333Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "irkobl"
+  },
+  "title": {
+   "en": "Irkutsk Oblast Ministry of Health unreachable (351 attempts)",
+   "zh": "伊尔库茨克州卫生部无法访问（连续 351 次）"
+  },
+  "detail": {
+   "en": "HTTP 0",
+   "zh": "HTTP 0"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-05T15:12:10.931Z",
+  "active": true
+ },
+ {
   "id": "stock|masks|shelekhov",
   "rule": "availability_drop",
   "severity": "watch",
@@ -21,7 +43,7 @@
    "zh": "有现货商品 1 款（72 小时峰值 3 款）；可购量 133（峰值 135）。"
   },
   "firstSeen": "2026-11-17T07:45:11.612Z",
-  "lastSeen": "2026-12-05T15:02:10.553Z",
+  "lastSeen": "2026-12-05T15:12:10.931Z",
   "active": true
  },
  {
@@ -45,7 +67,7 @@
    "zh": "涨幅最大：Амоксициллин+Клавулановая Кислота Экспресс 125мг+31,25мг 14 шт. таблетки диспергируемые，₽99 → ₽145。"
   },
   "firstSeen": "2026-12-05T14:12:10.651Z",
-  "lastSeen": "2026-12-05T15:02:10.553Z",
+  "lastSeen": "2026-12-05T15:12:10.931Z",
   "active": true
  },
  {
@@ -67,29 +89,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-05T15:02:10.553Z",
-  "active": true
- },
- {
-  "id": "source_down|irkobl",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-05T11:12:00.371Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "irkobl"
-  },
-  "title": {
-   "en": "Irkutsk Oblast Ministry of Health unreachable (350 attempts)",
-   "zh": "伊尔库茨克州卫生部无法访问（连续 350 次）"
-  },
-  "detail": {
-   "en": "HTTP 0",
-   "zh": "HTTP 0"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-05T15:02:10.553Z",
+  "lastSeen": "2026-12-05T15:12:10.931Z",
   "active": true
  },
  {
