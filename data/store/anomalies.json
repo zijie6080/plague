@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|rpn-site",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-05T17:02:33.898Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-site"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · press releases unreachable (351 attempts)",
+   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 351 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-05T17:02:10.707Z",
+  "active": true
+ },
+ {
   "id": "source_down|irkobl",
   "rule": "source_down",
   "severity": "info",
@@ -18,7 +40,7 @@
    "zh": "HTTP 0"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-05T16:52:11.187Z",
+  "lastSeen": "2026-12-05T17:02:10.707Z",
   "active": true
  },
  {
@@ -43,7 +65,7 @@
    "zh": "有现货商品 1 款（72 小时峰值 3 款）；可购量 133（峰值 135）。"
   },
   "firstSeen": "2026-11-17T07:45:11.612Z",
-  "lastSeen": "2026-12-05T16:52:11.187Z",
+  "lastSeen": "2026-12-05T17:02:10.707Z",
   "active": true
  },
  {
@@ -67,29 +89,7 @@
    "zh": "涨幅最大：Амоксициллин+Клавулановая Кислота Экспресс 125мг+31,25мг 14 шт. таблетки диспергируемые，₽99 → ₽145。"
   },
   "firstSeen": "2026-12-05T14:12:10.651Z",
-  "lastSeen": "2026-12-05T16:52:11.187Z",
-  "active": true
- },
- {
-  "id": "source_down|rpn-site",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-05T12:52:34.494Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-site"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · press releases unreachable (350 attempts)",
-   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 350 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-05T16:52:11.187Z",
+  "lastSeen": "2026-12-05T17:02:10.707Z",
   "active": true
  },
  {
