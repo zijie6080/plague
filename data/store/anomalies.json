@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|irkobl",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-05T03:10:34.747Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "irkobl"
+  },
+  "title": {
+   "en": "Irkutsk Oblast Ministry of Health unreachable (348 attempts)",
+   "zh": "伊尔库茨克州卫生部无法访问（连续 348 次）"
+  },
+  "detail": {
+   "en": "HTTP 403",
+   "zh": "HTTP 403"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-05T03:10:31.125Z",
+  "active": true
+ },
+ {
   "id": "source_down|who-news",
   "rule": "source_down",
   "severity": "info",
@@ -18,7 +40,7 @@
    "zh": "HTTP 503"
   },
   "firstSeen": "2026-11-05T12:51:40.030Z",
-  "lastSeen": "2026-12-05T03:00:30.786Z",
+  "lastSeen": "2026-12-05T03:10:31.125Z",
   "active": true
  },
  {
@@ -43,7 +65,7 @@
    "zh": "有现货商品 1 款（72 小时峰值 3 款）；可购量 133（峰值 135）。"
   },
   "firstSeen": "2026-11-17T07:45:11.612Z",
-  "lastSeen": "2026-12-05T03:00:30.786Z",
+  "lastSeen": "2026-12-05T03:10:31.125Z",
   "active": true
  },
  {
@@ -65,29 +87,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-05T03:00:30.786Z",
-  "active": true
- },
- {
-  "id": "source_down|irkobl",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-04T23:09:20.741Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "irkobl"
-  },
-  "title": {
-   "en": "Irkutsk Oblast Ministry of Health unreachable (347 attempts)",
-   "zh": "伊尔库茨克州卫生部无法访问（连续 347 次）"
-  },
-  "detail": {
-   "en": "HTTP 403",
-   "zh": "HTTP 403"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-05T03:00:30.786Z",
+  "lastSeen": "2026-12-05T03:10:31.125Z",
   "active": true
  },
  {
