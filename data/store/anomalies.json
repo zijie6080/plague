@@ -1,5 +1,104 @@
 [
  {
+  "id": "price|masks|shelekhov",
+  "rule": "price_index",
+  "severity": "alert",
+  "t": "2026-12-05T20:28:43.196Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "masks",
+   "city": "shelekhov"
+  },
+  "value": 129.7,
+  "baseline": 100,
+  "title": {
+   "en": "Medical masks price +29.7% in Shelekhov",
+   "zh": "舍列霍夫医用口罩价格 +29.7%"
+  },
+  "detail": {
+   "en": "Median same-product price relative to first observation is 129.7 (100 = baseline). Thresholds: +10% watch, +25% alert.",
+   "zh": "同款商品价格中位数较首次观测为 129.7（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
+  },
+  "firstSeen": "2026-12-04T12:54:41.436Z",
+  "lastSeen": "2026-12-05T20:26:03.633Z",
+  "active": true
+ },
+ {
+  "id": "stock|amoxiclav|shelekhov",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-05T20:28:43.196Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "amoxiclav",
+   "city": "shelekhov"
+  },
+  "value": 16,
+  "baseline": 16,
+  "title": {
+   "en": "Amoxicillin/clavulanate availability down 86% in Shelekhov",
+   "zh": "舍列霍夫阿莫西林克拉维酸可购量下降 86%"
+  },
+  "detail": {
+   "en": "In-stock products 16 vs 72h peak 16; availability count 214 vs peak 1547.",
+   "zh": "有现货商品 16 款（72 小时峰值 16 款）；可购量 214（峰值 1547）。"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-05T20:26:03.633Z",
+  "active": true
+ },
+ {
+  "id": "stock|ciprofloxacin|irkutsk",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-05T20:28:43.196Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "ciprofloxacin",
+   "city": "irkutsk"
+  },
+  "value": 13,
+  "baseline": 13,
+  "title": {
+   "en": "Ciprofloxacin availability down 85% in Irkutsk",
+   "zh": "伊尔库茨克环丙沙星可购量下降 85%"
+  },
+  "detail": {
+   "en": "In-stock products 13 vs 72h peak 13; availability count 41 vs peak 282.",
+   "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 41（峰值 282）。"
+  },
+  "firstSeen": "2026-10-08T02:25:39.889Z",
+  "lastSeen": "2026-12-05T20:26:03.633Z",
+  "active": true
+ },
+ {
+  "id": "jump|ciprofloxacin|irkutsk|2026-12-05T20",
+  "rule": "price_jump",
+  "severity": "watch",
+  "t": "2026-12-05T20:28:43.196Z",
+  "subject": {
+   "type": "drug",
+   "drug": "ciprofloxacin",
+   "city": "irkutsk"
+  },
+  "value": 582,
+  "baseline": 172,
+  "title": {
+   "en": "1 Ciprofloxacin product(s) jumped ≥15% in Irkutsk",
+   "zh": "伊尔库茨克有 1 款环丙沙星商品单次涨幅 ≥15%"
+  },
+  "detail": {
+   "en": "Largest: Цифран ст 500мг + 600мг 10 шт. таблетки покрытые оболочкой ₽172 → ₽582.",
+   "zh": "涨幅最大：Цифран ст 500мг + 600мг 10 шт. таблетки покрытые оболочкой，₽172 → ₽582。"
+  },
+  "firstSeen": "2026-12-05T20:26:03.633Z",
+  "lastSeen": "2026-12-05T20:26:03.633Z",
+  "active": true
+ },
+ {
   "id": "source_down|irkobl",
   "rule": "source_down",
   "severity": "info",
@@ -18,7 +117,7 @@
    "zh": "HTTP 0"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-05T20:16:04.215Z",
+  "lastSeen": "2026-12-05T20:26:03.633Z",
   "active": true
  },
  {
@@ -44,7 +143,7 @@
   },
   "firstSeen": "2026-11-17T07:45:11.612Z",
   "lastSeen": "2026-12-05T20:16:04.215Z",
-  "active": true
+  "active": false
  },
  {
   "id": "source_down|rpn-site",
@@ -65,7 +164,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-05T20:16:04.215Z",
+  "lastSeen": "2026-12-05T20:26:03.633Z",
   "active": true
  },
  {
@@ -185,31 +284,6 @@
   },
   "firstSeen": "2026-12-04T22:19:16.463Z",
   "lastSeen": "2026-12-05T01:20:31.215Z",
-  "active": false
- },
- {
-  "id": "price|masks|shelekhov",
-  "rule": "price_index",
-  "severity": "alert",
-  "t": "2026-12-04T19:18:08.469Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "masks",
-   "city": "shelekhov"
-  },
-  "value": 129.7,
-  "baseline": 100,
-  "title": {
-   "en": "Medical masks price +29.7% in Shelekhov",
-   "zh": "舍列霍夫医用口罩价格 +29.7%"
-  },
-  "detail": {
-   "en": "Median same-product price relative to first observation is 129.7 (100 = baseline). Thresholds: +10% watch, +25% alert.",
-   "zh": "同款商品价格中位数较首次观测为 129.7（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
-  },
-  "firstSeen": "2026-12-04T12:54:41.436Z",
-  "lastSeen": "2026-12-04T22:09:17.041Z",
   "active": false
  },
  {
@@ -333,31 +407,6 @@
   },
   "firstSeen": "2026-10-12T01:35:41.188Z",
   "lastSeen": "2026-12-04T02:43:56.838Z",
-  "active": false
- },
- {
-  "id": "stock|amoxiclav|shelekhov",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-03T21:11:59.908Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "amoxiclav",
-   "city": "shelekhov"
-  },
-  "value": 16,
-  "baseline": 16,
-  "title": {
-   "en": "Amoxicillin/clavulanate availability down 67% in Shelekhov",
-   "zh": "舍列霍夫阿莫西林克拉维酸可购量下降 67%"
-  },
-  "detail": {
-   "en": "In-stock products 16 vs 72h peak 16; availability count 141 vs peak 430.",
-   "zh": "有现货商品 16 款（72 小时峰值 16 款）；可购量 141（峰值 430）。"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-04T00:03:13.512Z",
   "active": false
  },
  {
@@ -883,31 +932,6 @@
    "zh": "涨幅最大：Азитромицин капсулы 250мг N6，₽0.01 → ₽2。"
   },
   "firstSeen": "2026-11-30T04:49:36.628Z",
-  "lastSeen": "2026-11-30T07:42:19.503Z",
-  "active": false
- },
- {
-  "id": "stock|ciprofloxacin|irkutsk",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-11-30T04:51:17.578Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "ciprofloxacin",
-   "city": "irkutsk"
-  },
-  "value": 13,
-  "baseline": 13,
-  "title": {
-   "en": "Ciprofloxacin availability down 69% in Irkutsk",
-   "zh": "伊尔库茨克环丙沙星可购量下降 69%"
-  },
-  "detail": {
-   "en": "In-stock products 13 vs 72h peak 13; availability count 58 vs peak 190.",
-   "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 58（峰值 190）。"
-  },
-  "firstSeen": "2026-10-08T02:25:39.889Z",
   "lastSeen": "2026-11-30T07:42:19.503Z",
   "active": false
  },
