@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|rpn-site",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-05T21:06:26.727Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-site"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · press releases unreachable (352 attempts)",
+   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 352 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-05T21:06:03.599Z",
+  "active": true
+ },
+ {
   "id": "price|masks|shelekhov",
   "rule": "price_index",
   "severity": "alert",
@@ -21,7 +43,7 @@
    "zh": "同款商品价格中位数较首次观测为 129.7（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
   },
   "firstSeen": "2026-12-04T12:54:41.436Z",
-  "lastSeen": "2026-12-05T20:56:04.108Z",
+  "lastSeen": "2026-12-05T21:06:03.599Z",
   "active": true
  },
  {
@@ -46,7 +68,7 @@
    "zh": "有现货商品 16 款（72 小时峰值 16 款）；可购量 214（峰值 1547）。"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-05T20:56:04.108Z",
+  "lastSeen": "2026-12-05T21:06:03.599Z",
   "active": true
  },
  {
@@ -71,7 +93,7 @@
    "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 41（峰值 282）。"
   },
   "firstSeen": "2026-10-08T02:25:39.889Z",
-  "lastSeen": "2026-12-05T20:56:04.108Z",
+  "lastSeen": "2026-12-05T21:06:03.599Z",
   "active": true
  },
  {
@@ -95,7 +117,7 @@
    "zh": "涨幅最大：Цифран ст 500мг + 600мг 10 шт. таблетки покрытые оболочкой，₽172 → ₽582。"
   },
   "firstSeen": "2026-12-05T20:26:03.633Z",
-  "lastSeen": "2026-12-05T20:56:04.108Z",
+  "lastSeen": "2026-12-05T21:06:03.599Z",
   "active": true
  },
  {
@@ -117,7 +139,7 @@
    "zh": "HTTP 0"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-05T20:56:04.108Z",
+  "lastSeen": "2026-12-05T21:06:03.599Z",
   "active": true
  },
  {
@@ -144,28 +166,6 @@
   "firstSeen": "2026-11-17T07:45:11.612Z",
   "lastSeen": "2026-12-05T20:16:04.215Z",
   "active": false
- },
- {
-  "id": "source_down|rpn-site",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-05T17:02:33.898Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-site"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · press releases unreachable (351 attempts)",
-   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 351 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-05T20:56:04.108Z",
-  "active": true
  },
  {
   "id": "jump|amoxiclav|irkutsk|2026-12-05T14",
