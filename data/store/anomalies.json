@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|irkobl",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-06T19:22:16.612Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "irkobl"
+  },
+  "title": {
+   "en": "Irkutsk Oblast Ministry of Health unreachable (358 attempts)",
+   "zh": "伊尔库茨克州卫生部无法访问（连续 358 次）"
+  },
+  "detail": {
+   "en": "HTTP 403",
+   "zh": "HTTP 403"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-06T19:22:12.655Z",
+  "active": true
+ },
+ {
   "id": "price|masks|shelekhov",
   "rule": "price_index",
   "severity": "alert",
@@ -21,7 +43,7 @@
    "zh": "同款商品价格中位数较首次观测为 129.7（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
   },
   "firstSeen": "2026-12-04T12:54:41.436Z",
-  "lastSeen": "2026-12-06T19:12:12.722Z",
+  "lastSeen": "2026-12-06T19:22:12.655Z",
   "active": true
  },
  {
@@ -46,7 +68,7 @@
    "zh": "有现货商品 16 款（72 小时峰值 16 款）；可购量 215（峰值 1547）。"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-06T19:12:12.722Z",
+  "lastSeen": "2026-12-06T19:22:12.655Z",
   "active": true
  },
  {
@@ -68,29 +90,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-06T19:12:12.722Z",
-  "active": true
- },
- {
-  "id": "source_down|irkobl",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-06T15:18:26.337Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "irkobl"
-  },
-  "title": {
-   "en": "Irkutsk Oblast Ministry of Health unreachable (357 attempts)",
-   "zh": "伊尔库茨克州卫生部无法访问（连续 357 次）"
-  },
-  "detail": {
-   "en": "HTTP 403",
-   "zh": "HTTP 403"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-06T19:12:12.722Z",
+  "lastSeen": "2026-12-06T19:22:12.655Z",
   "active": true
  },
  {
