@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|rpn-site",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-07T01:33:19.829Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-site"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · press releases unreachable (359 attempts)",
+   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 359 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-07T01:32:57.315Z",
+  "active": true
+ },
+ {
   "id": "price|masks|shelekhov",
   "rule": "price_index",
   "severity": "alert",
@@ -21,7 +43,7 @@
    "zh": "同款商品价格中位数较首次观测为 129.7（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
   },
   "firstSeen": "2026-12-04T12:54:41.436Z",
-  "lastSeen": "2026-12-07T01:22:56.682Z",
+  "lastSeen": "2026-12-07T01:32:57.315Z",
   "active": true
  },
  {
@@ -46,7 +68,7 @@
    "zh": "有现货商品 16 款（72 小时峰值 16 款）；可购量 214（峰值 1547）。"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-07T01:22:56.682Z",
+  "lastSeen": "2026-12-07T01:32:57.315Z",
   "active": true
  },
  {
@@ -71,7 +93,7 @@
    "zh": "有现货商品 20 款（72 小时峰值 20 款）；可购量 157（峰值 24695）。"
   },
   "firstSeen": "2026-10-23T18:23:28.300Z",
-  "lastSeen": "2026-12-07T01:22:56.682Z",
+  "lastSeen": "2026-12-07T01:32:57.315Z",
   "active": true
  },
  {
@@ -93,7 +115,7 @@
    "zh": "HTTP 403"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-07T01:22:56.682Z",
+  "lastSeen": "2026-12-07T01:32:57.315Z",
   "active": true
  },
  {
@@ -143,28 +165,6 @@
   "firstSeen": "2026-12-06T21:42:57.228Z",
   "lastSeen": "2026-12-07T00:42:56.938Z",
   "active": false
- },
- {
-  "id": "source_down|rpn-site",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-06T21:23:19.541Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-site"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · press releases unreachable (358 attempts)",
-   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 358 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-07T01:22:56.682Z",
-  "active": true
  },
  {
   "id": "stock|levofloxacin|shelekhov",
