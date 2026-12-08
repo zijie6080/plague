@@ -1,5 +1,55 @@
 [
  {
+  "id": "stock|amoxiclav|shelekhov",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-08T14:46:20.464Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "amoxiclav",
+   "city": "shelekhov"
+  },
+  "value": 16,
+  "baseline": 16,
+  "title": {
+   "en": "Amoxicillin/clavulanate availability down 68% in Shelekhov",
+   "zh": "舍列霍夫阿莫西林克拉维酸可购量下降 68%"
+  },
+  "detail": {
+   "en": "In-stock products 16 vs 72h peak 16; availability count 490 vs peak 1546.",
+   "zh": "有现货商品 16 款（72 小时峰值 16 款）；可购量 490（峰值 1546）。"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-08T14:43:56.362Z",
+  "active": true
+ },
+ {
+  "id": "stock|ciprofloxacin|moscow",
+  "rule": "availability_drop",
+  "severity": "info",
+  "t": "2026-12-08T14:46:20.464Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "ciprofloxacin",
+   "city": "moscow"
+  },
+  "value": 20,
+  "baseline": 20,
+  "title": {
+   "en": "Ciprofloxacin availability down 99% in Moscow",
+   "zh": "莫斯科环丙沙星可购量下降 99%"
+  },
+  "detail": {
+   "en": "In-stock products 20 vs 72h peak 20; availability count 163 vs peak 24600.",
+   "zh": "有现货商品 20 款（72 小时峰值 20 款）；可购量 163（峰值 24600）。"
+  },
+  "firstSeen": "2026-10-23T18:23:28.300Z",
+  "lastSeen": "2026-12-08T14:43:56.362Z",
+  "active": true
+ },
+ {
   "id": "source_down|rpn-site",
   "rule": "source_down",
   "severity": "info",
@@ -18,57 +68,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-08T14:33:55.659Z",
-  "active": true
- },
- {
-  "id": "stock|amoxiclav|shelekhov",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-08T11:42:46.253Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "amoxiclav",
-   "city": "shelekhov"
-  },
-  "value": 16,
-  "baseline": 16,
-  "title": {
-   "en": "Amoxicillin/clavulanate availability down 68% in Shelekhov",
-   "zh": "舍列霍夫阿莫西林克拉维酸可购量下降 68%"
-  },
-  "detail": {
-   "en": "In-stock products 16 vs 72h peak 16; availability count 490 vs peak 1546.",
-   "zh": "有现货商品 16 款（72 小时峰值 16 款）；可购量 490（峰值 1546）。"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-08T14:33:55.659Z",
-  "active": true
- },
- {
-  "id": "stock|ciprofloxacin|moscow",
-  "rule": "availability_drop",
-  "severity": "info",
-  "t": "2026-12-08T11:42:46.253Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "ciprofloxacin",
-   "city": "moscow"
-  },
-  "value": 20,
-  "baseline": 20,
-  "title": {
-   "en": "Ciprofloxacin availability down 99% in Moscow",
-   "zh": "莫斯科环丙沙星可购量下降 99%"
-  },
-  "detail": {
-   "en": "In-stock products 20 vs 72h peak 20; availability count 163 vs peak 24600.",
-   "zh": "有现货商品 20 款（72 小时峰值 20 款）；可购量 163（峰值 24600）。"
-  },
-  "firstSeen": "2026-10-23T18:23:28.300Z",
-  "lastSeen": "2026-12-08T14:33:55.659Z",
+  "lastSeen": "2026-12-08T14:43:56.362Z",
   "active": true
  },
  {
@@ -93,7 +93,7 @@
   },
   "firstSeen": "2026-12-08T11:40:32.690Z",
   "lastSeen": "2026-12-08T14:33:55.659Z",
-  "active": true
+  "active": false
  },
  {
   "id": "source_down|irkobl",
@@ -114,7 +114,7 @@
    "zh": "HTTP 403"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-08T14:33:55.659Z",
+  "lastSeen": "2026-12-08T14:43:56.362Z",
   "active": true
  },
  {
