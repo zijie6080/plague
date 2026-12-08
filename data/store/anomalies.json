@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|irkobl",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-08T15:44:00.566Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "irkobl"
+  },
+  "title": {
+   "en": "Irkutsk Oblast Ministry of Health unreachable (369 attempts)",
+   "zh": "伊尔库茨克州卫生部无法访问（连续 369 次）"
+  },
+  "detail": {
+   "en": "HTTP 403",
+   "zh": "HTTP 403"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-08T15:43:55.995Z",
+  "active": true
+ },
+ {
   "id": "stock|amoxiclav|shelekhov",
   "rule": "availability_drop",
   "severity": "watch",
@@ -21,7 +43,7 @@
    "zh": "有现货商品 16 款（72 小时峰值 16 款）；可购量 490（峰值 1546）。"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-08T15:33:56.187Z",
+  "lastSeen": "2026-12-08T15:43:55.995Z",
   "active": true
  },
  {
@@ -46,7 +68,7 @@
    "zh": "有现货商品 20 款（72 小时峰值 20 款）；可购量 163（峰值 24600）。"
   },
   "firstSeen": "2026-10-23T18:23:28.300Z",
-  "lastSeen": "2026-12-08T15:33:56.187Z",
+  "lastSeen": "2026-12-08T15:43:55.995Z",
   "active": true
  },
  {
@@ -68,7 +90,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-08T15:33:56.187Z",
+  "lastSeen": "2026-12-08T15:43:55.995Z",
   "active": true
  },
  {
@@ -94,28 +116,6 @@
   "firstSeen": "2026-12-08T11:40:32.690Z",
   "lastSeen": "2026-12-08T14:33:55.659Z",
   "active": false
- },
- {
-  "id": "source_down|irkobl",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-08T11:40:35.787Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "irkobl"
-  },
-  "title": {
-   "en": "Irkutsk Oblast Ministry of Health unreachable (368 attempts)",
-   "zh": "伊尔库茨克州卫生部无法访问（连续 368 次）"
-  },
-  "detail": {
-   "en": "HTTP 403",
-   "zh": "HTTP 403"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-08T15:33:56.187Z",
-  "active": true
  },
  {
   "id": "price|masks|shelekhov",
