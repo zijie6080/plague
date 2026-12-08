@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|rpn-site",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-08T06:00:04.563Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-site"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · press releases unreachable (366 attempts)",
+   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 366 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-08T05:59:41.452Z",
+  "active": true
+ },
+ {
   "id": "price|masks|shelekhov",
   "rule": "price_index",
   "severity": "alert",
@@ -21,7 +43,7 @@
    "zh": "同款商品价格中位数较首次观测为 129.7（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
   },
   "firstSeen": "2026-12-04T12:54:41.436Z",
-  "lastSeen": "2026-12-08T05:49:41.008Z",
+  "lastSeen": "2026-12-08T05:59:41.452Z",
   "active": true
  },
  {
@@ -46,7 +68,7 @@
    "zh": "有现货商品 16 款（72 小时峰值 16 款）；可购量 201（峰值 1546）。"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-08T05:49:41.008Z",
+  "lastSeen": "2026-12-08T05:59:41.452Z",
   "active": true
  },
  {
@@ -71,7 +93,7 @@
    "zh": "有现货商品 20 款（72 小时峰值 20 款）；可购量 166（峰值 24611）。"
   },
   "firstSeen": "2026-10-23T18:23:28.300Z",
-  "lastSeen": "2026-12-08T05:49:41.008Z",
+  "lastSeen": "2026-12-08T05:59:41.452Z",
   "active": true
  },
  {
@@ -95,7 +117,7 @@
    "zh": "涨幅最大：Левофлоксацин 5мг/мл 100мл раствор для инфузий，₽197 → ₽227。"
   },
   "firstSeen": "2026-12-08T05:19:41.136Z",
-  "lastSeen": "2026-12-08T05:49:41.008Z",
+  "lastSeen": "2026-12-08T05:59:41.452Z",
   "active": true
  },
  {
@@ -117,29 +139,7 @@
    "zh": "HTTP 403"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-08T05:49:41.008Z",
-  "active": true
- },
- {
-  "id": "source_down|rpn-site",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-08T01:50:04.325Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-site"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · press releases unreachable (365 attempts)",
-   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 365 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-08T05:49:41.008Z",
+  "lastSeen": "2026-12-08T05:59:41.452Z",
   "active": true
  },
  {
