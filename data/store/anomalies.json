@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|rpn-site",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-08T22:15:12.645Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-site"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · press releases unreachable (370 attempts)",
+   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 370 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-08T22:14:49.408Z",
+  "active": true
+ },
+ {
   "id": "stock|ciprofloxacin|moscow",
   "rule": "availability_drop",
   "severity": "info",
@@ -21,7 +43,7 @@
    "zh": "有现货商品 20 款（72 小时峰值 20 款）；可购量 162（峰值 24594）。"
   },
   "firstSeen": "2026-10-23T18:23:28.300Z",
-  "lastSeen": "2026-12-08T22:04:49.398Z",
+  "lastSeen": "2026-12-08T22:14:49.408Z",
   "active": true
  },
  {
@@ -43,29 +65,7 @@
    "zh": "HTTP 403"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-08T22:04:49.398Z",
-  "active": true
- },
- {
-  "id": "source_down|rpn-site",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-08T18:05:12.350Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-site"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · press releases unreachable (369 attempts)",
-   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 369 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-08T22:04:49.398Z",
+  "lastSeen": "2026-12-08T22:14:49.408Z",
   "active": true
  },
  {
