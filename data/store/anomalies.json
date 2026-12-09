@@ -1,5 +1,30 @@
 [
  {
+  "id": "stock|levofloxacin|shelekhov",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-09T22:23:42.999Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "levofloxacin",
+   "city": "shelekhov"
+  },
+  "value": 11,
+  "baseline": 14,
+  "title": {
+   "en": "Levofloxacin availability down 83% in Shelekhov",
+   "zh": "舍列霍夫左氧氟沙星可购量下降 83%"
+  },
+  "detail": {
+   "en": "In-stock products 11 vs 72h peak 14; availability count 355 vs peak 2117.",
+   "zh": "有现货商品 11 款（72 小时峰值 14 款）；可购量 355（峰值 2117）。"
+  },
+  "firstSeen": "2026-10-09T06:58:44.680Z",
+  "lastSeen": "2026-12-09T22:21:40.216Z",
+  "active": true
+ },
+ {
   "id": "source_down|irkobl",
   "rule": "source_down",
   "severity": "info",
@@ -18,7 +43,7 @@
    "zh": "HTTP 403"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-09T22:11:40.329Z",
+  "lastSeen": "2026-12-09T22:21:40.216Z",
   "active": true
  },
  {
@@ -65,7 +90,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-09T22:11:40.329Z",
+  "lastSeen": "2026-12-09T22:21:40.216Z",
   "active": true
  },
  {
@@ -164,31 +189,6 @@
   },
   "firstSeen": "2026-12-08T05:19:41.136Z",
   "lastSeen": "2026-12-08T08:20:32.560Z",
-  "active": false
- },
- {
-  "id": "stock|levofloxacin|shelekhov",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-07T16:41:10.757Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "levofloxacin",
-   "city": "shelekhov"
-  },
-  "value": 12,
-  "baseline": 14,
-  "title": {
-   "en": "Levofloxacin availability down 70% in Shelekhov",
-   "zh": "舍列霍夫左氧氟沙星可购量下降 70%"
-  },
-  "detail": {
-   "en": "In-stock products 12 vs 72h peak 14; availability count 409 vs peak 1353.",
-   "zh": "有现货商品 12 款（72 小时峰值 14 款）；可购量 409（峰值 1353）。"
-  },
-  "firstSeen": "2026-10-09T06:58:44.680Z",
-  "lastSeen": "2026-12-07T19:38:53.330Z",
   "active": false
  },
  {
