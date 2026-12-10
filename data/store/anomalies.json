@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|irkobl",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-10T03:52:30.192Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "irkobl"
+  },
+  "title": {
+   "en": "Irkutsk Oblast Ministry of Health unreachable (378 attempts)",
+   "zh": "伊尔库茨克州卫生部无法访问（连续 378 次）"
+  },
+  "detail": {
+   "en": "HTTP 403",
+   "zh": "HTTP 403"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-10T03:52:25.864Z",
+  "active": true
+ },
+ {
   "id": "source_down|rpn-site",
   "rule": "source_down",
   "severity": "info",
@@ -18,7 +40,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-10T03:42:26.361Z",
+  "lastSeen": "2026-12-10T03:52:25.864Z",
   "active": true
  },
  {
@@ -42,29 +64,7 @@
    "zh": "涨幅最大：Левофлоксацин 500мг 10 шт. таблетки покрытые пленочной оболочкой，₽156 → ₽253。"
   },
   "firstSeen": "2026-12-10T01:31:39.644Z",
-  "lastSeen": "2026-12-10T03:42:26.361Z",
-  "active": true
- },
- {
-  "id": "source_down|irkobl",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-09T23:51:43.583Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "irkobl"
-  },
-  "title": {
-   "en": "Irkutsk Oblast Ministry of Health unreachable (377 attempts)",
-   "zh": "伊尔库茨克州卫生部无法访问（连续 377 次）"
-  },
-  "detail": {
-   "en": "HTTP 403",
-   "zh": "HTTP 403"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-10T03:42:26.361Z",
+  "lastSeen": "2026-12-10T03:52:25.864Z",
   "active": true
  },
  {
