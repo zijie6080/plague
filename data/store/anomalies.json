@@ -1,5 +1,29 @@
 [
  {
+  "id": "jump|azithromycin|irkutsk|2026-12-10T04",
+  "rule": "price_jump",
+  "severity": "watch",
+  "t": "2026-12-10T04:44:56.095Z",
+  "subject": {
+   "type": "drug",
+   "drug": "azithromycin",
+   "city": "irkutsk"
+  },
+  "value": 103,
+  "baseline": 86,
+  "title": {
+   "en": "1 Azithromycin product(s) jumped ≥15% in Irkutsk",
+   "zh": "伊尔库茨克有 1 款阿奇霉素商品单次涨幅 ≥15%"
+  },
+  "detail": {
+   "en": "Largest: Азитромицин 500мг 3 шт. таблетки покрытые пленочной оболочкой ₽86 → ₽103.",
+   "zh": "涨幅最大：Азитромицин 500мг 3 шт. таблетки покрытые пленочной оболочкой，₽86 → ₽103。"
+  },
+  "firstSeen": "2026-12-10T04:42:25.507Z",
+  "lastSeen": "2026-12-10T04:42:25.507Z",
+  "active": true
+ },
+ {
   "id": "source_down|irkobl",
   "rule": "source_down",
   "severity": "info",
@@ -18,7 +42,7 @@
    "zh": "HTTP 403"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-10T04:32:26.055Z",
+  "lastSeen": "2026-12-10T04:42:25.507Z",
   "active": true
  },
  {
@@ -40,7 +64,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-10T04:32:26.055Z",
+  "lastSeen": "2026-12-10T04:42:25.507Z",
   "active": true
  },
  {
@@ -65,7 +89,7 @@
   },
   "firstSeen": "2026-12-10T01:31:39.644Z",
   "lastSeen": "2026-12-10T04:32:26.055Z",
-  "active": true
+  "active": false
  },
  {
   "id": "stock|levofloxacin|shelekhov",
