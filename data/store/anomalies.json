@@ -1,5 +1,130 @@
 [
  {
+  "id": "stock|levofloxacin|irkutsk",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-11T18:36:10.133Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "levofloxacin",
+   "city": "irkutsk"
+  },
+  "value": 17,
+  "baseline": 17,
+  "title": {
+   "en": "Levofloxacin availability down 98% in Irkutsk",
+   "zh": "伊尔库茨克左氧氟沙星可购量下降 98%"
+  },
+  "detail": {
+   "en": "In-stock products 17 vs 72h peak 17; availability count 38 vs peak 1605.",
+   "zh": "有现货商品 17 款（72 小时峰值 17 款）；可购量 38（峰值 1605）。"
+  },
+  "firstSeen": "2026-10-08T08:46:10.687Z",
+  "lastSeen": "2026-12-11T18:34:19.452Z",
+  "active": true
+ },
+ {
+  "id": "price|paracetamol|moscow",
+  "rule": "price_index",
+  "severity": "watch",
+  "t": "2026-12-11T18:36:10.133Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "paracetamol",
+   "city": "moscow"
+  },
+  "value": 110.3,
+  "baseline": 100,
+  "title": {
+   "en": "Paracetamol (control) price +10.3% in Moscow",
+   "zh": "莫斯科对乙酰氨基酚（对照）价格 +10.3%"
+  },
+  "detail": {
+   "en": "Median same-product price relative to first observation is 110.3 (100 = baseline). Thresholds: +10% watch, +25% alert.",
+   "zh": "同款商品价格中位数较首次观测为 110.3（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
+  },
+  "firstSeen": "2026-12-11T15:23:24.289Z",
+  "lastSeen": "2026-12-11T18:34:19.452Z",
+  "active": true
+ },
+ {
+  "id": "stock|levofloxacin|shelekhov",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-11T18:36:10.133Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "levofloxacin",
+   "city": "shelekhov"
+  },
+  "value": 9,
+  "baseline": 14,
+  "title": {
+   "en": "Levofloxacin availability down 93% in Shelekhov",
+   "zh": "舍列霍夫左氧氟沙星可购量下降 93%"
+  },
+  "detail": {
+   "en": "In-stock products 9 vs 72h peak 14; availability count 158 vs peak 2117.",
+   "zh": "有现货商品 9 款（72 小时峰值 14 款）；可购量 158（峰值 2117）。"
+  },
+  "firstSeen": "2026-10-09T06:58:44.680Z",
+  "lastSeen": "2026-12-11T18:34:19.452Z",
+  "active": true
+ },
+ {
+  "id": "stock|ciprofloxacin|irkutsk",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-11T18:36:10.133Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "ciprofloxacin",
+   "city": "irkutsk"
+  },
+  "value": 13,
+  "baseline": 13,
+  "title": {
+   "en": "Ciprofloxacin availability down 60% in Irkutsk",
+   "zh": "伊尔库茨克环丙沙星可购量下降 60%"
+  },
+  "detail": {
+   "en": "In-stock products 13 vs 72h peak 13; availability count 74 vs peak 185.",
+   "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 74（峰值 185）。"
+  },
+  "firstSeen": "2026-10-08T02:25:39.889Z",
+  "lastSeen": "2026-12-11T18:34:19.452Z",
+  "active": true
+ },
+ {
+  "id": "stock|ciprofloxacin|shelekhov",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-11T18:36:10.133Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "ciprofloxacin",
+   "city": "shelekhov"
+  },
+  "value": 10,
+  "baseline": 11,
+  "title": {
+   "en": "Ciprofloxacin availability down 69% in Shelekhov",
+   "zh": "舍列霍夫环丙沙星可购量下降 69%"
+  },
+  "detail": {
+   "en": "In-stock products 10 vs 72h peak 11; availability count 167 vs peak 541.",
+   "zh": "有现货商品 10 款（72 小时峰值 11 款）；可购量 167（峰值 541）。"
+  },
+  "firstSeen": "2026-10-14T04:06:03.385Z",
+  "lastSeen": "2026-12-11T18:34:19.452Z",
+  "active": true
+ },
+ {
   "id": "source_down|irkobl",
   "rule": "source_down",
   "severity": "info",
@@ -18,57 +143,7 @@
    "zh": "HTTP 403"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-11T18:24:19.359Z",
-  "active": true
- },
- {
-  "id": "stock|levofloxacin|irkutsk",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-11T15:25:24.737Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "levofloxacin",
-   "city": "irkutsk"
-  },
-  "value": 17,
-  "baseline": 17,
-  "title": {
-   "en": "Levofloxacin availability down 98% in Irkutsk",
-   "zh": "伊尔库茨克左氧氟沙星可购量下降 98%"
-  },
-  "detail": {
-   "en": "In-stock products 17 vs 72h peak 17; availability count 38 vs peak 1605.",
-   "zh": "有现货商品 17 款（72 小时峰值 17 款）；可购量 38（峰值 1605）。"
-  },
-  "firstSeen": "2026-10-08T08:46:10.687Z",
-  "lastSeen": "2026-12-11T18:24:19.359Z",
-  "active": true
- },
- {
-  "id": "price|paracetamol|moscow",
-  "rule": "price_index",
-  "severity": "watch",
-  "t": "2026-12-11T15:25:24.737Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "paracetamol",
-   "city": "moscow"
-  },
-  "value": 110.3,
-  "baseline": 100,
-  "title": {
-   "en": "Paracetamol (control) price +10.3% in Moscow",
-   "zh": "莫斯科对乙酰氨基酚（对照）价格 +10.3%"
-  },
-  "detail": {
-   "en": "Median same-product price relative to first observation is 110.3 (100 = baseline). Thresholds: +10% watch, +25% alert.",
-   "zh": "同款商品价格中位数较首次观测为 110.3（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
-  },
-  "firstSeen": "2026-12-11T15:23:24.289Z",
-  "lastSeen": "2026-12-11T18:24:19.359Z",
+  "lastSeen": "2026-12-11T18:34:19.452Z",
   "active": true
  },
  {
@@ -90,7 +165,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-11T18:24:19.359Z",
+  "lastSeen": "2026-12-11T18:34:19.452Z",
   "active": true
  },
  {
@@ -139,31 +214,6 @@
   },
   "firstSeen": "2026-12-10T01:31:39.644Z",
   "lastSeen": "2026-12-10T04:32:26.055Z",
-  "active": false
- },
- {
-  "id": "stock|levofloxacin|shelekhov",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-09T22:23:42.999Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "levofloxacin",
-   "city": "shelekhov"
-  },
-  "value": 11,
-  "baseline": 14,
-  "title": {
-   "en": "Levofloxacin availability down 83% in Shelekhov",
-   "zh": "舍列霍夫左氧氟沙星可购量下降 83%"
-  },
-  "detail": {
-   "en": "In-stock products 11 vs 72h peak 14; availability count 355 vs peak 2117.",
-   "zh": "有现货商品 11 款（72 小时峰值 14 款）；可购量 355（峰值 2117）。"
-  },
-  "firstSeen": "2026-10-09T06:58:44.680Z",
-  "lastSeen": "2026-12-10T01:21:39.660Z",
   "active": false
  },
  {
@@ -287,31 +337,6 @@
   },
   "firstSeen": "2026-12-08T05:19:41.136Z",
   "lastSeen": "2026-12-08T08:20:32.560Z",
-  "active": false
- },
- {
-  "id": "stock|ciprofloxacin|irkutsk",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-07T16:41:10.757Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "ciprofloxacin",
-   "city": "irkutsk"
-  },
-  "value": 13,
-  "baseline": 13,
-  "title": {
-   "en": "Ciprofloxacin availability down 85% in Irkutsk",
-   "zh": "伊尔库茨克环丙沙星可购量下降 85%"
-  },
-  "detail": {
-   "en": "In-stock products 13 vs 72h peak 13; availability count 41 vs peak 280.",
-   "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 41（峰值 280）。"
-  },
-  "firstSeen": "2026-10-08T02:25:39.889Z",
-  "lastSeen": "2026-12-07T19:38:53.330Z",
   "active": false
  },
  {
@@ -1047,31 +1072,6 @@
    "zh": "有现货商品 1 款（72 小时峰值 1 款）；可购量 1（峰值 267）。"
   },
   "firstSeen": "2026-10-08T02:25:39.889Z",
-  "lastSeen": "2026-11-30T10:23:08.162Z",
-  "active": false
- },
- {
-  "id": "stock|ciprofloxacin|shelekhov",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-11-30T07:54:09.214Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "ciprofloxacin",
-   "city": "shelekhov"
-  },
-  "value": 11,
-  "baseline": 11,
-  "title": {
-   "en": "Ciprofloxacin availability down 74% in Shelekhov",
-   "zh": "舍列霍夫环丙沙星可购量下降 74%"
-  },
-  "detail": {
-   "en": "In-stock products 11 vs 72h peak 11; availability count 789 vs peak 2992.",
-   "zh": "有现货商品 11 款（72 小时峰值 11 款）；可购量 789（峰值 2992）。"
-  },
-  "firstSeen": "2026-10-14T04:06:03.385Z",
   "lastSeen": "2026-11-30T10:23:08.162Z",
   "active": false
  },
