@@ -2,6 +2,14 @@
  "rpn-telegram": {
   "runs": [
    {
+    "t": "2026-12-11T19:14:20.124Z",
+    "ok": true,
+    "ms": 689,
+    "n": 0,
+    "fresh": 0,
+    "status": 200
+   },
+   {
     "t": "2026-12-11T19:04:20.025Z",
     "ok": true,
     "ms": 1012,
@@ -760,27 +768,27 @@
     "n": 0,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-11T03:09:26.226Z",
-    "ok": true,
-    "ms": 637,
-    "n": 0,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2026-12-11T19:04:20.025Z",
+  "lastRun": "2026-12-11T19:14:20.124Z",
   "lastStatus": 200,
-  "lastMs": 1012,
+  "lastMs": 689,
   "lastError": null,
   "idle": false,
-  "lastOk": "2026-12-11T19:04:20.025Z",
+  "lastOk": "2026-12-11T19:14:20.124Z",
   "consecutiveFailures": 0,
   "lastItems": 0
  },
  "rpn-site": {
   "runs": [
+   {
+    "t": "2026-12-11T19:14:42.606Z",
+    "ok": false,
+    "ms": 10494,
+    "n": 0,
+    "fresh": 0,
+    "status": 0
+   },
    {
     "t": "2026-12-11T15:13:47.105Z",
     "ok": false,
@@ -1540,22 +1548,14 @@
     "n": 0,
     "fresh": 0,
     "status": 0
-   },
-   {
-    "t": "2026-11-25T13:31:18.702Z",
-    "ok": false,
-    "ms": 10496,
-    "n": 0,
-    "fresh": 0,
-    "status": 0
    }
   ],
-  "lastRun": "2026-12-11T15:13:47.105Z",
+  "lastRun": "2026-12-11T19:14:42.606Z",
   "lastStatus": 0,
-  "lastMs": 10492,
+  "lastMs": 10494,
   "lastError": "UND_ERR_CONNECT_TIMEOUT",
   "idle": false,
-  "consecutiveFailures": 386,
+  "consecutiveFailures": 387,
   "lastItems": 0
  },
  "rpn-38": {
@@ -7020,6 +7020,14 @@
  "who-pdf": {
   "runs": [
    {
+    "t": "2026-12-11T19:14:42.607Z",
+    "ok": true,
+    "ms": 0,
+    "n": 0,
+    "fresh": 0,
+    "status": 0
+   },
+   {
     "t": "2026-12-11T16:13:28.241Z",
     "ok": true,
     "ms": 0,
@@ -7778,27 +7786,27 @@
     "n": 0,
     "fresh": 0,
     "status": 0
-   },
-   {
-    "t": "2026-11-29T17:28:17.743Z",
-    "ok": true,
-    "ms": 0,
-    "n": 0,
-    "fresh": 0,
-    "status": 0
    }
   ],
-  "lastRun": "2026-12-11T16:13:28.241Z",
+  "lastRun": "2026-12-11T19:14:42.607Z",
   "lastStatus": 0,
   "lastMs": 0,
   "lastError": null,
   "idle": true,
-  "lastOk": "2026-12-11T16:13:28.241Z",
+  "lastOk": "2026-12-11T19:14:42.607Z",
   "consecutiveFailures": 0,
   "lastItems": 0
  },
  "gnews-en": {
   "runs": [
+   {
+    "t": "2026-12-11T19:14:42.850Z",
+    "ok": true,
+    "ms": 238,
+    "n": 1,
+    "fresh": 0,
+    "status": 200
+   },
    {
     "t": "2026-12-11T19:04:20.272Z",
     "ok": true,
@@ -8558,27 +8566,27 @@
     "n": 2,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-11T02:29:26.484Z",
-    "ok": true,
-    "ms": 308,
-    "n": 2,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2026-12-11T19:04:20.272Z",
+  "lastRun": "2026-12-11T19:14:42.850Z",
   "lastStatus": 200,
-  "lastMs": 239,
+  "lastMs": 238,
   "lastError": null,
   "idle": false,
-  "lastOk": "2026-12-11T19:04:20.272Z",
+  "lastOk": "2026-12-11T19:14:42.850Z",
   "consecutiveFailures": 0,
   "lastItems": 1
  },
  "gnews-ru": {
   "runs": [
+   {
+    "t": "2026-12-11T19:14:43.046Z",
+    "ok": true,
+    "ms": 194,
+    "n": 1,
+    "fresh": 0,
+    "status": 200
+   },
    {
     "t": "2026-12-11T19:04:20.508Z",
     "ok": true,
@@ -9338,22 +9346,14 @@
     "n": 1,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-11T02:29:26.674Z",
-    "ok": true,
-    "ms": 188,
-    "n": 1,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2026-12-11T19:04:20.508Z",
+  "lastRun": "2026-12-11T19:14:43.046Z",
   "lastStatus": 200,
-  "lastMs": 233,
+  "lastMs": 194,
   "lastError": null,
   "idle": false,
-  "lastOk": "2026-12-11T19:04:20.508Z",
+  "lastOk": "2026-12-11T19:14:43.046Z",
   "consecutiveFailures": 0,
   "lastItems": 1
  },
@@ -14820,6 +14820,14 @@
  "gnews-official": {
   "runs": [
    {
+    "t": "2026-12-11T19:14:43.582Z",
+    "ok": true,
+    "ms": 500,
+    "n": 1,
+    "fresh": 0,
+    "status": 200
+   },
+   {
     "t": "2026-12-11T18:54:24.060Z",
     "ok": true,
     "ms": 548,
@@ -15578,22 +15586,14 @@
     "n": 1,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-10T11:06:34.421Z",
-    "ok": true,
-    "ms": 471,
-    "n": 1,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2026-12-11T18:54:24.060Z",
+  "lastRun": "2026-12-11T19:14:43.582Z",
   "lastStatus": 200,
-  "lastMs": 548,
+  "lastMs": 500,
   "lastError": null,
   "idle": false,
-  "lastOk": "2026-12-11T18:54:24.060Z",
+  "lastOk": "2026-12-11T19:14:43.582Z",
   "consecutiveFailures": 0,
   "lastItems": 1
  },

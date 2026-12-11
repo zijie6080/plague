@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|rpn-site",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-11T19:14:42.606Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-site"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · press releases unreachable (387 attempts)",
+   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 387 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-11T19:14:19.432Z",
+  "active": true
+ },
+ {
   "id": "stock|levofloxacin|irkutsk",
   "rule": "availability_drop",
   "severity": "watch",
@@ -21,7 +43,7 @@
    "zh": "有现货商品 17 款（72 小时峰值 17 款）；可购量 38（峰值 1605）。"
   },
   "firstSeen": "2026-10-08T08:46:10.687Z",
-  "lastSeen": "2026-12-11T19:04:19.011Z",
+  "lastSeen": "2026-12-11T19:14:19.432Z",
   "active": true
  },
  {
@@ -46,7 +68,7 @@
    "zh": "同款商品价格中位数较首次观测为 110.3（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
   },
   "firstSeen": "2026-12-11T15:23:24.289Z",
-  "lastSeen": "2026-12-11T19:04:19.011Z",
+  "lastSeen": "2026-12-11T19:14:19.432Z",
   "active": true
  },
  {
@@ -71,7 +93,7 @@
    "zh": "有现货商品 9 款（72 小时峰值 14 款）；可购量 158（峰值 2117）。"
   },
   "firstSeen": "2026-10-09T06:58:44.680Z",
-  "lastSeen": "2026-12-11T19:04:19.011Z",
+  "lastSeen": "2026-12-11T19:14:19.432Z",
   "active": true
  },
  {
@@ -96,7 +118,7 @@
    "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 74（峰值 185）。"
   },
   "firstSeen": "2026-10-08T02:25:39.889Z",
-  "lastSeen": "2026-12-11T19:04:19.011Z",
+  "lastSeen": "2026-12-11T19:14:19.432Z",
   "active": true
  },
  {
@@ -121,7 +143,7 @@
    "zh": "有现货商品 10 款（72 小时峰值 11 款）；可购量 167（峰值 541）。"
   },
   "firstSeen": "2026-10-14T04:06:03.385Z",
-  "lastSeen": "2026-12-11T19:04:19.011Z",
+  "lastSeen": "2026-12-11T19:14:19.432Z",
   "active": true
  },
  {
@@ -143,29 +165,7 @@
    "zh": "HTTP 403"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-11T19:04:19.011Z",
-  "active": true
- },
- {
-  "id": "source_down|rpn-site",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-11T15:13:47.105Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-site"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · press releases unreachable (386 attempts)",
-   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 386 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-11T19:04:19.011Z",
+  "lastSeen": "2026-12-11T19:14:19.432Z",
   "active": true
  },
  {
