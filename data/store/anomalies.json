@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|rpn-site",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-12T07:28:29.539Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-site"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · press releases unreachable (390 attempts)",
+   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 390 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-12T07:28:06.191Z",
+  "active": true
+ },
+ {
   "id": "stock|levofloxacin|irkutsk",
   "rule": "availability_drop",
   "severity": "watch",
@@ -21,7 +43,7 @@
    "zh": "有现货商品 17 款（72 小时峰值 17 款）；可购量 32（峰值 1605）。"
   },
   "firstSeen": "2026-10-08T08:46:10.687Z",
-  "lastSeen": "2026-12-12T07:18:06.359Z",
+  "lastSeen": "2026-12-12T07:28:06.191Z",
   "active": true
  },
  {
@@ -46,7 +68,7 @@
    "zh": "同款商品价格中位数较首次观测为 110.3（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
   },
   "firstSeen": "2026-12-11T15:23:24.289Z",
-  "lastSeen": "2026-12-12T07:18:06.359Z",
+  "lastSeen": "2026-12-12T07:28:06.191Z",
   "active": true
  },
  {
@@ -68,29 +90,7 @@
    "zh": "HTTP 0"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-12T07:18:06.359Z",
-  "active": true
- },
- {
-  "id": "source_down|rpn-site",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-12T03:25:32.094Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-site"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · press releases unreachable (389 attempts)",
-   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 389 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-12T07:18:06.359Z",
+  "lastSeen": "2026-12-12T07:28:06.191Z",
   "active": true
  },
  {
