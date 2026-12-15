@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|rpn-site",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-15T08:35:47.510Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-site"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · press releases unreachable (408 attempts)",
+   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 408 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-15T08:35:24.024Z",
+  "active": true
+ },
+ {
   "id": "price|paracetamol|moscow",
   "rule": "price_index",
   "severity": "watch",
@@ -21,7 +43,7 @@
    "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
   },
   "firstSeen": "2026-12-11T15:23:24.289Z",
-  "lastSeen": "2026-12-15T08:25:23.866Z",
+  "lastSeen": "2026-12-15T08:35:24.024Z",
   "active": true
  },
  {
@@ -46,7 +68,7 @@
    "zh": "有现货商品 14 款（72 小时峰值 15 款）；可购量 164（峰值 1190）。"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-15T08:25:23.866Z",
+  "lastSeen": "2026-12-15T08:35:24.024Z",
   "active": true
  },
  {
@@ -71,7 +93,7 @@
    "zh": "有现货商品 20 款（72 小时峰值 20 款）；可购量 148（峰值 21347）。"
   },
   "firstSeen": "2026-10-23T18:23:28.300Z",
-  "lastSeen": "2026-12-15T08:25:23.866Z",
+  "lastSeen": "2026-12-15T08:35:24.024Z",
   "active": true
  },
  {
@@ -96,7 +118,7 @@
    "zh": "有现货商品 6 款（72 小时峰值 14 款）；可购量 13（峰值 1980）。"
   },
   "firstSeen": "2026-10-09T06:58:44.680Z",
-  "lastSeen": "2026-12-15T08:25:23.866Z",
+  "lastSeen": "2026-12-15T08:35:24.024Z",
   "active": true
  },
  {
@@ -121,29 +143,7 @@
    "zh": "有现货商品 17 款（72 小时峰值 22 款）；可购量 44（峰值 533）。"
   },
   "firstSeen": "2026-10-09T06:58:44.680Z",
-  "lastSeen": "2026-12-15T08:25:23.866Z",
-  "active": true
- },
- {
-  "id": "source_down|rpn-site",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-15T04:25:47.174Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-site"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · press releases unreachable (407 attempts)",
-   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 407 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-15T08:25:23.866Z",
+  "lastSeen": "2026-12-15T08:35:24.024Z",
   "active": true
  },
  {
@@ -165,7 +165,7 @@
   },
   "excerpt": [],
   "firstSeen": "2026-12-14T14:30:31.987Z",
-  "lastSeen": "2026-12-15T08:25:23.866Z",
+  "lastSeen": "2026-12-15T08:35:24.024Z",
   "active": true
  },
  {
