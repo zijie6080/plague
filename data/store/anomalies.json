@@ -3,7 +3,7 @@
   "id": "price|paracetamol|moscow",
   "rule": "price_index",
   "severity": "watch",
-  "t": "2026-12-15T17:19:54.489Z",
+  "t": "2026-12-15T20:28:39.110Z",
   "persistent": true,
   "subject": {
    "type": "drug",
@@ -21,7 +21,32 @@
    "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
   },
   "firstSeen": "2026-12-11T15:23:24.289Z",
-  "lastSeen": "2026-12-15T20:16:57.164Z",
+  "lastSeen": "2026-12-15T20:26:56.932Z",
+  "active": true
+ },
+ {
+  "id": "stock|ciprofloxacin|moscow",
+  "rule": "availability_drop",
+  "severity": "info",
+  "t": "2026-12-15T20:28:39.110Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "ciprofloxacin",
+   "city": "moscow"
+  },
+  "value": 20,
+  "baseline": 20,
+  "title": {
+   "en": "Ciprofloxacin availability down 99% in Moscow",
+   "zh": "莫斯科环丙沙星可购量下降 99%"
+  },
+  "detail": {
+   "en": "In-stock products 20 vs 72h peak 20; availability count 148 vs peak 21347.",
+   "zh": "有现货商品 20 款（72 小时峰值 20 款）；可购量 148（峰值 21347）。"
+  },
+  "firstSeen": "2026-10-23T18:23:28.300Z",
+  "lastSeen": "2026-12-15T20:26:56.932Z",
   "active": true
  },
  {
@@ -43,7 +68,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-15T20:16:57.164Z",
+  "lastSeen": "2026-12-15T20:26:56.932Z",
   "active": true
  },
  {
@@ -69,31 +94,6 @@
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
   "lastSeen": "2026-12-15T16:36:56.430Z",
-  "active": false
- },
- {
-  "id": "stock|ciprofloxacin|moscow",
-  "rule": "availability_drop",
-  "severity": "info",
-  "t": "2026-12-15T14:07:55.286Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "ciprofloxacin",
-   "city": "moscow"
-  },
-  "value": 20,
-  "baseline": 20,
-  "title": {
-   "en": "Ciprofloxacin availability down 99% in Moscow",
-   "zh": "莫斯科环丙沙星可购量下降 99%"
-  },
-  "detail": {
-   "en": "In-stock products 20 vs 72h peak 20; availability count 148 vs peak 21347.",
-   "zh": "有现货商品 20 款（72 小时峰值 20 款）；可购量 148（峰值 21347）。"
-  },
-  "firstSeen": "2026-10-23T18:23:28.300Z",
-  "lastSeen": "2026-12-15T17:06:56.619Z",
   "active": false
  },
  {
@@ -165,7 +165,7 @@
   },
   "excerpt": [],
   "firstSeen": "2026-12-14T14:30:31.987Z",
-  "lastSeen": "2026-12-15T20:16:57.164Z",
+  "lastSeen": "2026-12-15T20:26:56.932Z",
   "active": true
  },
  {
