@@ -1,5 +1,55 @@
 [
  {
+  "id": "price|paracetamol|moscow",
+  "rule": "price_index",
+  "severity": "watch",
+  "t": "2026-12-16T02:33:30.829Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "paracetamol",
+   "city": "moscow"
+  },
+  "value": 112.1,
+  "baseline": 100,
+  "title": {
+   "en": "Paracetamol (control) price +12.1% in Moscow",
+   "zh": "莫斯科对乙酰氨基酚（对照）价格 +12.1%"
+  },
+  "detail": {
+   "en": "Median same-product price relative to first observation is 112.1 (100 = baseline). Thresholds: +10% watch, +25% alert.",
+   "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
+  },
+  "firstSeen": "2026-12-11T15:23:24.289Z",
+  "lastSeen": "2026-12-16T02:30:55.037Z",
+  "active": true
+ },
+ {
+  "id": "stock|levofloxacin|shelekhov",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-16T02:33:30.829Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "levofloxacin",
+   "city": "shelekhov"
+  },
+  "value": 11,
+  "baseline": 14,
+  "title": {
+   "en": "Levofloxacin availability down 84% in Shelekhov",
+   "zh": "舍列霍夫左氧氟沙星可购量下降 84%"
+  },
+  "detail": {
+   "en": "In-stock products 11 vs 72h peak 14; availability count 312 vs peak 1975.",
+   "zh": "有现货商品 11 款（72 小时峰值 14 款）；可购量 312（峰值 1975）。"
+  },
+  "firstSeen": "2026-10-09T06:58:44.680Z",
+  "lastSeen": "2026-12-16T02:30:55.037Z",
+  "active": true
+ },
+ {
   "id": "source_down|rpn-site",
   "rule": "source_down",
   "severity": "info",
@@ -18,32 +68,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-16T02:20:54.631Z",
-  "active": true
- },
- {
-  "id": "price|paracetamol|moscow",
-  "rule": "price_index",
-  "severity": "watch",
-  "t": "2026-12-15T23:31:27.763Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "paracetamol",
-   "city": "moscow"
-  },
-  "value": 112.1,
-  "baseline": 100,
-  "title": {
-   "en": "Paracetamol (control) price +12.1% in Moscow",
-   "zh": "莫斯科对乙酰氨基酚（对照）价格 +12.1%"
-  },
-  "detail": {
-   "en": "Median same-product price relative to first observation is 112.1 (100 = baseline). Thresholds: +10% watch, +25% alert.",
-   "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
-  },
-  "firstSeen": "2026-12-11T15:23:24.289Z",
-  "lastSeen": "2026-12-16T02:20:54.631Z",
+  "lastSeen": "2026-12-16T02:30:55.037Z",
   "active": true
  },
  {
@@ -69,7 +94,7 @@
   },
   "firstSeen": "2026-10-23T18:23:28.300Z",
   "lastSeen": "2026-12-16T02:20:54.631Z",
-  "active": true
+  "active": false
  },
  {
   "id": "stock|amoxiclav|shelekhov",
@@ -94,31 +119,6 @@
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
   "lastSeen": "2026-12-15T16:36:56.430Z",
-  "active": false
- },
- {
-  "id": "stock|levofloxacin|shelekhov",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-15T14:07:55.286Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "levofloxacin",
-   "city": "shelekhov"
-  },
-  "value": 10,
-  "baseline": 14,
-  "title": {
-   "en": "Levofloxacin availability down 90% in Shelekhov",
-   "zh": "舍列霍夫左氧氟沙星可购量下降 90%"
-  },
-  "detail": {
-   "en": "In-stock products 10 vs 72h peak 14; availability count 191 vs peak 1980.",
-   "zh": "有现货商品 10 款（72 小时峰值 14 款）；可购量 191（峰值 1980）。"
-  },
-  "firstSeen": "2026-10-09T06:58:44.680Z",
-  "lastSeen": "2026-12-15T17:06:56.619Z",
   "active": false
  },
  {
@@ -165,7 +165,7 @@
   },
   "excerpt": [],
   "firstSeen": "2026-12-14T14:30:31.987Z",
-  "lastSeen": "2026-12-16T02:20:54.631Z",
+  "lastSeen": "2026-12-16T02:30:55.037Z",
   "active": true
  },
  {
