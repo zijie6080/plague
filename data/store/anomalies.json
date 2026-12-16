@@ -1,5 +1,78 @@
 [
  {
+  "id": "price|paracetamol|moscow",
+  "rule": "price_index",
+  "severity": "watch",
+  "t": "2026-12-16T05:42:39.115Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "paracetamol",
+   "city": "moscow"
+  },
+  "value": 112.1,
+  "baseline": 100,
+  "title": {
+   "en": "Paracetamol (control) price +12.1% in Moscow",
+   "zh": "莫斯科对乙酰氨基酚（对照）价格 +12.1%"
+  },
+  "detail": {
+   "en": "Median same-product price relative to first observation is 112.1 (100 = baseline). Thresholds: +10% watch, +25% alert.",
+   "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
+  },
+  "firstSeen": "2026-12-11T15:23:24.289Z",
+  "lastSeen": "2026-12-16T05:40:54.554Z",
+  "active": true
+ },
+ {
+  "id": "jump|ciprofloxacin|irkutsk|2026-12-16T05",
+  "rule": "price_jump",
+  "severity": "watch",
+  "t": "2026-12-16T05:42:39.115Z",
+  "subject": {
+   "type": "drug",
+   "drug": "ciprofloxacin",
+   "city": "irkutsk"
+  },
+  "value": 588,
+  "baseline": 103,
+  "title": {
+   "en": "1 Ciprofloxacin product(s) jumped ≥15% in Irkutsk",
+   "zh": "伊尔库茨克有 1 款环丙沙星商品单次涨幅 ≥15%"
+  },
+  "detail": {
+   "en": "Largest: Цифран ст 500мг + 600мг 10 шт. таблетки покрытые оболочкой ₽103 → ₽588.",
+   "zh": "涨幅最大：Цифран ст 500мг + 600мг 10 шт. таблетки покрытые оболочкой，₽103 → ₽588。"
+  },
+  "firstSeen": "2026-12-16T05:40:54.554Z",
+  "lastSeen": "2026-12-16T05:40:54.554Z",
+  "active": true
+ },
+ {
+  "id": "jump|ciprofloxacin|shelekhov|2026-12-16T05",
+  "rule": "price_jump",
+  "severity": "watch",
+  "t": "2026-12-16T05:42:39.115Z",
+  "subject": {
+   "type": "drug",
+   "drug": "ciprofloxacin",
+   "city": "shelekhov"
+  },
+  "value": 631,
+  "baseline": 103,
+  "title": {
+   "en": "1 Ciprofloxacin product(s) jumped ≥15% in Shelekhov",
+   "zh": "舍列霍夫有 1 款环丙沙星商品单次涨幅 ≥15%"
+  },
+  "detail": {
+   "en": "Largest: Цифран ст 500мг + 600мг 10 шт. таблетки покрытые оболочкой ₽103 → ₽631.",
+   "zh": "涨幅最大：Цифран ст 500мг + 600мг 10 шт. таблетки покрытые оболочкой，₽103 → ₽631。"
+  },
+  "firstSeen": "2026-12-16T05:40:54.554Z",
+  "lastSeen": "2026-12-16T05:40:54.554Z",
+  "active": true
+ },
+ {
   "id": "source_down|rpn-site",
   "rule": "source_down",
   "severity": "info",
@@ -18,32 +91,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-16T05:30:54.710Z",
-  "active": true
- },
- {
-  "id": "price|paracetamol|moscow",
-  "rule": "price_index",
-  "severity": "watch",
-  "t": "2026-12-16T02:33:30.829Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "paracetamol",
-   "city": "moscow"
-  },
-  "value": 112.1,
-  "baseline": 100,
-  "title": {
-   "en": "Paracetamol (control) price +12.1% in Moscow",
-   "zh": "莫斯科对乙酰氨基酚（对照）价格 +12.1%"
-  },
-  "detail": {
-   "en": "Median same-product price relative to first observation is 112.1 (100 = baseline). Thresholds: +10% watch, +25% alert.",
-   "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
-  },
-  "firstSeen": "2026-12-11T15:23:24.289Z",
-  "lastSeen": "2026-12-16T05:30:54.710Z",
+  "lastSeen": "2026-12-16T05:40:54.554Z",
   "active": true
  },
  {
@@ -69,7 +117,7 @@
   },
   "firstSeen": "2026-10-09T06:58:44.680Z",
   "lastSeen": "2026-12-16T05:30:54.710Z",
-  "active": true
+  "active": false
  },
  {
   "id": "stock|ciprofloxacin|moscow",
@@ -165,7 +213,7 @@
   },
   "excerpt": [],
   "firstSeen": "2026-12-14T14:30:31.987Z",
-  "lastSeen": "2026-12-16T05:30:54.710Z",
+  "lastSeen": "2026-12-16T05:40:54.554Z",
   "active": true
  },
  {
