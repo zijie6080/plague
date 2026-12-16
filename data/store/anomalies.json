@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|rpn-site",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-16T00:50:13.060Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-site"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · press releases unreachable (412 attempts)",
+   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 412 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-16T00:49:49.854Z",
+  "active": true
+ },
+ {
   "id": "price|paracetamol|moscow",
   "rule": "price_index",
   "severity": "watch",
@@ -21,7 +43,7 @@
    "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
   },
   "firstSeen": "2026-12-11T15:23:24.289Z",
-  "lastSeen": "2026-12-16T00:39:50.331Z",
+  "lastSeen": "2026-12-16T00:49:49.854Z",
   "active": true
  },
  {
@@ -46,29 +68,7 @@
    "zh": "有现货商品 20 款（72 小时峰值 20 款）；可购量 148（峰值 21347）。"
   },
   "firstSeen": "2026-10-23T18:23:28.300Z",
-  "lastSeen": "2026-12-16T00:39:50.331Z",
-  "active": true
- },
- {
-  "id": "source_down|rpn-site",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-15T20:40:13.518Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-site"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · press releases unreachable (411 attempts)",
-   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 411 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-16T00:39:50.331Z",
+  "lastSeen": "2026-12-16T00:49:49.854Z",
   "active": true
  },
  {
@@ -165,7 +165,7 @@
   },
   "excerpt": [],
   "firstSeen": "2026-12-14T14:30:31.987Z",
-  "lastSeen": "2026-12-16T00:39:50.331Z",
+  "lastSeen": "2026-12-16T00:49:49.854Z",
   "active": true
  },
  {
