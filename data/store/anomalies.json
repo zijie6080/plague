@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|rpn-site",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-16T13:02:23.608Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-site"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · press releases unreachable (415 attempts)",
+   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 415 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-16T13:02:00.097Z",
+  "active": true
+ },
+ {
   "id": "price|paracetamol|moscow",
   "rule": "price_index",
   "severity": "watch",
@@ -21,29 +43,7 @@
    "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
   },
   "firstSeen": "2026-12-11T15:23:24.289Z",
-  "lastSeen": "2026-12-16T12:51:59.909Z",
-  "active": true
- },
- {
-  "id": "source_down|rpn-site",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-16T08:52:22.761Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-site"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · press releases unreachable (414 attempts)",
-   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 414 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-16T12:51:59.909Z",
+  "lastSeen": "2026-12-16T13:02:00.097Z",
   "active": true
  },
  {
@@ -213,7 +213,7 @@
   },
   "excerpt": [],
   "firstSeen": "2026-12-14T14:30:31.987Z",
-  "lastSeen": "2026-12-16T12:51:59.909Z",
+  "lastSeen": "2026-12-16T13:02:00.097Z",
   "active": true
  },
  {
