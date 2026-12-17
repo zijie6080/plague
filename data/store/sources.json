@@ -2,6 +2,14 @@
  "rpn-telegram": {
   "runs": [
    {
+    "t": "2026-12-17T05:20:43.146Z",
+    "ok": true,
+    "ms": 737,
+    "n": 0,
+    "fresh": 0,
+    "status": 200
+   },
+   {
     "t": "2026-12-17T05:10:42.930Z",
     "ok": true,
     "ms": 902,
@@ -760,27 +768,27 @@
     "n": 0,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-16T13:13:12.313Z",
-    "ok": true,
-    "ms": 630,
-    "n": 0,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2026-12-17T05:10:42.930Z",
+  "lastRun": "2026-12-17T05:20:43.146Z",
   "lastStatus": 200,
-  "lastMs": 902,
+  "lastMs": 737,
   "lastError": null,
   "idle": false,
-  "lastOk": "2026-12-17T05:10:42.930Z",
+  "lastOk": "2026-12-17T05:20:43.146Z",
   "consecutiveFailures": 0,
   "lastItems": 0
  },
  "rpn-site": {
   "runs": [
+   {
+    "t": "2026-12-17T05:21:05.630Z",
+    "ok": false,
+    "ms": 10494,
+    "n": 0,
+    "fresh": 0,
+    "status": 0
+   },
    {
     "t": "2026-12-17T01:11:05.442Z",
     "ok": false,
@@ -1540,26 +1548,26 @@
     "n": 0,
     "fresh": 0,
     "status": 0
-   },
-   {
-    "t": "2026-11-30T23:15:07.134Z",
-    "ok": false,
-    "ms": 10494,
-    "n": 0,
-    "fresh": 0,
-    "status": 0
    }
   ],
-  "lastRun": "2026-12-17T01:11:05.442Z",
+  "lastRun": "2026-12-17T05:21:05.630Z",
   "lastStatus": 0,
-  "lastMs": 10495,
+  "lastMs": 10494,
   "lastError": "UND_ERR_CONNECT_TIMEOUT",
   "idle": false,
-  "consecutiveFailures": 418,
+  "consecutiveFailures": 419,
   "lastItems": 0
  },
  "rpn-38": {
   "runs": [
+   {
+    "t": "2026-12-17T05:21:08.815Z",
+    "ok": true,
+    "ms": 3183,
+    "n": 0,
+    "fresh": 0,
+    "status": 200
+   },
    {
     "t": "2026-12-17T04:50:46.689Z",
     "ok": true,
@@ -2319,27 +2327,27 @@
     "n": 0,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-15T04:35:28.565Z",
-    "ok": true,
-    "ms": 3642,
-    "n": 0,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2026-12-17T04:50:46.689Z",
+  "lastRun": "2026-12-17T05:21:08.815Z",
   "lastStatus": 200,
-  "lastMs": 4142,
+  "lastMs": 3183,
   "lastError": null,
   "idle": false,
   "consecutiveFailures": 0,
   "lastItems": 0,
-  "lastOk": "2026-12-17T04:50:46.689Z"
+  "lastOk": "2026-12-17T05:21:08.815Z"
  },
  "irkobl": {
   "runs": [
+   {
+    "t": "2026-12-17T05:21:31.302Z",
+    "ok": false,
+    "ms": 10495,
+    "n": 0,
+    "fresh": 0,
+    "status": 0
+   },
    {
     "t": "2026-12-17T01:12:06.944Z",
     "ok": false,
@@ -3099,27 +3107,27 @@
     "n": 0,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-14T22:34:32.920Z",
-    "ok": true,
-    "ms": 1780,
-    "n": 0,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2026-12-17T01:12:06.944Z",
+  "lastRun": "2026-12-17T05:21:31.302Z",
   "lastStatus": 0,
-  "lastMs": 30000,
-  "lastError": "AbortError",
+  "lastMs": 10495,
+  "lastError": "UND_ERR_CONNECT_TIMEOUT",
   "idle": false,
-  "consecutiveFailures": 4,
+  "consecutiveFailures": 5,
   "lastItems": 0,
   "lastOk": "2026-12-16T20:49:59.664Z"
  },
  "us-embassy": {
   "runs": [
+   {
+    "t": "2026-12-17T05:21:31.468Z",
+    "ok": true,
+    "ms": 155,
+    "n": 0,
+    "fresh": 0,
+    "status": 200
+   },
    {
     "t": "2026-12-17T04:50:47.296Z",
     "ok": true,
@@ -3879,27 +3887,27 @@
     "n": 0,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-15T04:05:30.177Z",
-    "ok": true,
-    "ms": 167,
-    "n": 0,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2026-12-17T04:50:47.296Z",
+  "lastRun": "2026-12-17T05:21:31.468Z",
   "lastStatus": 200,
-  "lastMs": 597,
+  "lastMs": 155,
   "lastError": null,
   "idle": false,
   "consecutiveFailures": 0,
   "lastItems": 0,
-  "lastOk": "2026-12-17T04:50:47.296Z"
+  "lastOk": "2026-12-17T05:21:31.468Z"
  },
  "who-news": {
   "runs": [
+   {
+    "t": "2026-12-17T05:21:31.750Z",
+    "ok": true,
+    "ms": 217,
+    "n": 0,
+    "fresh": 0,
+    "status": 200
+   },
    {
     "t": "2026-12-17T04:50:47.839Z",
     "ok": true,
@@ -4659,22 +4667,14 @@
     "n": 0,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-15T04:05:30.492Z",
-    "ok": true,
-    "ms": 250,
-    "n": 0,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2026-12-17T04:50:47.839Z",
+  "lastRun": "2026-12-17T05:21:31.750Z",
   "lastStatus": 200,
-  "lastMs": 482,
+  "lastMs": 217,
   "lastError": null,
   "idle": false,
-  "lastOk": "2026-12-17T04:50:47.839Z",
+  "lastOk": "2026-12-17T05:21:31.750Z",
   "consecutiveFailures": 0,
   "lastItems": 0
  },
@@ -5461,6 +5461,14 @@
  "un-news": {
   "runs": [
    {
+    "t": "2026-12-17T05:21:32.376Z",
+    "ok": true,
+    "ms": 600,
+    "n": 0,
+    "fresh": 0,
+    "status": 200
+   },
+   {
     "t": "2026-12-17T04:50:47.970Z",
     "ok": true,
     "ms": 109,
@@ -6219,22 +6227,14 @@
     "n": 0,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-15T04:05:30.636Z",
-    "ok": true,
-    "ms": 119,
-    "n": 0,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2026-12-17T04:50:47.970Z",
+  "lastRun": "2026-12-17T05:21:32.376Z",
   "lastStatus": 200,
-  "lastMs": 109,
+  "lastMs": 600,
   "lastError": null,
   "idle": false,
-  "lastOk": "2026-12-17T04:50:47.970Z",
+  "lastOk": "2026-12-17T05:21:32.376Z",
   "consecutiveFailures": 0,
   "lastItems": 0
  },
@@ -7801,6 +7801,14 @@
  "gnews-en": {
   "runs": [
    {
+    "t": "2026-12-17T05:21:32.656Z",
+    "ok": true,
+    "ms": 277,
+    "n": 1,
+    "fresh": 0,
+    "status": 200
+   },
+   {
     "t": "2026-12-17T05:10:43.198Z",
     "ok": true,
     "ms": 259,
@@ -8559,27 +8567,27 @@
     "n": 1,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-16T12:22:01.050Z",
-    "ok": true,
-    "ms": 256,
-    "n": 1,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2026-12-17T05:10:43.198Z",
+  "lastRun": "2026-12-17T05:21:32.656Z",
   "lastStatus": 200,
-  "lastMs": 259,
+  "lastMs": 277,
   "lastError": null,
   "idle": false,
-  "lastOk": "2026-12-17T05:10:43.198Z",
+  "lastOk": "2026-12-17T05:21:32.656Z",
   "consecutiveFailures": 0,
   "lastItems": 1
  },
  "gnews-ru": {
   "runs": [
+   {
+    "t": "2026-12-17T05:21:32.842Z",
+    "ok": true,
+    "ms": 183,
+    "n": 3,
+    "fresh": 0,
+    "status": 200
+   },
    {
     "t": "2026-12-17T05:10:43.376Z",
     "ok": true,
@@ -9339,22 +9347,14 @@
     "n": 2,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-16T12:22:01.259Z",
-    "ok": true,
-    "ms": 206,
-    "n": 2,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2026-12-17T05:10:43.376Z",
+  "lastRun": "2026-12-17T05:21:32.842Z",
   "lastStatus": 200,
-  "lastMs": 176,
+  "lastMs": 183,
   "lastError": null,
   "idle": false,
-  "lastOk": "2026-12-17T05:10:43.376Z",
+  "lastOk": "2026-12-17T05:21:32.842Z",
   "consecutiveFailures": 0,
   "lastItems": 3
  },
