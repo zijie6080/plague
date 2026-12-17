@@ -1,5 +1,105 @@
 [
  {
+  "id": "stock|levofloxacin|shelekhov",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-17T04:02:17.640Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "levofloxacin",
+   "city": "shelekhov"
+  },
+  "value": 6,
+  "baseline": 13,
+  "title": {
+   "en": "Levofloxacin availability down 99% in Shelekhov",
+   "zh": "舍列霍夫左氧氟沙星可购量下降 99%"
+  },
+  "detail": {
+   "en": "In-stock products 6 vs 72h peak 13; availability count 14 vs peak 1931.",
+   "zh": "有现货商品 6 款（72 小时峰值 13 款）；可购量 14（峰值 1931）。"
+  },
+  "firstSeen": "2026-10-09T06:58:44.680Z",
+  "lastSeen": "2026-12-17T04:00:41.472Z",
+  "active": true
+ },
+ {
+  "id": "stock|amoxiclav|shelekhov",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-17T04:02:17.640Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "amoxiclav",
+   "city": "shelekhov"
+  },
+  "value": 13,
+  "baseline": 15,
+  "title": {
+   "en": "Amoxicillin/clavulanate availability down 86% in Shelekhov",
+   "zh": "舍列霍夫阿莫西林克拉维酸可购量下降 86%"
+  },
+  "detail": {
+   "en": "In-stock products 13 vs 72h peak 15; availability count 167 vs peak 1223.",
+   "zh": "有现货商品 13 款（72 小时峰值 15 款）；可购量 167（峰值 1223）。"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-17T04:00:41.472Z",
+  "active": true
+ },
+ {
+  "id": "stock|azithromycin|shelekhov",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-17T04:02:17.640Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "azithromycin",
+   "city": "shelekhov"
+  },
+  "value": 17,
+  "baseline": 22,
+  "title": {
+   "en": "Azithromycin availability down 91% in Shelekhov",
+   "zh": "舍列霍夫阿奇霉素可购量下降 91%"
+  },
+  "detail": {
+   "en": "In-stock products 17 vs 72h peak 22; availability count 44 vs peak 484.",
+   "zh": "有现货商品 17 款（72 小时峰值 22 款）；可购量 44（峰值 484）。"
+  },
+  "firstSeen": "2026-10-09T06:58:44.680Z",
+  "lastSeen": "2026-12-17T04:00:41.472Z",
+  "active": true
+ },
+ {
+  "id": "stock|ciprofloxacin|irkutsk",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-17T04:02:17.640Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "ciprofloxacin",
+   "city": "irkutsk"
+  },
+  "value": 13,
+  "baseline": 13,
+  "title": {
+   "en": "Ciprofloxacin availability down 61% in Irkutsk",
+   "zh": "伊尔库茨克环丙沙星可购量下降 61%"
+  },
+  "detail": {
+   "en": "In-stock products 13 vs 72h peak 13; availability count 126 vs peak 320.",
+   "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 126（峰值 320）。"
+  },
+  "firstSeen": "2026-10-08T02:25:39.889Z",
+  "lastSeen": "2026-12-17T04:00:41.472Z",
+  "active": true
+ },
+ {
   "id": "source_down|irkobl",
   "rule": "source_down",
   "severity": "info",
@@ -18,7 +118,7 @@
    "zh": "AbortError"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-17T03:50:41.603Z",
+  "lastSeen": "2026-12-17T04:00:41.472Z",
   "active": true
  },
  {
@@ -40,7 +140,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-17T03:50:41.603Z",
+  "lastSeen": "2026-12-17T04:00:41.472Z",
   "active": true
  },
  {
@@ -142,81 +242,6 @@
   "active": false
  },
  {
-  "id": "stock|levofloxacin|shelekhov",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-16T02:33:30.829Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "levofloxacin",
-   "city": "shelekhov"
-  },
-  "value": 11,
-  "baseline": 14,
-  "title": {
-   "en": "Levofloxacin availability down 84% in Shelekhov",
-   "zh": "舍列霍夫左氧氟沙星可购量下降 84%"
-  },
-  "detail": {
-   "en": "In-stock products 11 vs 72h peak 14; availability count 312 vs peak 1973.",
-   "zh": "有现货商品 11 款（72 小时峰值 14 款）；可购量 312（峰值 1973）。"
-  },
-  "firstSeen": "2026-10-09T06:58:44.680Z",
-  "lastSeen": "2026-12-16T05:30:54.710Z",
-  "active": false
- },
- {
-  "id": "stock|amoxiclav|shelekhov",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-15T14:07:55.286Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "amoxiclav",
-   "city": "shelekhov"
-  },
-  "value": 15,
-  "baseline": 15,
-  "title": {
-   "en": "Amoxicillin/clavulanate availability down 84% in Shelekhov",
-   "zh": "舍列霍夫阿莫西林克拉维酸可购量下降 84%"
-  },
-  "detail": {
-   "en": "In-stock products 15 vs 72h peak 15; availability count 187 vs peak 1190.",
-   "zh": "有现货商品 15 款（72 小时峰值 15 款）；可购量 187（峰值 1190）。"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-15T16:36:56.430Z",
-  "active": false
- },
- {
-  "id": "stock|azithromycin|shelekhov",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-15T14:07:55.286Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "azithromycin",
-   "city": "shelekhov"
-  },
-  "value": 21,
-  "baseline": 22,
-  "title": {
-   "en": "Azithromycin availability down 60% in Shelekhov",
-   "zh": "舍列霍夫阿奇霉素可购量下降 60%"
-  },
-  "detail": {
-   "en": "In-stock products 21 vs 72h peak 22; availability count 213 vs peak 533.",
-   "zh": "有现货商品 21 款（72 小时峰值 22 款）；可购量 213（峰值 533）。"
-  },
-  "firstSeen": "2026-10-09T06:58:44.680Z",
-  "lastSeen": "2026-12-15T17:06:56.619Z",
-  "active": false
- },
- {
   "id": "page|who-don|bf181be607",
   "rule": "page_change",
   "severity": "info",
@@ -261,31 +286,6 @@
   },
   "firstSeen": "2026-10-08T08:46:10.687Z",
   "lastSeen": "2026-12-13T20:25:48.921Z",
-  "active": false
- },
- {
-  "id": "stock|ciprofloxacin|irkutsk",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-11T21:46:06.108Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "ciprofloxacin",
-   "city": "irkutsk"
-  },
-  "value": 13,
-  "baseline": 13,
-  "title": {
-   "en": "Ciprofloxacin availability down 60% in Irkutsk",
-   "zh": "伊尔库茨克环丙沙星可购量下降 60%"
-  },
-  "detail": {
-   "en": "In-stock products 13 vs 72h peak 13; availability count 74 vs peak 185.",
-   "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 74（峰值 185）。"
-  },
-  "firstSeen": "2026-10-08T02:25:39.889Z",
-  "lastSeen": "2026-12-12T00:15:09.071Z",
   "active": false
  },
  {
