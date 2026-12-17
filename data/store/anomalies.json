@@ -1,5 +1,30 @@
 [
  {
+  "id": "stock|ciprofloxacin|irkutsk",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-17T10:23:03.904Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "ciprofloxacin",
+   "city": "irkutsk"
+  },
+  "value": 13,
+  "baseline": 13,
+  "title": {
+   "en": "Ciprofloxacin availability down 63% in Irkutsk",
+   "zh": "伊尔库茨克环丙沙星可购量下降 63%"
+  },
+  "detail": {
+   "en": "In-stock products 13 vs 72h peak 13; availability count 119 vs peak 320.",
+   "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 119（峰值 320）。"
+  },
+  "firstSeen": "2026-10-08T02:25:39.889Z",
+  "lastSeen": "2026-12-17T10:21:25.915Z",
+  "active": true
+ },
+ {
   "id": "source_down|irkobl",
   "rule": "source_down",
   "severity": "info",
@@ -18,7 +43,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-17T10:11:25.887Z",
+  "lastSeen": "2026-12-17T10:21:25.915Z",
   "active": true
  },
  {
@@ -40,32 +65,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-17T10:11:25.887Z",
-  "active": true
- },
- {
-  "id": "stock|ciprofloxacin|irkutsk",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-17T07:13:06.979Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "ciprofloxacin",
-   "city": "irkutsk"
-  },
-  "value": 13,
-  "baseline": 13,
-  "title": {
-   "en": "Ciprofloxacin availability down 62% in Irkutsk",
-   "zh": "伊尔库茨克环丙沙星可购量下降 62%"
-  },
-  "detail": {
-   "en": "In-stock products 13 vs 72h peak 13; availability count 121 vs peak 320.",
-   "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 121（峰值 320）。"
-  },
-  "firstSeen": "2026-10-08T02:25:39.889Z",
-  "lastSeen": "2026-12-17T10:11:25.887Z",
+  "lastSeen": "2026-12-17T10:21:25.915Z",
   "active": true
  },
  {
