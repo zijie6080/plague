@@ -3,22 +3,44 @@
   "id": "source_down|irkobl",
   "rule": "source_down",
   "severity": "info",
-  "t": "2026-12-16T23:10:16.534Z",
+  "t": "2026-12-17T01:12:06.944Z",
   "persistent": true,
   "subject": {
    "type": "source",
    "source": "irkobl"
   },
   "title": {
-   "en": "Irkutsk Oblast Ministry of Health unreachable (3 attempts)",
-   "zh": "伊尔库茨克州卫生部无法访问（连续 3 次）"
+   "en": "Irkutsk Oblast Ministry of Health unreachable (4 attempts)",
+   "zh": "伊尔库茨克州卫生部无法访问（连续 4 次）"
+  },
+  "detail": {
+   "en": "AbortError",
+   "zh": "AbortError"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-17T01:10:42.284Z",
+  "active": true
+ },
+ {
+  "id": "source_down|rpn-site",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-17T01:11:05.442Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-site"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · press releases unreachable (418 attempts)",
+   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 418 次）"
   },
   "detail": {
    "en": "UND_ERR_CONNECT_TIMEOUT",
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-17T01:00:42.186Z",
+  "lastSeen": "2026-12-17T01:10:42.284Z",
   "active": true
  },
  {
@@ -45,28 +67,6 @@
   "firstSeen": "2026-10-23T18:23:28.300Z",
   "lastSeen": "2026-12-17T00:40:41.861Z",
   "active": false
- },
- {
-  "id": "source_down|rpn-site",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-16T21:10:15.905Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-site"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · press releases unreachable (417 attempts)",
-   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 417 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-17T01:00:42.186Z",
-  "active": true
  },
  {
   "id": "price|paracetamol|moscow",
