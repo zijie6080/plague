@@ -1,5 +1,55 @@
 [
  {
+  "id": "stock|amoxiclav|shelekhov",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-18T14:48:14.855Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "amoxiclav",
+   "city": "shelekhov"
+  },
+  "value": 15,
+  "baseline": 15,
+  "title": {
+   "en": "Amoxicillin/clavulanate availability down 85% in Shelekhov",
+   "zh": "舍列霍夫阿莫西林克拉维酸可购量下降 85%"
+  },
+  "detail": {
+   "en": "In-stock products 15 vs 72h peak 15; availability count 180 vs peak 1223.",
+   "zh": "有现货商品 15 款（72 小时峰值 15 款）；可购量 180（峰值 1223）。"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-18T14:46:30.211Z",
+  "active": true
+ },
+ {
+  "id": "stock|doxycycline|irkutsk",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-18T14:48:14.855Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "doxycycline",
+   "city": "irkutsk"
+  },
+  "value": 6,
+  "baseline": 6,
+  "title": {
+   "en": "Doxycycline availability down 75% in Irkutsk",
+   "zh": "伊尔库茨克多西环素可购量下降 75%"
+  },
+  "detail": {
+   "en": "In-stock products 6 vs 72h peak 6; availability count 14 vs peak 56.",
+   "zh": "有现货商品 6 款（72 小时峰值 6 款）；可购量 14（峰值 56）。"
+  },
+  "firstSeen": "2026-10-09T00:38:11.599Z",
+  "lastSeen": "2026-12-18T14:46:30.211Z",
+  "active": true
+ },
+ {
   "id": "source_down|irkobl",
   "rule": "source_down",
   "severity": "info",
@@ -18,7 +68,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-18T14:36:30.192Z",
+  "lastSeen": "2026-12-18T14:46:30.211Z",
   "active": true
  },
  {
@@ -40,57 +90,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-18T14:36:30.192Z",
-  "active": true
- },
- {
-  "id": "stock|amoxiclav|shelekhov",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-18T11:38:09.459Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "amoxiclav",
-   "city": "shelekhov"
-  },
-  "value": 15,
-  "baseline": 15,
-  "title": {
-   "en": "Amoxicillin/clavulanate availability down 85% in Shelekhov",
-   "zh": "舍列霍夫阿莫西林克拉维酸可购量下降 85%"
-  },
-  "detail": {
-   "en": "In-stock products 15 vs 72h peak 15; availability count 180 vs peak 1223.",
-   "zh": "有现货商品 15 款（72 小时峰值 15 款）；可购量 180（峰值 1223）。"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-18T14:36:30.192Z",
-  "active": true
- },
- {
-  "id": "stock|doxycycline|irkutsk",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-18T11:38:09.459Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "doxycycline",
-   "city": "irkutsk"
-  },
-  "value": 6,
-  "baseline": 6,
-  "title": {
-   "en": "Doxycycline availability down 75% in Irkutsk",
-   "zh": "伊尔库茨克多西环素可购量下降 75%"
-  },
-  "detail": {
-   "en": "In-stock products 6 vs 72h peak 6; availability count 14 vs peak 56.",
-   "zh": "有现货商品 6 款（72 小时峰值 6 款）；可购量 14（峰值 56）。"
-  },
-  "firstSeen": "2026-10-09T00:38:11.599Z",
-  "lastSeen": "2026-12-18T14:36:30.192Z",
+  "lastSeen": "2026-12-18T14:46:30.211Z",
   "active": true
  },
  {
