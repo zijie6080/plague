@@ -1,5 +1,30 @@
 [
  {
+  "id": "stock|doxycycline|irkutsk",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-19T03:22:42.450Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "doxycycline",
+   "city": "irkutsk"
+  },
+  "value": 6,
+  "baseline": 6,
+  "title": {
+   "en": "Doxycycline availability down 75% in Irkutsk",
+   "zh": "伊尔库茨克多西环素可购量下降 75%"
+  },
+  "detail": {
+   "en": "In-stock products 6 vs 72h peak 6; availability count 14 vs peak 56.",
+   "zh": "有现货商品 6 款（72 小时峰值 6 款）；可购量 14（峰值 56）。"
+  },
+  "firstSeen": "2026-10-09T00:38:11.599Z",
+  "lastSeen": "2026-12-19T03:21:04.428Z",
+  "active": true
+ },
+ {
   "id": "source_down|irkobl",
   "rule": "source_down",
   "severity": "info",
@@ -18,7 +43,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-19T03:11:04.952Z",
+  "lastSeen": "2026-12-19T03:21:04.428Z",
   "active": true
  },
  {
@@ -40,32 +65,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-19T03:11:04.952Z",
-  "active": true
- },
- {
-  "id": "stock|doxycycline|irkutsk",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-19T00:11:51.950Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "doxycycline",
-   "city": "irkutsk"
-  },
-  "value": 6,
-  "baseline": 6,
-  "title": {
-   "en": "Doxycycline availability down 75% in Irkutsk",
-   "zh": "伊尔库茨克多西环素可购量下降 75%"
-  },
-  "detail": {
-   "en": "In-stock products 6 vs 72h peak 6; availability count 14 vs peak 56.",
-   "zh": "有现货商品 6 款（72 小时峰值 6 款）；可购量 14（峰值 56）。"
-  },
-  "firstSeen": "2026-10-09T00:38:11.599Z",
-  "lastSeen": "2026-12-19T03:11:04.952Z",
+  "lastSeen": "2026-12-19T03:21:04.428Z",
   "active": true
  },
  {
@@ -91,7 +91,7 @@
   },
   "firstSeen": "2026-10-09T06:58:44.680Z",
   "lastSeen": "2026-12-19T03:11:04.952Z",
-  "active": true
+  "active": false
  },
  {
   "id": "stock|amoxiclav|shelekhov",
