@@ -3,7 +3,7 @@
   "id": "stock|doxycycline|irkutsk",
   "rule": "availability_drop",
   "severity": "watch",
-  "t": "2026-12-19T19:08:55.341Z",
+  "t": "2026-12-19T22:18:42.999Z",
   "persistent": true,
   "subject": {
    "type": "drug",
@@ -21,51 +21,75 @@
    "zh": "有现货商品 6 款（72 小时峰值 6 款）；可购量 14（峰值 54）。"
   },
   "firstSeen": "2026-10-09T00:38:11.599Z",
-  "lastSeen": "2026-12-19T22:06:22.151Z",
+  "lastSeen": "2026-12-19T22:16:22.121Z",
+  "active": true
+ },
+ {
+  "id": "jump|azithromycin|irkutsk|2026-12-19T22",
+  "rule": "price_jump",
+  "severity": "watch",
+  "t": "2026-12-19T22:18:42.999Z",
+  "subject": {
+   "type": "drug",
+   "drug": "azithromycin",
+   "city": "irkutsk"
+  },
+  "value": 91,
+  "baseline": 63,
+  "title": {
+   "en": "1 Azithromycin product(s) jumped ≥15% in Irkutsk",
+   "zh": "伊尔库茨克有 1 款阿奇霉素商品单次涨幅 ≥15%"
+  },
+  "detail": {
+   "en": "Largest: Азитромицин Велфарм 250мг 6 шт. капсулы ₽63 → ₽91.",
+   "zh": "涨幅最大：Азитромицин Велфарм 250мг 6 шт. капсулы，₽63 → ₽91。"
+  },
+  "firstSeen": "2026-12-19T22:16:22.121Z",
+  "lastSeen": "2026-12-19T22:16:22.121Z",
   "active": true
  },
  {
   "id": "source_down|irkobl",
   "rule": "source_down",
   "severity": "info",
-  "t": "2026-12-19T18:15:57.194Z",
+  "t": "2026-12-19T22:17:08.638Z",
   "persistent": true,
   "subject": {
    "type": "source",
    "source": "irkobl"
   },
   "title": {
-   "en": "Irkutsk Oblast Ministry of Health unreachable (20 attempts)",
-   "zh": "伊尔库茨克州卫生部无法访问（连续 20 次）"
+   "en": "Irkutsk Oblast Ministry of Health unreachable (21 attempts)",
+   "zh": "伊尔库茨克州卫生部无法访问（连续 21 次）"
   },
   "detail": {
    "en": "UND_ERR_CONNECT_TIMEOUT",
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-19T22:06:22.151Z",
+  "lastSeen": "2026-12-19T22:16:22.121Z",
   "active": true
  },
  {
   "id": "source_down|rpn-site",
   "rule": "source_down",
   "severity": "info",
-  "t": "2026-12-19T18:15:32.208Z",
+  "t": "2026-12-19T22:16:45.649Z",
   "persistent": true,
   "subject": {
    "type": "source",
    "source": "rpn-site"
   },
   "title": {
-   "en": "Rospotrebnadzor · press releases unreachable (434 attempts)",
-   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 434 次）"
+   "en": "Rospotrebnadzor · press releases unreachable (435 attempts)",
+   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 435 次）"
   },
   "detail": {
    "en": "UND_ERR_CONNECT_TIMEOUT",
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-19T22:06:22.151Z",
+  "lastSeen": "2026-12-19T22:16:22.121Z",
   "active": true
  },
  {
