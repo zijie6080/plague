@@ -1,5 +1,30 @@
 [
  {
+  "id": "stock|ciprofloxacin|irkutsk",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-21T05:54:42.807Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "ciprofloxacin",
+   "city": "irkutsk"
+  },
+  "value": 13,
+  "baseline": 13,
+  "title": {
+   "en": "Ciprofloxacin availability down 82% in Irkutsk",
+   "zh": "伊尔库茨克环丙沙星可购量下降 82%"
+  },
+  "detail": {
+   "en": "In-stock products 13 vs 72h peak 13; availability count 35 vs peak 196.",
+   "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 35（峰值 196）。"
+  },
+  "firstSeen": "2026-10-08T02:25:39.889Z",
+  "lastSeen": "2026-12-21T05:52:55.522Z",
+  "active": true
+ },
+ {
   "id": "page|rpn-38|0a6933df97",
   "rule": "page_change",
   "severity": "info",
@@ -25,7 +50,7 @@
    "Подробнее про Как правильно выбрать новогоднюю ёлку »"
   ],
   "firstSeen": "2026-12-21T03:21:55.491Z",
-  "lastSeen": "2026-12-21T05:42:55.820Z",
+  "lastSeen": "2026-12-21T05:52:55.522Z",
   "active": true
  },
  {
@@ -47,7 +72,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-21T05:42:55.820Z",
+  "lastSeen": "2026-12-21T05:52:55.522Z",
   "active": true
  },
  {
@@ -69,7 +94,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-21T05:42:55.820Z",
+  "lastSeen": "2026-12-21T05:52:55.522Z",
   "active": true
  },
  {
@@ -244,31 +269,6 @@
   },
   "firstSeen": "2026-10-23T18:23:28.300Z",
   "lastSeen": "2026-12-18T11:26:29.647Z",
-  "active": false
- },
- {
-  "id": "stock|ciprofloxacin|irkutsk",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-18T02:06:18.979Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "ciprofloxacin",
-   "city": "irkutsk"
-  },
-  "value": 13,
-  "baseline": 13,
-  "title": {
-   "en": "Ciprofloxacin availability down 63% in Irkutsk",
-   "zh": "伊尔库茨克环丙沙星可购量下降 63%"
-  },
-  "detail": {
-   "en": "In-stock products 13 vs 72h peak 13; availability count 119 vs peak 320.",
-   "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 119（峰值 320）。"
-  },
-  "firstSeen": "2026-10-08T02:25:39.889Z",
-  "lastSeen": "2026-12-18T05:05:28.701Z",
   "active": false
  },
  {
