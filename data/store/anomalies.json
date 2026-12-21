@@ -1,5 +1,30 @@
 [
  {
+  "id": "stock|ciprofloxacin|irkutsk",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-21T21:32:09.995Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "ciprofloxacin",
+   "city": "irkutsk"
+  },
+  "value": 13,
+  "baseline": 13,
+  "title": {
+   "en": "Ciprofloxacin availability down 82% in Irkutsk",
+   "zh": "伊尔库茨克环丙沙星可购量下降 82%"
+  },
+  "detail": {
+   "en": "In-stock products 13 vs 72h peak 13; availability count 34 vs peak 189.",
+   "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 34（峰值 189）。"
+  },
+  "firstSeen": "2026-10-08T02:25:39.889Z",
+  "lastSeen": "2026-12-21T21:30:27.856Z",
+  "active": true
+ },
+ {
   "id": "source_down|irkobl",
   "rule": "source_down",
   "severity": "info",
@@ -18,7 +43,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-21T21:20:28.174Z",
+  "lastSeen": "2026-12-21T21:30:27.856Z",
   "active": true
  },
  {
@@ -40,32 +65,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-21T21:20:28.174Z",
-  "active": true
- },
- {
-  "id": "stock|ciprofloxacin|irkutsk",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-21T18:30:02.922Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "ciprofloxacin",
-   "city": "irkutsk"
-  },
-  "value": 13,
-  "baseline": 13,
-  "title": {
-   "en": "Ciprofloxacin availability down 82% in Irkutsk",
-   "zh": "伊尔库茨克环丙沙星可购量下降 82%"
-  },
-  "detail": {
-   "en": "In-stock products 13 vs 72h peak 13; availability count 34 vs peak 189.",
-   "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 34（峰值 189）。"
-  },
-  "firstSeen": "2026-10-08T02:25:39.889Z",
-  "lastSeen": "2026-12-21T21:20:28.174Z",
+  "lastSeen": "2026-12-21T21:30:27.856Z",
   "active": true
  },
  {
@@ -94,7 +94,7 @@
    "Подробнее про Как правильно выбрать новогоднюю ёлку »"
   ],
   "firstSeen": "2026-12-21T03:21:55.491Z",
-  "lastSeen": "2026-12-21T21:20:28.174Z",
+  "lastSeen": "2026-12-21T21:30:27.856Z",
   "active": true
  },
  {
