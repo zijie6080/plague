@@ -1,5 +1,30 @@
 [
  {
+  "id": "stock|azithromycin|moscow",
+  "rule": "availability_drop",
+  "severity": "info",
+  "t": "2026-12-22T13:16:14.977Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "azithromycin",
+   "city": "moscow"
+  },
+  "value": 29,
+  "baseline": 30,
+  "title": {
+   "en": "Azithromycin availability down 69% in Moscow",
+   "zh": "莫斯科阿奇霉素可购量下降 69%"
+  },
+  "detail": {
+   "en": "In-stock products 29 vs 72h peak 30; availability count 62 vs peak 200.",
+   "zh": "有现货商品 29 款（72 小时峰值 30 款）；可购量 62（峰值 200）。"
+  },
+  "firstSeen": "2026-12-02T16:42:53.186Z",
+  "lastSeen": "2026-12-22T13:14:34.078Z",
+  "active": true
+ },
+ {
   "id": "page|irkobl|ad4203a2b0",
   "rule": "page_change",
   "severity": "info",
@@ -21,7 +46,7 @@
    "Напишите, чтобы быстро получить ответ"
   ],
   "firstSeen": "2026-12-22T11:13:37.598Z",
-  "lastSeen": "2026-12-22T13:04:34.430Z",
+  "lastSeen": "2026-12-22T13:14:34.078Z",
   "active": true
  },
  {
@@ -43,7 +68,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-22T13:04:34.430Z",
+  "lastSeen": "2026-12-22T13:14:34.078Z",
   "active": true
  },
  {
@@ -169,7 +194,7 @@
    "Подробнее про Как правильно выбрать новогоднюю ёлку »"
   ],
   "firstSeen": "2026-12-21T03:21:55.491Z",
-  "lastSeen": "2026-12-22T13:04:34.430Z",
+  "lastSeen": "2026-12-22T13:14:34.078Z",
   "active": true
  },
  {
@@ -727,31 +752,6 @@
   },
   "firstSeen": "2026-12-05T14:12:10.651Z",
   "lastSeen": "2026-12-05T17:12:10.955Z",
-  "active": false
- },
- {
-  "id": "stock|azithromycin|moscow",
-  "rule": "availability_drop",
-  "severity": "info",
-  "t": "2026-12-05T11:04:22.624Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "azithromycin",
-   "city": "moscow"
-  },
-  "value": 28,
-  "baseline": 28,
-  "title": {
-   "en": "Azithromycin availability down 60% in Moscow",
-   "zh": "莫斯科阿奇霉素可购量下降 60%"
-  },
-  "detail": {
-   "en": "In-stock products 28 vs 72h peak 28; availability count 61 vs peak 154.",
-   "zh": "有现货商品 28 款（72 小时峰值 28 款）；可购量 61（峰值 154）。"
-  },
-  "firstSeen": "2026-12-02T16:42:53.186Z",
-  "lastSeen": "2026-12-05T13:32:11.000Z",
   "active": false
  },
  {
