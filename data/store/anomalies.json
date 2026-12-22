@@ -1,5 +1,52 @@
 [
  {
+  "id": "page|irkobl|ad4203a2b0",
+  "rule": "page_change",
+  "severity": "info",
+  "t": "2026-12-22T11:14:04.171Z",
+  "subject": {
+   "type": "source",
+   "source": "irkobl"
+  },
+  "title": {
+   "en": "Irkutsk Oblast Ministry of Health updated",
+   "zh": "伊尔库茨克州卫生部页面已更新"
+  },
+  "detail": {
+   "en": "Возникли трудности при ведении бизнеса в регионе? · Напишите, чтобы быстро получить ответ",
+   "zh": "Возникли трудности при ведении бизнеса в регионе? · Напишите, чтобы быстро получить ответ"
+  },
+  "excerpt": [
+   "Возникли трудности при ведении бизнеса в регионе?",
+   "Напишите, чтобы быстро получить ответ"
+  ],
+  "firstSeen": "2026-12-22T11:13:37.598Z",
+  "lastSeen": "2026-12-22T11:13:37.598Z",
+  "active": true
+ },
+ {
+  "id": "source_down|rpn-site",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-22T11:14:01.136Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-site"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · press releases unreachable (450 attempts)",
+   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 450 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-22T11:13:37.598Z",
+  "active": true
+ },
+ {
   "id": "source_down|irkobl",
   "rule": "source_down",
   "severity": "info",
@@ -19,29 +66,7 @@
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
   "lastSeen": "2026-12-22T11:03:36.696Z",
-  "active": true
- },
- {
-  "id": "source_down|rpn-site",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-22T07:11:47.816Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-site"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · press releases unreachable (449 attempts)",
-   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 449 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-22T11:03:36.696Z",
-  "active": true
+  "active": false
  },
  {
   "id": "stock|levofloxacin|shelekhov",
@@ -144,7 +169,7 @@
    "Подробнее про Как правильно выбрать новогоднюю ёлку »"
   ],
   "firstSeen": "2026-12-21T03:21:55.491Z",
-  "lastSeen": "2026-12-22T11:03:36.696Z",
+  "lastSeen": "2026-12-22T11:13:37.598Z",
   "active": true
  },
  {
