@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|rpn-site",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-23T03:26:33.004Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-site"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · press releases unreachable (454 attempts)",
+   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 454 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-23T03:26:09.649Z",
+  "active": true
+ },
+ {
   "id": "stock|azithromycin|moscow",
   "rule": "availability_drop",
   "severity": "info",
@@ -21,29 +43,7 @@
    "zh": "有现货商品 30 款（72 小时峰值 30 款）；可购量 76（峰值 200）。"
   },
   "firstSeen": "2026-12-02T16:42:53.186Z",
-  "lastSeen": "2026-12-23T03:16:10.333Z",
-  "active": true
- },
- {
-  "id": "source_down|rpn-site",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-22T23:25:44.079Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-site"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · press releases unreachable (453 attempts)",
-   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 453 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-23T03:16:10.333Z",
+  "lastSeen": "2026-12-23T03:26:09.649Z",
   "active": true
  },
  {
@@ -140,7 +140,7 @@
    "Напишите, чтобы быстро получить ответ"
   ],
   "firstSeen": "2026-12-22T11:13:37.598Z",
-  "lastSeen": "2026-12-23T03:16:10.333Z",
+  "lastSeen": "2026-12-23T03:26:09.649Z",
   "active": true
  },
  {
@@ -220,7 +220,7 @@
   ],
   "firstSeen": "2026-12-21T03:21:55.491Z",
   "lastSeen": "2026-12-23T03:16:10.333Z",
-  "active": true
+  "active": false
  },
  {
   "id": "stock|doxycycline|irkutsk",
