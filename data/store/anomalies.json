@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|rpn-site",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-23T15:38:43.751Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-site"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · press releases unreachable (457 attempts)",
+   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 457 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-23T15:38:19.966Z",
+  "active": true
+ },
+ {
   "id": "stock|ciprofloxacin|irkutsk",
   "rule": "availability_drop",
   "severity": "watch",
@@ -21,7 +43,7 @@
    "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 33（峰值 139）。"
   },
   "firstSeen": "2026-10-08T02:25:39.889Z",
-  "lastSeen": "2026-12-23T15:28:19.892Z",
+  "lastSeen": "2026-12-23T15:38:19.966Z",
   "active": true
  },
  {
@@ -45,7 +67,7 @@
    "zh": "涨幅最大：Цифран ст 500мг + 600мг 10 шт. таблетки покрытые оболочкой，₽586 → ₽674。"
   },
   "firstSeen": "2026-12-23T14:38:20.174Z",
-  "lastSeen": "2026-12-23T15:28:19.892Z",
+  "lastSeen": "2026-12-23T15:38:19.966Z",
   "active": true
  },
  {
@@ -74,7 +96,7 @@
    "is a need for the dissemination of authoritative and independent information."
   ],
   "firstSeen": "2026-12-23T14:38:20.174Z",
-  "lastSeen": "2026-12-23T15:28:19.892Z",
+  "lastSeen": "2026-12-23T15:38:19.966Z",
   "active": true
  },
  {
@@ -96,29 +118,7 @@
    "zh": "parse: unrecognised feed format"
   },
   "firstSeen": "2026-11-05T12:51:40.030Z",
-  "lastSeen": "2026-12-23T15:28:19.892Z",
-  "active": true
- },
- {
-  "id": "source_down|rpn-site",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-23T11:28:43.204Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-site"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · press releases unreachable (456 attempts)",
-   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 456 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-23T15:28:19.892Z",
+  "lastSeen": "2026-12-23T15:38:19.966Z",
   "active": true
  },
  {
@@ -265,7 +265,7 @@
    "Напишите, чтобы быстро получить ответ"
   ],
   "firstSeen": "2026-12-22T11:13:37.598Z",
-  "lastSeen": "2026-12-23T15:28:19.892Z",
+  "lastSeen": "2026-12-23T15:38:19.966Z",
   "active": true
  },
  {
