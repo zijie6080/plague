@@ -1,24 +1,102 @@
 [
  {
+  "id": "stock|ciprofloxacin|irkutsk",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-23T14:40:12.127Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "ciprofloxacin",
+   "city": "irkutsk"
+  },
+  "value": 13,
+  "baseline": 13,
+  "title": {
+   "en": "Ciprofloxacin availability down 76% in Irkutsk",
+   "zh": "伊尔库茨克环丙沙星可购量下降 76%"
+  },
+  "detail": {
+   "en": "In-stock products 13 vs 72h peak 13; availability count 33 vs peak 139.",
+   "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 33（峰值 139）。"
+  },
+  "firstSeen": "2026-10-08T02:25:39.889Z",
+  "lastSeen": "2026-12-23T14:38:20.174Z",
+  "active": true
+ },
+ {
+  "id": "jump|ciprofloxacin|shelekhov|2026-12-23T14",
+  "rule": "price_jump",
+  "severity": "watch",
+  "t": "2026-12-23T14:40:12.127Z",
+  "subject": {
+   "type": "drug",
+   "drug": "ciprofloxacin",
+   "city": "shelekhov"
+  },
+  "value": 674,
+  "baseline": 586,
+  "title": {
+   "en": "1 Ciprofloxacin product(s) jumped ≥15% in Shelekhov",
+   "zh": "舍列霍夫有 1 款环丙沙星商品单次涨幅 ≥15%"
+  },
+  "detail": {
+   "en": "Largest: Цифран ст 500мг + 600мг 10 шт. таблетки покрытые оболочкой ₽586 → ₽674.",
+   "zh": "涨幅最大：Цифран ст 500мг + 600мг 10 шт. таблетки покрытые оболочкой，₽586 → ₽674。"
+  },
+  "firstSeen": "2026-12-23T14:38:20.174Z",
+  "lastSeen": "2026-12-23T14:38:20.174Z",
+  "active": true
+ },
+ {
+  "id": "page|who-don|8dedcc3747",
+  "rule": "page_change",
+  "severity": "info",
+  "t": "2026-12-23T14:38:26.551Z",
+  "subject": {
+   "type": "source",
+   "source": "who-don"
+  },
+  "title": {
+   "en": "WHO · Disease Outbreak News updated",
+   "zh": "世界卫生组织 · 疾病暴发新闻页面已更新"
+  },
+  "detail": {
+   "en": "Disease Outbreak News articles (DONs) provide information on confirmed and · potential acute public health events of concern. · accordance with the International Health Regulations (2005), WHO may only make",
+   "zh": "Disease Outbreak News articles (DONs) provide information on confirmed and · potential acute public health events of concern. · accordance with the International Health Regulations (2005), WHO may only make"
+  },
+  "excerpt": [
+   "Disease Outbreak News articles (DONs) provide information on confirmed and",
+   "potential acute public health events of concern.",
+   "accordance with the International Health Regulations (2005), WHO may only make",
+   "information on acute public health events available if other information",
+   "about the same event has already become publicly available and if there",
+   "is a need for the dissemination of authoritative and independent information."
+  ],
+  "firstSeen": "2026-12-23T14:38:20.174Z",
+  "lastSeen": "2026-12-23T14:38:20.174Z",
+  "active": true
+ },
+ {
   "id": "source_down|who-news",
   "rule": "source_down",
   "severity": "info",
-  "t": "2026-12-23T12:38:25.992Z",
+  "t": "2026-12-23T14:38:26.491Z",
   "persistent": true,
   "subject": {
    "type": "source",
    "source": "who-news"
   },
   "title": {
-   "en": "WHO · News unreachable (3 attempts)",
-   "zh": "世界卫生组织 · 新闻无法访问（连续 3 次）"
+   "en": "WHO · News unreachable (4 attempts)",
+   "zh": "世界卫生组织 · 新闻无法访问（连续 4 次）"
   },
   "detail": {
    "en": "parse: unrecognised feed format",
    "zh": "parse: unrecognised feed format"
   },
   "firstSeen": "2026-11-05T12:51:40.030Z",
-  "lastSeen": "2026-12-23T14:28:20.381Z",
+  "lastSeen": "2026-12-23T14:38:20.174Z",
   "active": true
  },
  {
@@ -40,7 +118,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-23T14:28:20.381Z",
+  "lastSeen": "2026-12-23T14:38:20.174Z",
   "active": true
  },
  {
@@ -119,31 +197,6 @@
   "active": false
  },
  {
-  "id": "stock|ciprofloxacin|irkutsk",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-23T05:07:53.966Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "ciprofloxacin",
-   "city": "irkutsk"
-  },
-  "value": 13,
-  "baseline": 13,
-  "title": {
-   "en": "Ciprofloxacin availability down 76% in Irkutsk",
-   "zh": "伊尔库茨克环丙沙星可购量下降 76%"
-  },
-  "detail": {
-   "en": "In-stock products 13 vs 72h peak 13; availability count 34 vs peak 139.",
-   "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 34（峰值 139）。"
-  },
-  "firstSeen": "2026-10-08T02:25:39.889Z",
-  "lastSeen": "2026-12-23T08:07:12.910Z",
-  "active": false
- },
- {
   "id": "stock|azithromycin|shelekhov",
   "rule": "availability_drop",
   "severity": "watch",
@@ -212,7 +265,7 @@
    "Напишите, чтобы быстро получить ответ"
   ],
   "firstSeen": "2026-12-22T11:13:37.598Z",
-  "lastSeen": "2026-12-23T14:28:20.381Z",
+  "lastSeen": "2026-12-23T14:38:20.174Z",
   "active": true
  },
  {
