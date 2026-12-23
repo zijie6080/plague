@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|rpn-site",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-23T07:27:36.150Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-site"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · press releases unreachable (455 attempts)",
+   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 455 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-23T07:27:12.842Z",
+  "active": true
+ },
+ {
   "id": "stock|azithromycin|moscow",
   "rule": "availability_drop",
   "severity": "info",
@@ -21,7 +43,7 @@
    "zh": "有现货商品 30 款（72 小时峰值 30 款）；可购量 75（峰值 200）。"
   },
   "firstSeen": "2026-12-02T16:42:53.186Z",
-  "lastSeen": "2026-12-23T07:17:13.112Z",
+  "lastSeen": "2026-12-23T07:27:12.842Z",
   "active": true
  },
  {
@@ -46,7 +68,7 @@
    "zh": "有现货商品 21 款（72 小时峰值 21 款）；可购量 154（峰值 18624）。"
   },
   "firstSeen": "2026-10-23T18:23:28.300Z",
-  "lastSeen": "2026-12-23T07:17:13.112Z",
+  "lastSeen": "2026-12-23T07:27:12.842Z",
   "active": true
  },
  {
@@ -71,7 +93,7 @@
    "zh": "有现货商品 10 款（72 小时峰值 14 款）；可购量 177（峰值 1684）。"
   },
   "firstSeen": "2026-10-09T06:58:44.680Z",
-  "lastSeen": "2026-12-23T07:17:13.112Z",
+  "lastSeen": "2026-12-23T07:27:12.842Z",
   "active": true
  },
  {
@@ -96,29 +118,7 @@
    "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 34（峰值 139）。"
   },
   "firstSeen": "2026-10-08T02:25:39.889Z",
-  "lastSeen": "2026-12-23T07:17:13.112Z",
-  "active": true
- },
- {
-  "id": "source_down|rpn-site",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-23T03:26:33.004Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-site"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · press releases unreachable (454 attempts)",
-   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 454 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-23T07:17:13.112Z",
+  "lastSeen": "2026-12-23T07:27:12.842Z",
   "active": true
  },
  {
@@ -190,7 +190,7 @@
    "Напишите, чтобы быстро получить ответ"
   ],
   "firstSeen": "2026-12-22T11:13:37.598Z",
-  "lastSeen": "2026-12-23T07:17:13.112Z",
+  "lastSeen": "2026-12-23T07:27:12.842Z",
   "active": true
  },
  {
