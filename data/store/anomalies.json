@@ -1,5 +1,30 @@
 [
  {
+  "id": "stock|azithromycin|moscow",
+  "rule": "availability_drop",
+  "severity": "info",
+  "t": "2026-12-23T01:57:54.288Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "azithromycin",
+   "city": "moscow"
+  },
+  "value": 30,
+  "baseline": 30,
+  "title": {
+   "en": "Azithromycin availability down 62% in Moscow",
+   "zh": "莫斯科阿奇霉素可购量下降 62%"
+  },
+  "detail": {
+   "en": "In-stock products 30 vs 72h peak 30; availability count 76 vs peak 200.",
+   "zh": "有现货商品 30 款（72 小时峰值 30 款）；可购量 76（峰值 200）。"
+  },
+  "firstSeen": "2026-12-02T16:42:53.186Z",
+  "lastSeen": "2026-12-23T01:56:09.840Z",
+  "active": true
+ },
+ {
   "id": "source_down|rpn-site",
   "rule": "source_down",
   "severity": "info",
@@ -18,32 +43,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-23T01:46:10.147Z",
-  "active": true
- },
- {
-  "id": "stock|azithromycin|moscow",
-  "rule": "availability_drop",
-  "severity": "info",
-  "t": "2026-12-22T22:47:09.034Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "azithromycin",
-   "city": "moscow"
-  },
-  "value": 30,
-  "baseline": 30,
-  "title": {
-   "en": "Azithromycin availability down 62% in Moscow",
-   "zh": "莫斯科阿奇霉素可购量下降 62%"
-  },
-  "detail": {
-   "en": "In-stock products 30 vs 72h peak 30; availability count 76 vs peak 200.",
-   "zh": "有现货商品 30 款（72 小时峰值 30 款）；可购量 76（峰值 200）。"
-  },
-  "firstSeen": "2026-12-02T16:42:53.186Z",
-  "lastSeen": "2026-12-23T01:46:10.147Z",
+  "lastSeen": "2026-12-23T01:56:09.840Z",
   "active": true
  },
  {
@@ -69,7 +69,7 @@
   },
   "firstSeen": "2026-10-23T18:23:28.300Z",
   "lastSeen": "2026-12-23T01:46:10.147Z",
-  "active": true
+  "active": false
  },
  {
   "id": "stock|azithromycin|shelekhov",
@@ -94,7 +94,7 @@
   },
   "firstSeen": "2026-10-09T06:58:44.680Z",
   "lastSeen": "2026-12-23T01:46:10.147Z",
-  "active": true
+  "active": false
  },
  {
   "id": "source_down|irkobl",
@@ -140,7 +140,7 @@
    "Напишите, чтобы быстро получить ответ"
   ],
   "firstSeen": "2026-12-22T11:13:37.598Z",
-  "lastSeen": "2026-12-23T01:46:10.147Z",
+  "lastSeen": "2026-12-23T01:56:09.840Z",
   "active": true
  },
  {
@@ -219,7 +219,7 @@
    "Подробнее про Как правильно выбрать новогоднюю ёлку »"
   ],
   "firstSeen": "2026-12-21T03:21:55.491Z",
-  "lastSeen": "2026-12-23T01:46:10.147Z",
+  "lastSeen": "2026-12-23T01:56:09.840Z",
   "active": true
  },
  {
