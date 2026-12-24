@@ -1,5 +1,55 @@
 [
  {
+  "id": "stock|ciprofloxacin|irkutsk",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-24T22:17:56.285Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "ciprofloxacin",
+   "city": "irkutsk"
+  },
+  "value": 13,
+  "baseline": 13,
+  "title": {
+   "en": "Ciprofloxacin availability down 77% in Irkutsk",
+   "zh": "伊尔库茨克环丙沙星可购量下降 77%"
+  },
+  "detail": {
+   "en": "In-stock products 13 vs 72h peak 13; availability count 32 vs peak 139.",
+   "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 32（峰值 139）。"
+  },
+  "firstSeen": "2026-10-08T02:25:39.889Z",
+  "lastSeen": "2026-12-24T22:16:14.468Z",
+  "active": true
+ },
+ {
+  "id": "price|paracetamol|moscow",
+  "rule": "price_index",
+  "severity": "watch",
+  "t": "2026-12-24T22:17:56.285Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "paracetamol",
+   "city": "moscow"
+  },
+  "value": 112.1,
+  "baseline": 100,
+  "title": {
+   "en": "Paracetamol (control) price +12.1% in Moscow",
+   "zh": "莫斯科对乙酰氨基酚（对照）价格 +12.1%"
+  },
+  "detail": {
+   "en": "Median same-product price relative to first observation is 112.1 (100 = baseline). Thresholds: +10% watch, +25% alert.",
+   "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
+  },
+  "firstSeen": "2026-12-11T15:23:24.289Z",
+  "lastSeen": "2026-12-24T22:16:14.468Z",
+  "active": true
+ },
+ {
   "id": "source_down|rpn-site",
   "rule": "source_down",
   "severity": "info",
@@ -18,32 +68,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-24T22:06:14.574Z",
-  "active": true
- },
- {
-  "id": "stock|ciprofloxacin|irkutsk",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-24T19:06:58.080Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "ciprofloxacin",
-   "city": "irkutsk"
-  },
-  "value": 13,
-  "baseline": 13,
-  "title": {
-   "en": "Ciprofloxacin availability down 77% in Irkutsk",
-   "zh": "伊尔库茨克环丙沙星可购量下降 77%"
-  },
-  "detail": {
-   "en": "In-stock products 13 vs 72h peak 13; availability count 32 vs peak 139.",
-   "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 32（峰值 139）。"
-  },
-  "firstSeen": "2026-10-08T02:25:39.889Z",
-  "lastSeen": "2026-12-24T22:06:14.574Z",
+  "lastSeen": "2026-12-24T22:16:14.468Z",
   "active": true
  },
  {
@@ -69,7 +94,7 @@
   },
   "firstSeen": "2026-10-23T18:23:28.300Z",
   "lastSeen": "2026-12-24T22:06:14.574Z",
-  "active": true
+  "active": false
  },
  {
   "id": "stock|azithromycin|shelekhov",
@@ -94,7 +119,7 @@
   },
   "firstSeen": "2026-10-09T06:58:44.680Z",
   "lastSeen": "2026-12-24T22:06:14.574Z",
-  "active": true
+  "active": false
  },
  {
   "id": "source_down|who-news",
@@ -190,7 +215,7 @@
    "is a need for the dissemination of authoritative and independent information."
   ],
   "firstSeen": "2026-12-23T14:38:20.174Z",
-  "lastSeen": "2026-12-24T22:06:14.574Z",
+  "lastSeen": "2026-12-24T22:16:14.468Z",
   "active": true
  },
  {
@@ -418,31 +443,6 @@
   },
   "firstSeen": "2026-12-17T19:43:24.523Z",
   "lastSeen": "2026-12-17T22:44:39.266Z",
-  "active": false
- },
- {
-  "id": "price|paracetamol|moscow",
-  "rule": "price_index",
-  "severity": "watch",
-  "t": "2026-12-16T18:30:46.670Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "paracetamol",
-   "city": "moscow"
-  },
-  "value": 112.1,
-  "baseline": 100,
-  "title": {
-   "en": "Paracetamol (control) price +12.1% in Moscow",
-   "zh": "莫斯科对乙酰氨基酚（对照）价格 +12.1%"
-  },
-  "detail": {
-   "en": "Median same-product price relative to first observation is 112.1 (100 = baseline). Thresholds: +10% watch, +25% alert.",
-   "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
-  },
-  "firstSeen": "2026-12-11T15:23:24.289Z",
-  "lastSeen": "2026-12-16T21:29:53.440Z",
   "active": false
  },
  {
