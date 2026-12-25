@@ -1,5 +1,104 @@
 [
  {
+  "id": "stock|ciprofloxacin|irkutsk",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-25T04:30:35.260Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "ciprofloxacin",
+   "city": "irkutsk"
+  },
+  "value": 13,
+  "baseline": 13,
+  "title": {
+   "en": "Ciprofloxacin availability down 78% in Irkutsk",
+   "zh": "伊尔库茨克环丙沙星可购量下降 78%"
+  },
+  "detail": {
+   "en": "In-stock products 13 vs 72h peak 13; availability count 31 vs peak 138.",
+   "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 31（峰值 138）。"
+  },
+  "firstSeen": "2026-10-08T02:25:39.889Z",
+  "lastSeen": "2026-12-25T04:28:55.713Z",
+  "active": true
+ },
+ {
+  "id": "price|paracetamol|moscow",
+  "rule": "price_index",
+  "severity": "watch",
+  "t": "2026-12-25T04:30:35.260Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "paracetamol",
+   "city": "moscow"
+  },
+  "value": 112.1,
+  "baseline": 100,
+  "title": {
+   "en": "Paracetamol (control) price +12.1% in Moscow",
+   "zh": "莫斯科对乙酰氨基酚（对照）价格 +12.1%"
+  },
+  "detail": {
+   "en": "Median same-product price relative to first observation is 112.1 (100 = baseline). Thresholds: +10% watch, +25% alert.",
+   "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
+  },
+  "firstSeen": "2026-12-11T15:23:24.289Z",
+  "lastSeen": "2026-12-25T04:28:55.713Z",
+  "active": true
+ },
+ {
+  "id": "price|masks|shelekhov",
+  "rule": "price_index",
+  "severity": "alert",
+  "t": "2026-12-25T04:30:35.260Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "masks",
+   "city": "shelekhov"
+  },
+  "value": 133.3,
+  "baseline": 100,
+  "title": {
+   "en": "Medical masks price +33.3% in Shelekhov",
+   "zh": "舍列霍夫医用口罩价格 +33.3%"
+  },
+  "detail": {
+   "en": "Median same-product price relative to first observation is 133.3 (100 = baseline). Thresholds: +10% watch, +25% alert.",
+   "zh": "同款商品价格中位数较首次观测为 133.3（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
+  },
+  "firstSeen": "2026-12-04T12:54:41.436Z",
+  "lastSeen": "2026-12-25T04:28:55.713Z",
+  "active": true
+ },
+ {
+  "id": "jump|masks|shelekhov|2026-12-25T04",
+  "rule": "price_jump",
+  "severity": "watch",
+  "t": "2026-12-25T04:30:35.260Z",
+  "subject": {
+   "type": "drug",
+   "drug": "masks",
+   "city": "shelekhov"
+  },
+  "value": 10,
+  "baseline": 5,
+  "title": {
+   "en": "1 Medical masks product(s) jumped ≥15% in Shelekhov",
+   "zh": "舍列霍夫有 1 款医用口罩商品单次涨幅 ≥15%"
+  },
+  "detail": {
+   "en": "Largest: Маска медицинская трехслойная на резинке 1 шт. ₽5 → ₽10.",
+   "zh": "涨幅最大：Маска медицинская трехслойная на резинке 1 шт.，₽5 → ₽10。"
+  },
+  "firstSeen": "2026-12-25T04:28:55.713Z",
+  "lastSeen": "2026-12-25T04:28:55.713Z",
+  "active": true
+ },
+ {
   "id": "source_down|rpn-site",
   "rule": "source_down",
   "severity": "info",
@@ -18,57 +117,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-25T04:18:55.767Z",
-  "active": true
- },
- {
-  "id": "stock|ciprofloxacin|irkutsk",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-25T01:27:51.133Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "ciprofloxacin",
-   "city": "irkutsk"
-  },
-  "value": 13,
-  "baseline": 13,
-  "title": {
-   "en": "Ciprofloxacin availability down 78% in Irkutsk",
-   "zh": "伊尔库茨克环丙沙星可购量下降 78%"
-  },
-  "detail": {
-   "en": "In-stock products 13 vs 72h peak 13; availability count 31 vs peak 138.",
-   "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 31（峰值 138）。"
-  },
-  "firstSeen": "2026-10-08T02:25:39.889Z",
-  "lastSeen": "2026-12-25T04:18:55.767Z",
-  "active": true
- },
- {
-  "id": "price|paracetamol|moscow",
-  "rule": "price_index",
-  "severity": "watch",
-  "t": "2026-12-25T01:27:51.133Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "paracetamol",
-   "city": "moscow"
-  },
-  "value": 112.1,
-  "baseline": 100,
-  "title": {
-   "en": "Paracetamol (control) price +12.1% in Moscow",
-   "zh": "莫斯科对乙酰氨基酚（对照）价格 +12.1%"
-  },
-  "detail": {
-   "en": "Median same-product price relative to first observation is 112.1 (100 = baseline). Thresholds: +10% watch, +25% alert.",
-   "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
-  },
-  "firstSeen": "2026-12-11T15:23:24.289Z",
-  "lastSeen": "2026-12-25T04:18:55.767Z",
+  "lastSeen": "2026-12-25T04:28:55.713Z",
   "active": true
  },
  {
@@ -215,7 +264,7 @@
    "is a need for the dissemination of authoritative and independent information."
   ],
   "firstSeen": "2026-12-23T14:38:20.174Z",
-  "lastSeen": "2026-12-25T04:18:55.767Z",
+  "lastSeen": "2026-12-25T04:28:55.713Z",
   "active": true
  },
  {
@@ -635,31 +684,6 @@
   },
   "firstSeen": "2026-12-08T11:40:32.690Z",
   "lastSeen": "2026-12-08T14:33:55.659Z",
-  "active": false
- },
- {
-  "id": "price|masks|shelekhov",
-  "rule": "price_index",
-  "severity": "alert",
-  "t": "2026-12-08T05:21:59.619Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "masks",
-   "city": "shelekhov"
-  },
-  "value": 129.7,
-  "baseline": 100,
-  "title": {
-   "en": "Medical masks price +29.7% in Shelekhov",
-   "zh": "舍列霍夫医用口罩价格 +29.7%"
-  },
-  "detail": {
-   "en": "Median same-product price relative to first observation is 129.7 (100 = baseline). Thresholds: +10% watch, +25% alert.",
-   "zh": "同款商品价格中位数较首次观测为 129.7（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
-  },
-  "firstSeen": "2026-12-04T12:54:41.436Z",
-  "lastSeen": "2026-12-08T08:20:32.560Z",
   "active": false
  },
  {
