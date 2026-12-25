@@ -1,5 +1,80 @@
 [
  {
+  "id": "stock|ciprofloxacin|irkutsk",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-25T14:02:24.264Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "ciprofloxacin",
+   "city": "irkutsk"
+  },
+  "value": 13,
+  "baseline": 13,
+  "title": {
+   "en": "Ciprofloxacin availability down 78% in Irkutsk",
+   "zh": "伊尔库茨克环丙沙星可购量下降 78%"
+  },
+  "detail": {
+   "en": "In-stock products 13 vs 72h peak 13; availability count 31 vs peak 138.",
+   "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 31（峰值 138）。"
+  },
+  "firstSeen": "2026-10-08T02:25:39.889Z",
+  "lastSeen": "2026-12-25T14:00:44.119Z",
+  "active": true
+ },
+ {
+  "id": "price|paracetamol|moscow",
+  "rule": "price_index",
+  "severity": "watch",
+  "t": "2026-12-25T14:02:24.264Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "paracetamol",
+   "city": "moscow"
+  },
+  "value": 112.1,
+  "baseline": 100,
+  "title": {
+   "en": "Paracetamol (control) price +12.1% in Moscow",
+   "zh": "莫斯科对乙酰氨基酚（对照）价格 +12.1%"
+  },
+  "detail": {
+   "en": "Median same-product price relative to first observation is 112.1 (100 = baseline). Thresholds: +10% watch, +25% alert.",
+   "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
+  },
+  "firstSeen": "2026-12-11T15:23:24.289Z",
+  "lastSeen": "2026-12-25T14:00:44.119Z",
+  "active": true
+ },
+ {
+  "id": "stock|levofloxacin|moscow",
+  "rule": "availability_drop",
+  "severity": "info",
+  "t": "2026-12-25T14:02:24.264Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "levofloxacin",
+   "city": "moscow"
+  },
+  "value": 22,
+  "baseline": 24,
+  "title": {
+   "en": "Levofloxacin availability down 62% in Moscow",
+   "zh": "莫斯科左氧氟沙星可购量下降 62%"
+  },
+  "detail": {
+   "en": "In-stock products 22 vs 72h peak 24; availability count 47 vs peak 123.",
+   "zh": "有现货商品 22 款（72 小时峰值 24 款）；可购量 47（峰值 123）。"
+  },
+  "firstSeen": "2026-12-19T06:31:04.627Z",
+  "lastSeen": "2026-12-25T14:00:44.119Z",
+  "active": true
+ },
+ {
   "id": "source_down|rpn-site",
   "rule": "source_down",
   "severity": "info",
@@ -18,57 +93,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-25T13:50:43.857Z",
-  "active": true
- },
- {
-  "id": "stock|ciprofloxacin|irkutsk",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-25T10:51:32.103Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "ciprofloxacin",
-   "city": "irkutsk"
-  },
-  "value": 13,
-  "baseline": 13,
-  "title": {
-   "en": "Ciprofloxacin availability down 78% in Irkutsk",
-   "zh": "伊尔库茨克环丙沙星可购量下降 78%"
-  },
-  "detail": {
-   "en": "In-stock products 13 vs 72h peak 13; availability count 31 vs peak 138.",
-   "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 31（峰值 138）。"
-  },
-  "firstSeen": "2026-10-08T02:25:39.889Z",
-  "lastSeen": "2026-12-25T13:50:43.857Z",
-  "active": true
- },
- {
-  "id": "price|paracetamol|moscow",
-  "rule": "price_index",
-  "severity": "watch",
-  "t": "2026-12-25T10:51:32.103Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "paracetamol",
-   "city": "moscow"
-  },
-  "value": 112.1,
-  "baseline": 100,
-  "title": {
-   "en": "Paracetamol (control) price +12.1% in Moscow",
-   "zh": "莫斯科对乙酰氨基酚（对照）价格 +12.1%"
-  },
-  "detail": {
-   "en": "Median same-product price relative to first observation is 112.1 (100 = baseline). Thresholds: +10% watch, +25% alert.",
-   "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
-  },
-  "firstSeen": "2026-12-11T15:23:24.289Z",
-  "lastSeen": "2026-12-25T13:50:43.857Z",
+  "lastSeen": "2026-12-25T14:00:44.119Z",
   "active": true
  },
  {
@@ -94,7 +119,7 @@
   },
   "firstSeen": "2026-12-04T12:54:41.436Z",
   "lastSeen": "2026-12-25T13:50:43.857Z",
-  "active": true
+  "active": false
  },
  {
   "id": "jump|masks|shelekhov|2026-12-25T04",
@@ -264,7 +289,7 @@
    "is a need for the dissemination of authoritative and independent information."
   ],
   "firstSeen": "2026-12-23T14:38:20.174Z",
-  "lastSeen": "2026-12-25T13:50:43.857Z",
+  "lastSeen": "2026-12-25T14:00:44.119Z",
   "active": true
  },
  {
@@ -418,31 +443,6 @@
   },
   "firstSeen": "2026-12-19T22:16:22.121Z",
   "lastSeen": "2026-12-20T01:17:15.443Z",
-  "active": false
- },
- {
-  "id": "stock|levofloxacin|moscow",
-  "rule": "availability_drop",
-  "severity": "info",
-  "t": "2026-12-19T06:32:38.783Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "levofloxacin",
-   "city": "moscow"
-  },
-  "value": 23,
-  "baseline": 25,
-  "title": {
-   "en": "Levofloxacin availability down 61% in Moscow",
-   "zh": "莫斯科左氧氟沙星可购量下降 61%"
-  },
-  "detail": {
-   "en": "In-stock products 23 vs 72h peak 25; availability count 46 vs peak 118.",
-   "zh": "有现货商品 23 款（72 小时峰值 25 款）；可购量 46（峰值 118）。"
-  },
-  "firstSeen": "2026-12-19T06:31:04.627Z",
-  "lastSeen": "2026-12-19T09:32:03.899Z",
   "active": false
  },
  {
