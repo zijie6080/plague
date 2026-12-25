@@ -3,7 +3,7 @@
   "id": "stock|ciprofloxacin|irkutsk",
   "rule": "availability_drop",
   "severity": "watch",
-  "t": "2026-12-25T04:30:35.260Z",
+  "t": "2026-12-25T07:41:29.591Z",
   "persistent": true,
   "subject": {
    "type": "drug",
@@ -21,14 +21,14 @@
    "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 31（峰值 138）。"
   },
   "firstSeen": "2026-10-08T02:25:39.889Z",
-  "lastSeen": "2026-12-25T07:29:49.337Z",
+  "lastSeen": "2026-12-25T07:39:49.371Z",
   "active": true
  },
  {
   "id": "price|paracetamol|moscow",
   "rule": "price_index",
   "severity": "watch",
-  "t": "2026-12-25T04:30:35.260Z",
+  "t": "2026-12-25T07:41:29.591Z",
   "persistent": true,
   "subject": {
    "type": "drug",
@@ -46,14 +46,14 @@
    "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
   },
   "firstSeen": "2026-12-11T15:23:24.289Z",
-  "lastSeen": "2026-12-25T07:29:49.337Z",
+  "lastSeen": "2026-12-25T07:39:49.371Z",
   "active": true
  },
  {
   "id": "price|masks|shelekhov",
   "rule": "price_index",
   "severity": "alert",
-  "t": "2026-12-25T04:30:35.260Z",
+  "t": "2026-12-25T07:41:29.591Z",
   "persistent": true,
   "subject": {
    "type": "drug",
@@ -71,7 +71,7 @@
    "zh": "同款商品价格中位数较首次观测为 133.3（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
   },
   "firstSeen": "2026-12-04T12:54:41.436Z",
-  "lastSeen": "2026-12-25T07:29:49.337Z",
+  "lastSeen": "2026-12-25T07:39:49.371Z",
   "active": true
  },
  {
@@ -96,7 +96,7 @@
   },
   "firstSeen": "2026-12-25T04:28:55.713Z",
   "lastSeen": "2026-12-25T07:29:49.337Z",
-  "active": true
+  "active": false
  },
  {
   "id": "source_down|rpn-site",
@@ -117,7 +117,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-25T07:29:49.337Z",
+  "lastSeen": "2026-12-25T07:39:49.371Z",
   "active": true
  },
  {
@@ -264,7 +264,7 @@
    "is a need for the dissemination of authoritative and independent information."
   ],
   "firstSeen": "2026-12-23T14:38:20.174Z",
-  "lastSeen": "2026-12-25T07:29:49.337Z",
+  "lastSeen": "2026-12-25T07:39:49.371Z",
   "active": true
  },
  {
