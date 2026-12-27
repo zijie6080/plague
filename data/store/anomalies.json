@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|rpn-38",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-27T15:33:00.671Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-38"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · Irkutsk Oblast office unreachable (10 attempts)",
+   "zh": "俄消费者权益保护局 · 伊尔库茨克州分局无法访问（连续 10 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-27T15:32:38.151Z",
+  "active": true
+ },
+ {
   "id": "stock|ciprofloxacin|irkutsk",
   "rule": "availability_drop",
   "severity": "watch",
@@ -21,7 +43,7 @@
    "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 30（峰值 132）。"
   },
   "firstSeen": "2026-10-08T02:25:39.889Z",
-  "lastSeen": "2026-12-27T15:22:38.127Z",
+  "lastSeen": "2026-12-27T15:32:38.151Z",
   "active": true
  },
  {
@@ -46,7 +68,7 @@
    "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
   },
   "firstSeen": "2026-12-11T15:23:24.289Z",
-  "lastSeen": "2026-12-27T15:22:38.127Z",
+  "lastSeen": "2026-12-27T15:32:38.151Z",
   "active": true
  },
  {
@@ -71,7 +93,7 @@
    "zh": "有现货商品 16 款（72 小时峰值 16 款）；可购量 223（峰值 985）。"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-27T15:22:38.127Z",
+  "lastSeen": "2026-12-27T15:32:38.151Z",
   "active": true
  },
  {
@@ -93,7 +115,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-27T15:22:38.127Z",
+  "lastSeen": "2026-12-27T15:32:38.151Z",
   "active": true
  },
  {
@@ -117,28 +139,6 @@
   "firstSeen": "2026-10-07T21:36:44.769Z",
   "lastSeen": "2026-12-27T13:31:40.277Z",
   "active": false
- },
- {
-  "id": "source_down|rpn-38",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-27T11:32:03.553Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-38"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · Irkutsk Oblast office unreachable (9 attempts)",
-   "zh": "俄消费者权益保护局 · 伊尔库茨克州分局无法访问（连续 9 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-27T15:22:38.127Z",
-  "active": true
  },
  {
   "id": "stock|levofloxacin|moscow",
