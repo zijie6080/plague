@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|rpn-38",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-27T11:32:03.553Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-38"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · Irkutsk Oblast office unreachable (9 attempts)",
+   "zh": "俄消费者权益保护局 · 伊尔库茨克州分局无法访问（连续 9 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-27T11:31:40.247Z",
+  "active": true
+ },
+ {
   "id": "stock|ciprofloxacin|irkutsk",
   "rule": "availability_drop",
   "severity": "watch",
@@ -21,7 +43,7 @@
    "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 30（峰值 132）。"
   },
   "firstSeen": "2026-10-08T02:25:39.889Z",
-  "lastSeen": "2026-12-27T11:21:40.419Z",
+  "lastSeen": "2026-12-27T11:31:40.247Z",
   "active": true
  },
  {
@@ -46,7 +68,7 @@
    "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
   },
   "firstSeen": "2026-12-11T15:23:24.289Z",
-  "lastSeen": "2026-12-27T11:21:40.419Z",
+  "lastSeen": "2026-12-27T11:31:40.247Z",
   "active": true
  },
  {
@@ -71,7 +93,7 @@
    "zh": "有现货商品 15 款（72 小时峰值 16 款）；可购量 131（峰值 985）。"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-27T11:21:40.419Z",
+  "lastSeen": "2026-12-27T11:31:40.247Z",
   "active": true
  },
  {
@@ -96,7 +118,7 @@
    "zh": "有现货商品 23 款（72 小时峰值 23 款）；可购量 46（峰值 116）。"
   },
   "firstSeen": "2026-12-19T06:31:04.627Z",
-  "lastSeen": "2026-12-27T11:21:40.419Z",
+  "lastSeen": "2026-12-27T11:31:40.247Z",
   "active": true
  },
  {
@@ -121,7 +143,7 @@
    "zh": "同款商品价格中位数较首次观测为 133.3（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
   },
   "firstSeen": "2026-12-04T12:54:41.436Z",
-  "lastSeen": "2026-12-27T11:21:40.419Z",
+  "lastSeen": "2026-12-27T11:31:40.247Z",
   "active": true
  },
  {
@@ -146,7 +168,7 @@
    "zh": "有现货商品 15 款（72 小时峰值 21 款）；可购量 205（峰值 575）。"
   },
   "firstSeen": "2026-10-09T06:58:44.680Z",
-  "lastSeen": "2026-12-27T11:21:40.419Z",
+  "lastSeen": "2026-12-27T11:31:40.247Z",
   "active": true
  },
  {
@@ -171,7 +193,7 @@
    "zh": "有现货商品 8 款（72 小时峰值 12 款）；可购量 175（峰值 1366）。"
   },
   "firstSeen": "2026-10-09T06:58:44.680Z",
-  "lastSeen": "2026-12-27T11:21:40.419Z",
+  "lastSeen": "2026-12-27T11:31:40.247Z",
   "active": true
  },
  {
@@ -196,7 +218,7 @@
    "zh": "有现货商品 10 款（72 小时峰值 11 款）；可购量 60（峰值 157）。"
   },
   "firstSeen": "2026-10-14T04:06:03.385Z",
-  "lastSeen": "2026-12-27T11:21:40.419Z",
+  "lastSeen": "2026-12-27T11:31:40.247Z",
   "active": true
  },
  {
@@ -220,7 +242,7 @@
    "zh": "涨幅最大：Цифран ст 500мг + 600мг 10 шт. таблетки покрытые оболочкой，₽581 → ₽674。"
   },
   "firstSeen": "2026-12-27T10:11:40.113Z",
-  "lastSeen": "2026-12-27T11:21:40.419Z",
+  "lastSeen": "2026-12-27T11:31:40.247Z",
   "active": true
  },
  {
@@ -242,29 +264,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-27T11:21:40.419Z",
-  "active": true
- },
- {
-  "id": "source_down|rpn-38",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-27T07:30:43.258Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-38"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · Irkutsk Oblast office unreachable (8 attempts)",
-   "zh": "俄消费者权益保护局 · 伊尔库茨克州分局无法访问（连续 8 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-27T11:21:40.419Z",
+  "lastSeen": "2026-12-27T11:31:40.247Z",
   "active": true
  },
  {
