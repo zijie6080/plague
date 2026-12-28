@@ -1,5 +1,80 @@
 [
  {
+  "id": "price|paracetamol|moscow",
+  "rule": "price_index",
+  "severity": "watch",
+  "t": "2026-12-28T11:29:47.676Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "paracetamol",
+   "city": "moscow"
+  },
+  "value": 112.1,
+  "baseline": 100,
+  "title": {
+   "en": "Paracetamol (control) price +12.1% in Moscow",
+   "zh": "莫斯科对乙酰氨基酚（对照）价格 +12.1%"
+  },
+  "detail": {
+   "en": "Median same-product price relative to first observation is 112.1 (100 = baseline). Thresholds: +10% watch, +25% alert.",
+   "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
+  },
+  "firstSeen": "2026-12-11T15:23:24.289Z",
+  "lastSeen": "2026-12-28T11:28:10.498Z",
+  "active": true
+ },
+ {
+  "id": "stock|masks|irkutsk",
+  "rule": "availability_drop",
+  "severity": "watch",
+  "t": "2026-12-28T11:29:47.676Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "masks",
+   "city": "irkutsk"
+  },
+  "value": 10,
+  "baseline": 11,
+  "title": {
+   "en": "Medical masks availability down 64% in Irkutsk",
+   "zh": "伊尔库茨克医用口罩可购量下降 64%"
+  },
+  "detail": {
+   "en": "In-stock products 10 vs 72h peak 11; availability count 56 vs peak 157.",
+   "zh": "有现货商品 10 款（72 小时峰值 11 款）；可购量 56（峰值 157）。"
+  },
+  "firstSeen": "2026-10-14T04:06:03.385Z",
+  "lastSeen": "2026-12-28T11:28:10.498Z",
+  "active": true
+ },
+ {
+  "id": "price|masks|shelekhov",
+  "rule": "price_index",
+  "severity": "alert",
+  "t": "2026-12-28T11:29:47.676Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "masks",
+   "city": "shelekhov"
+  },
+  "value": 133.3,
+  "baseline": 100,
+  "title": {
+   "en": "Medical masks price +33.3% in Shelekhov",
+   "zh": "舍列霍夫医用口罩价格 +33.3%"
+  },
+  "detail": {
+   "en": "Median same-product price relative to first observation is 133.3 (100 = baseline). Thresholds: +10% watch, +25% alert.",
+   "zh": "同款商品价格中位数较首次观测为 133.3（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
+  },
+  "firstSeen": "2026-12-04T12:54:41.436Z",
+  "lastSeen": "2026-12-28T11:28:10.498Z",
+  "active": true
+ },
+ {
   "id": "source_down|rpn-site",
   "rule": "source_down",
   "severity": "info",
@@ -18,82 +93,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-28T11:18:11.290Z",
-  "active": true
- },
- {
-  "id": "price|paracetamol|moscow",
-  "rule": "price_index",
-  "severity": "watch",
-  "t": "2026-12-28T08:20:12.601Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "paracetamol",
-   "city": "moscow"
-  },
-  "value": 112.1,
-  "baseline": 100,
-  "title": {
-   "en": "Paracetamol (control) price +12.1% in Moscow",
-   "zh": "莫斯科对乙酰氨基酚（对照）价格 +12.1%"
-  },
-  "detail": {
-   "en": "Median same-product price relative to first observation is 112.1 (100 = baseline). Thresholds: +10% watch, +25% alert.",
-   "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
-  },
-  "firstSeen": "2026-12-11T15:23:24.289Z",
-  "lastSeen": "2026-12-28T11:18:11.290Z",
-  "active": true
- },
- {
-  "id": "stock|masks|irkutsk",
-  "rule": "availability_drop",
-  "severity": "watch",
-  "t": "2026-12-28T08:20:12.601Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "masks",
-   "city": "irkutsk"
-  },
-  "value": 10,
-  "baseline": 11,
-  "title": {
-   "en": "Medical masks availability down 64% in Irkutsk",
-   "zh": "伊尔库茨克医用口罩可购量下降 64%"
-  },
-  "detail": {
-   "en": "In-stock products 10 vs 72h peak 11; availability count 56 vs peak 157.",
-   "zh": "有现货商品 10 款（72 小时峰值 11 款）；可购量 56（峰值 157）。"
-  },
-  "firstSeen": "2026-10-14T04:06:03.385Z",
-  "lastSeen": "2026-12-28T11:18:11.290Z",
-  "active": true
- },
- {
-  "id": "price|masks|shelekhov",
-  "rule": "price_index",
-  "severity": "alert",
-  "t": "2026-12-28T08:20:12.601Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "masks",
-   "city": "shelekhov"
-  },
-  "value": 133.3,
-  "baseline": 100,
-  "title": {
-   "en": "Medical masks price +33.3% in Shelekhov",
-   "zh": "舍列霍夫医用口罩价格 +33.3%"
-  },
-  "detail": {
-   "en": "Median same-product price relative to first observation is 133.3 (100 = baseline). Thresholds: +10% watch, +25% alert.",
-   "zh": "同款商品价格中位数较首次观测为 133.3（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
-  },
-  "firstSeen": "2026-12-04T12:54:41.436Z",
-  "lastSeen": "2026-12-28T11:18:11.290Z",
+  "lastSeen": "2026-12-28T11:28:10.498Z",
   "active": true
  },
  {
@@ -115,7 +115,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-28T11:18:11.290Z",
+  "lastSeen": "2026-12-28T11:28:10.498Z",
   "active": true
  },
  {
