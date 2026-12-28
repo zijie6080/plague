@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|rpn-site",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-28T05:17:44.888Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-site"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · press releases unreachable (484 attempts)",
+   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 484 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-28T05:17:21.835Z",
+  "active": true
+ },
+ {
   "id": "price|paracetamol|moscow",
   "rule": "price_index",
   "severity": "watch",
@@ -21,7 +43,7 @@
    "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
   },
   "firstSeen": "2026-12-11T15:23:24.289Z",
-  "lastSeen": "2026-12-28T05:07:21.956Z",
+  "lastSeen": "2026-12-28T05:17:21.835Z",
   "active": true
  },
  {
@@ -43,7 +65,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-28T05:07:21.956Z",
+  "lastSeen": "2026-12-28T05:17:21.835Z",
   "active": true
  },
  {
@@ -70,28 +92,6 @@
   "firstSeen": "2026-12-19T06:31:04.627Z",
   "lastSeen": "2026-12-28T04:57:21.936Z",
   "active": false
- },
- {
-  "id": "source_down|rpn-site",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-28T01:16:17.446Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-site"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · press releases unreachable (483 attempts)",
-   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 483 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-28T05:07:21.956Z",
-  "active": true
  },
  {
   "id": "stock|levofloxacin|shelekhov",
