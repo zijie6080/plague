@@ -1,5 +1,55 @@
 [
  {
+  "id": "price|paracetamol|moscow",
+  "rule": "price_index",
+  "severity": "watch",
+  "t": "2026-12-29T03:15:07.675Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "paracetamol",
+   "city": "moscow"
+  },
+  "value": 112.1,
+  "baseline": 100,
+  "title": {
+   "en": "Paracetamol (control) price +12.1% in Moscow",
+   "zh": "莫斯科对乙酰氨基酚（对照）价格 +12.1%"
+  },
+  "detail": {
+   "en": "Median same-product price relative to first observation is 112.1 (100 = baseline). Thresholds: +10% watch, +25% alert.",
+   "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
+  },
+  "firstSeen": "2026-12-11T15:23:24.289Z",
+  "lastSeen": "2026-12-29T03:13:30.704Z",
+  "active": true
+ },
+ {
+  "id": "price|masks|shelekhov",
+  "rule": "price_index",
+  "severity": "alert",
+  "t": "2026-12-29T03:15:07.675Z",
+  "persistent": true,
+  "subject": {
+   "type": "drug",
+   "drug": "masks",
+   "city": "shelekhov"
+  },
+  "value": 133.3,
+  "baseline": 100,
+  "title": {
+   "en": "Medical masks price +33.3% in Shelekhov",
+   "zh": "舍列霍夫医用口罩价格 +33.3%"
+  },
+  "detail": {
+   "en": "Median same-product price relative to first observation is 133.3 (100 = baseline). Thresholds: +10% watch, +25% alert.",
+   "zh": "同款商品价格中位数较首次观测为 133.3（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
+  },
+  "firstSeen": "2026-12-04T12:54:41.436Z",
+  "lastSeen": "2026-12-29T03:13:30.704Z",
+  "active": true
+ },
+ {
   "id": "source_down|rpn-site",
   "rule": "source_down",
   "severity": "info",
@@ -18,32 +68,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-29T03:03:30.665Z",
-  "active": true
- },
- {
-  "id": "price|paracetamol|moscow",
-  "rule": "price_index",
-  "severity": "watch",
-  "t": "2026-12-29T00:05:31.203Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "paracetamol",
-   "city": "moscow"
-  },
-  "value": 112.1,
-  "baseline": 100,
-  "title": {
-   "en": "Paracetamol (control) price +12.1% in Moscow",
-   "zh": "莫斯科对乙酰氨基酚（对照）价格 +12.1%"
-  },
-  "detail": {
-   "en": "Median same-product price relative to first observation is 112.1 (100 = baseline). Thresholds: +10% watch, +25% alert.",
-   "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
-  },
-  "firstSeen": "2026-12-11T15:23:24.289Z",
-  "lastSeen": "2026-12-29T03:03:30.665Z",
+  "lastSeen": "2026-12-29T03:13:30.704Z",
   "active": true
  },
  {
@@ -69,32 +94,7 @@
   },
   "firstSeen": "2026-10-14T04:06:03.385Z",
   "lastSeen": "2026-12-29T03:03:30.665Z",
-  "active": true
- },
- {
-  "id": "price|masks|shelekhov",
-  "rule": "price_index",
-  "severity": "alert",
-  "t": "2026-12-29T00:05:31.203Z",
-  "persistent": true,
-  "subject": {
-   "type": "drug",
-   "drug": "masks",
-   "city": "shelekhov"
-  },
-  "value": 133.3,
-  "baseline": 100,
-  "title": {
-   "en": "Medical masks price +33.3% in Shelekhov",
-   "zh": "舍列霍夫医用口罩价格 +33.3%"
-  },
-  "detail": {
-   "en": "Median same-product price relative to first observation is 133.3 (100 = baseline). Thresholds: +10% watch, +25% alert.",
-   "zh": "同款商品价格中位数较首次观测为 133.3（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
-  },
-  "firstSeen": "2026-12-04T12:54:41.436Z",
-  "lastSeen": "2026-12-29T03:03:30.665Z",
-  "active": true
+  "active": false
  },
  {
   "id": "source_down|rpn-38",
@@ -115,7 +115,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-29T03:03:30.665Z",
+  "lastSeen": "2026-12-29T03:13:30.704Z",
   "active": true
  },
  {
