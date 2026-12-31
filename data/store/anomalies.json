@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|rpn-site",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-31T14:27:43.023Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-site"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · press releases unreachable (504 attempts)",
+   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 504 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-31T14:27:19.809Z",
+  "active": true
+ },
+ {
   "id": "source_down|rpn-38",
   "rule": "source_down",
   "severity": "info",
@@ -18,7 +40,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-31T14:17:19.475Z",
+  "lastSeen": "2026-12-31T14:27:19.809Z",
   "active": true
  },
  {
@@ -43,7 +65,7 @@
    "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
   },
   "firstSeen": "2026-12-11T15:23:24.289Z",
-  "lastSeen": "2026-12-31T14:17:19.475Z",
+  "lastSeen": "2026-12-31T14:27:19.809Z",
   "active": true
  },
  {
@@ -68,7 +90,7 @@
    "zh": "同款商品价格中位数较首次观测为 133.3（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
   },
   "firstSeen": "2026-12-04T12:54:41.436Z",
-  "lastSeen": "2026-12-31T14:17:19.475Z",
+  "lastSeen": "2026-12-31T14:27:19.809Z",
   "active": true
  },
  {
@@ -93,7 +115,7 @@
    "zh": "有现货商品 4 款（72 小时峰值 5 款）；可购量 29（峰值 90）。"
   },
   "firstSeen": "2026-10-08T21:27:39.700Z",
-  "lastSeen": "2026-12-31T14:17:19.475Z",
+  "lastSeen": "2026-12-31T14:27:19.809Z",
   "active": true
  },
  {
@@ -118,7 +140,7 @@
    "zh": "有现货商品 21 款（72 小时峰值 21 款）；可购量 145（峰值 13493）。"
   },
   "firstSeen": "2026-10-23T18:23:28.300Z",
-  "lastSeen": "2026-12-31T14:17:19.475Z",
+  "lastSeen": "2026-12-31T14:27:19.809Z",
   "active": true
  },
  {
@@ -143,7 +165,7 @@
    "zh": "有现货商品 13 款（72 小时峰值 13 款）；可购量 29（峰值 76）。"
   },
   "firstSeen": "2026-10-08T02:25:39.889Z",
-  "lastSeen": "2026-12-31T14:17:19.475Z",
+  "lastSeen": "2026-12-31T14:27:19.809Z",
   "active": true
  },
  {
@@ -168,7 +190,7 @@
    "zh": "有现货商品 13 款（72 小时峰值 14 款）；可购量 427（峰值 1135）。"
   },
   "firstSeen": "2026-10-09T06:58:44.680Z",
-  "lastSeen": "2026-12-31T14:17:19.475Z",
+  "lastSeen": "2026-12-31T14:27:19.809Z",
   "active": true
  },
  {
@@ -193,29 +215,7 @@
    "zh": "有现货商品 16 款（72 小时峰值 18 款）；可购量 347（峰值 1261）。"
   },
   "firstSeen": "2026-10-09T06:58:44.680Z",
-  "lastSeen": "2026-12-31T14:17:19.475Z",
-  "active": true
- },
- {
-  "id": "source_down|rpn-site",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-31T10:26:02.408Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-site"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · press releases unreachable (503 attempts)",
-   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 503 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-31T14:17:19.475Z",
+  "lastSeen": "2026-12-31T14:27:19.809Z",
   "active": true
  },
  {
