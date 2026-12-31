@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|rpn-site",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2026-12-31T06:25:05.602Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-site"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · press releases unreachable (502 attempts)",
+   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 502 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2026-12-31T06:24:42.447Z",
+  "active": true
+ },
+ {
   "id": "price|paracetamol|moscow",
   "rule": "price_index",
   "severity": "watch",
@@ -21,7 +43,7 @@
    "zh": "同款商品价格中位数较首次观测为 112.1（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
   },
   "firstSeen": "2026-12-11T15:23:24.289Z",
-  "lastSeen": "2026-12-31T06:14:41.941Z",
+  "lastSeen": "2026-12-31T06:24:42.447Z",
   "active": true
  },
  {
@@ -46,7 +68,7 @@
    "zh": "同款商品价格中位数较首次观测为 133.3（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
   },
   "firstSeen": "2026-12-04T12:54:41.436Z",
-  "lastSeen": "2026-12-31T06:14:41.941Z",
+  "lastSeen": "2026-12-31T06:24:42.447Z",
   "active": true
  },
  {
@@ -71,7 +93,7 @@
    "zh": "有现货商品 4 款（72 小时峰值 5 款）；可购量 29（峰值 92）。"
   },
   "firstSeen": "2026-10-08T21:27:39.700Z",
-  "lastSeen": "2026-12-31T06:14:41.941Z",
+  "lastSeen": "2026-12-31T06:24:42.447Z",
   "active": true
  },
  {
@@ -96,7 +118,7 @@
    "zh": "有现货商品 21 款（72 小时峰值 21 款）；可购量 145（峰值 13503）。"
   },
   "firstSeen": "2026-10-23T18:23:28.300Z",
-  "lastSeen": "2026-12-31T06:14:41.941Z",
+  "lastSeen": "2026-12-31T06:24:42.447Z",
   "active": true
  },
  {
@@ -118,7 +140,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-31T06:14:41.941Z",
+  "lastSeen": "2026-12-31T06:24:42.447Z",
   "active": true
  },
  {
@@ -169,28 +191,6 @@
   "firstSeen": "2026-12-31T02:14:41.586Z",
   "lastSeen": "2026-12-31T05:14:42.278Z",
   "active": false
- },
- {
-  "id": "source_down|rpn-site",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2026-12-31T02:15:04.708Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-site"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · press releases unreachable (501 attempts)",
-   "zh": "俄消费者权益保护局 · 新闻发布无法访问（连续 501 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2026-12-31T06:14:41.941Z",
-  "active": true
  },
  {
   "id": "stock|levofloxacin|moscow",
