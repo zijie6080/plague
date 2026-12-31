@@ -2,6 +2,14 @@
  "rpn-telegram": {
   "runs": [
    {
+    "t": "2026-12-31T14:57:20.552Z",
+    "ok": true,
+    "ms": 838,
+    "n": 0,
+    "fresh": 0,
+    "status": 200
+   },
+   {
     "t": "2026-12-31T14:47:20.617Z",
     "ok": true,
     "ms": 724,
@@ -760,22 +768,14 @@
     "n": 0,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-30T22:53:38.976Z",
-    "ok": true,
-    "ms": 627,
-    "n": 0,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2026-12-31T14:47:20.617Z",
+  "lastRun": "2026-12-31T14:57:20.552Z",
   "lastStatus": 200,
-  "lastMs": 724,
+  "lastMs": 838,
   "lastError": null,
   "idle": false,
-  "lastOk": "2026-12-31T14:47:20.617Z",
+  "lastOk": "2026-12-31T14:57:20.552Z",
   "consecutiveFailures": 0,
   "lastItems": 0
  },
@@ -9361,6 +9361,14 @@
  "gnews-zh": {
   "runs": [
    {
+    "t": "2026-12-31T14:57:36.032Z",
+    "ok": false,
+    "ms": 7976,
+    "n": 0,
+    "fresh": 0,
+    "status": 503
+   },
+   {
     "t": "2026-12-31T13:47:39.007Z",
     "ok": false,
     "ms": 6073,
@@ -10119,23 +10127,15 @@
     "n": 1,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-30T05:38:02.892Z",
-    "ok": true,
-    "ms": 202,
-    "n": 1,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2026-12-31T13:47:39.007Z",
+  "lastRun": "2026-12-31T14:57:36.032Z",
   "lastStatus": 503,
-  "lastMs": 6073,
+  "lastMs": 7976,
   "lastError": "HTTP 503",
   "idle": false,
   "lastOk": "2026-12-31T12:25:40.877Z",
-  "consecutiveFailures": 3,
+  "consecutiveFailures": 4,
   "lastItems": 0
  },
  "meduza": {
@@ -14821,6 +14821,14 @@
  "gnews-official": {
   "runs": [
    {
+    "t": "2026-12-31T14:57:47.249Z",
+    "ok": false,
+    "ms": 253,
+    "n": 0,
+    "fresh": 0,
+    "status": 0
+   },
+   {
     "t": "2026-12-31T13:47:52.506Z",
     "ok": false,
     "ms": 5782,
@@ -15579,23 +15587,15 @@
     "n": 2,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-30T05:38:03.327Z",
-    "ok": true,
-    "ms": 405,
-    "n": 2,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2026-12-31T13:47:52.506Z",
-  "lastStatus": 503,
-  "lastMs": 5782,
-  "lastError": "HTTP 503",
+  "lastRun": "2026-12-31T14:57:47.249Z",
+  "lastStatus": 0,
+  "lastMs": 253,
+  "lastError": "ETIMEDOUT",
   "idle": false,
   "lastOk": "2026-12-31T12:25:41.334Z",
-  "consecutiveFailures": 3,
+  "consecutiveFailures": 4,
   "lastItems": 0
  },
  "tabletka": {
