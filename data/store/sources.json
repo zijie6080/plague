@@ -2,6 +2,14 @@
  "rpn-telegram": {
   "runs": [
    {
+    "t": "2026-12-31T10:15:40.605Z",
+    "ok": true,
+    "ms": 440,
+    "n": 0,
+    "fresh": 0,
+    "status": 200
+   },
+   {
     "t": "2026-12-31T10:05:40.515Z",
     "ok": true,
     "ms": 571,
@@ -760,22 +768,14 @@
     "n": 0,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-30T18:10:35.369Z",
-    "ok": true,
-    "ms": 680,
-    "n": 0,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2026-12-31T10:05:40.515Z",
+  "lastRun": "2026-12-31T10:15:40.605Z",
   "lastStatus": 200,
-  "lastMs": 571,
+  "lastMs": 440,
   "lastError": null,
   "idle": false,
-  "lastOk": "2026-12-31T10:05:40.515Z",
+  "lastOk": "2026-12-31T10:15:40.605Z",
   "consecutiveFailures": 0,
   "lastItems": 0
  },
@@ -7801,6 +7801,14 @@
  "gnews-en": {
   "runs": [
    {
+    "t": "2026-12-31T10:15:40.819Z",
+    "ok": true,
+    "ms": 205,
+    "n": 2,
+    "fresh": 0,
+    "status": 200
+   },
+   {
     "t": "2026-12-31T10:05:42.179Z",
     "ok": true,
     "ms": 215,
@@ -8559,27 +8567,27 @@
     "n": 1,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-30T16:40:57.912Z",
-    "ok": true,
-    "ms": 256,
-    "n": 1,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2026-12-31T10:05:42.179Z",
+  "lastRun": "2026-12-31T10:15:40.819Z",
   "lastStatus": 200,
-  "lastMs": 215,
+  "lastMs": 205,
   "lastError": null,
   "idle": false,
-  "lastOk": "2026-12-31T10:05:42.179Z",
+  "lastOk": "2026-12-31T10:15:40.819Z",
   "consecutiveFailures": 0,
   "lastItems": 2
  },
  "gnews-ru": {
   "runs": [
+   {
+    "t": "2026-12-31T10:15:41.008Z",
+    "ok": true,
+    "ms": 188,
+    "n": 1,
+    "fresh": 0,
+    "status": 200
+   },
    {
     "t": "2026-12-31T10:05:42.451Z",
     "ok": true,
@@ -9339,24 +9347,16 @@
     "n": 2,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-30T16:40:58.117Z",
-    "ok": true,
-    "ms": 203,
-    "n": 2,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2026-12-31T10:05:42.451Z",
+  "lastRun": "2026-12-31T10:15:41.008Z",
   "lastStatus": 200,
-  "lastMs": 271,
+  "lastMs": 188,
   "lastError": null,
   "idle": false,
-  "lastOk": "2026-12-31T10:05:42.451Z",
+  "lastOk": "2026-12-31T10:15:41.008Z",
   "consecutiveFailures": 0,
-  "lastItems": 2
+  "lastItems": 1
  },
  "gnews-zh": {
   "runs": [
