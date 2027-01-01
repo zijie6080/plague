@@ -2,6 +2,14 @@
  "rpn-telegram": {
   "runs": [
    {
+    "t": "2027-01-01T06:40:21.560Z",
+    "ok": true,
+    "ms": 738,
+    "n": 0,
+    "fresh": 0,
+    "status": 200
+   },
+   {
     "t": "2027-01-01T06:30:21.341Z",
     "ok": true,
     "ms": 780,
@@ -760,27 +768,27 @@
     "n": 0,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-31T14:37:20.314Z",
-    "ok": true,
-    "ms": 766,
-    "n": 0,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2027-01-01T06:30:21.341Z",
+  "lastRun": "2027-01-01T06:40:21.560Z",
   "lastStatus": 200,
-  "lastMs": 780,
+  "lastMs": 738,
   "lastError": null,
   "idle": false,
-  "lastOk": "2027-01-01T06:30:21.341Z",
+  "lastOk": "2027-01-01T06:40:21.560Z",
   "consecutiveFailures": 0,
   "lastItems": 0
  },
  "rpn-site": {
   "runs": [
+   {
+    "t": "2027-01-01T06:40:44.044Z",
+    "ok": false,
+    "ms": 10493,
+    "n": 0,
+    "fresh": 0,
+    "status": 0
+   },
    {
     "t": "2027-01-01T02:39:21.031Z",
     "ok": false,
@@ -1540,22 +1548,14 @@
     "n": 0,
     "fresh": 0,
     "status": 0
-   },
-   {
-    "t": "2026-12-16T00:50:13.060Z",
-    "ok": false,
-    "ms": 10494,
-    "n": 0,
-    "fresh": 0,
-    "status": 0
    }
   ],
-  "lastRun": "2027-01-01T02:39:21.031Z",
+  "lastRun": "2027-01-01T06:40:44.044Z",
   "lastStatus": 0,
   "lastMs": 10493,
   "lastError": "UND_ERR_CONNECT_TIMEOUT",
   "idle": false,
-  "consecutiveFailures": 507,
+  "consecutiveFailures": 508,
   "lastItems": 0
  },
  "rpn-38": {
@@ -9361,6 +9361,14 @@
  "gnews-zh": {
   "runs": [
    {
+    "t": "2027-01-01T06:41:00.172Z",
+    "ok": false,
+    "ms": 5933,
+    "n": 0,
+    "fresh": 0,
+    "status": 503
+   },
+   {
     "t": "2027-01-01T06:00:39.272Z",
     "ok": false,
     "ms": 8553,
@@ -10119,23 +10127,15 @@
     "n": 1,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-30T17:40:36.379Z",
-    "ok": true,
-    "ms": 194,
-    "n": 1,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2027-01-01T06:00:39.272Z",
+  "lastRun": "2027-01-01T06:41:00.172Z",
   "lastStatus": 503,
-  "lastMs": 8553,
+  "lastMs": 5933,
   "lastError": "HTTP 503",
   "idle": false,
   "lastOk": "2027-01-01T05:19:25.015Z",
-  "consecutiveFailures": 2,
+  "consecutiveFailures": 3,
   "lastItems": 0
  },
  "meduza": {
