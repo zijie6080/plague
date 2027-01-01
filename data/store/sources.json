@@ -2,6 +2,14 @@
  "rpn-telegram": {
   "runs": [
    {
+    "t": "2027-01-01T07:40:21.272Z",
+    "ok": true,
+    "ms": 747,
+    "n": 0,
+    "fresh": 0,
+    "status": 200
+   },
+   {
     "t": "2027-01-01T07:30:21.790Z",
     "ok": true,
     "ms": 737,
@@ -760,22 +768,14 @@
     "n": 0,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-31T15:37:20.642Z",
-    "ok": true,
-    "ms": 903,
-    "n": 0,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2027-01-01T07:30:21.790Z",
+  "lastRun": "2027-01-01T07:40:21.272Z",
   "lastStatus": 200,
-  "lastMs": 737,
+  "lastMs": 747,
   "lastError": null,
   "idle": false,
-  "lastOk": "2027-01-01T07:30:21.790Z",
+  "lastOk": "2027-01-01T07:40:21.272Z",
   "consecutiveFailures": 0,
   "lastItems": 0
  },
@@ -13261,6 +13261,14 @@
  "rbc": {
   "runs": [
    {
+    "t": "2027-01-01T07:40:43.758Z",
+    "ok": false,
+    "ms": 10495,
+    "n": 0,
+    "fresh": 0,
+    "status": 0
+   },
+   {
     "t": "2027-01-01T06:30:58.491Z",
     "ok": false,
     "ms": 10493,
@@ -14019,23 +14027,15 @@
     "n": 0,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-30T12:19:48.631Z",
-    "ok": true,
-    "ms": 1673,
-    "n": 0,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2027-01-01T06:30:58.491Z",
+  "lastRun": "2027-01-01T07:40:43.758Z",
   "lastStatus": 0,
-  "lastMs": 10493,
+  "lastMs": 10495,
   "lastError": "UND_ERR_CONNECT_TIMEOUT",
   "idle": false,
   "lastOk": "2027-01-01T05:09:03.487Z",
-  "consecutiveFailures": 3,
+  "consecutiveFailures": 4,
   "lastItems": 0
  },
  "asna": {
