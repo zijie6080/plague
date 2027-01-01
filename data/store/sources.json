@@ -2,6 +2,14 @@
  "rpn-telegram": {
   "runs": [
    {
+    "t": "2027-01-01T10:50:21.513Z",
+    "ok": true,
+    "ms": 734,
+    "n": 0,
+    "fresh": 0,
+    "status": 200
+   },
+   {
     "t": "2027-01-01T10:40:21.431Z",
     "ok": true,
     "ms": 831,
@@ -760,27 +768,27 @@
     "n": 0,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-31T18:48:09.125Z",
-    "ok": true,
-    "ms": 564,
-    "n": 0,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2027-01-01T10:40:21.431Z",
+  "lastRun": "2027-01-01T10:50:21.513Z",
   "lastStatus": 200,
-  "lastMs": 831,
+  "lastMs": 734,
   "lastError": null,
   "idle": false,
-  "lastOk": "2027-01-01T10:40:21.431Z",
+  "lastOk": "2027-01-01T10:50:21.513Z",
   "consecutiveFailures": 0,
   "lastItems": 0
  },
  "rpn-site": {
   "runs": [
+   {
+    "t": "2027-01-01T10:50:43.998Z",
+    "ok": false,
+    "ms": 10493,
+    "n": 0,
+    "fresh": 0,
+    "status": 0
+   },
    {
     "t": "2027-01-01T06:40:44.044Z",
     "ok": false,
@@ -1540,22 +1548,14 @@
     "n": 0,
     "fresh": 0,
     "status": 0
-   },
-   {
-    "t": "2026-12-16T04:51:18.539Z",
-    "ok": false,
-    "ms": 10495,
-    "n": 0,
-    "fresh": 0,
-    "status": 0
    }
   ],
-  "lastRun": "2027-01-01T06:40:44.044Z",
+  "lastRun": "2027-01-01T10:50:43.998Z",
   "lastStatus": 0,
   "lastMs": 10493,
   "lastError": "UND_ERR_CONNECT_TIMEOUT",
   "idle": false,
-  "consecutiveFailures": 508,
+  "consecutiveFailures": 509,
   "lastItems": 0
  },
  "rpn-38": {
@@ -4681,6 +4681,14 @@
  "who-don": {
   "runs": [
    {
+    "t": "2027-01-01T10:50:44.063Z",
+    "ok": true,
+    "ms": 61,
+    "n": 0,
+    "fresh": 0,
+    "status": 200
+   },
+   {
     "t": "2027-01-01T09:50:21.962Z",
     "ok": true,
     "ms": 53,
@@ -5439,22 +5447,14 @@
     "n": 0,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-28T09:28:15.589Z",
-    "ok": true,
-    "ms": 28,
-    "n": 0,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2027-01-01T09:50:21.962Z",
+  "lastRun": "2027-01-01T10:50:44.063Z",
   "lastStatus": 200,
-  "lastMs": 53,
+  "lastMs": 61,
   "lastError": null,
   "idle": false,
-  "lastOk": "2027-01-01T09:50:21.962Z",
+  "lastOk": "2027-01-01T10:50:44.063Z",
   "consecutiveFailures": 0,
   "lastItems": 0
  },
@@ -6241,6 +6241,14 @@
  "ecdc": {
   "runs": [
    {
+    "t": "2027-01-01T10:50:44.305Z",
+    "ok": true,
+    "ms": 236,
+    "n": 0,
+    "fresh": 0,
+    "status": 200
+   },
+   {
     "t": "2027-01-01T09:50:22.265Z",
     "ok": true,
     "ms": 298,
@@ -6999,22 +7007,14 @@
     "n": 0,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-28T09:28:16.008Z",
-    "ok": true,
-    "ms": 275,
-    "n": 0,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2027-01-01T09:50:22.265Z",
+  "lastRun": "2027-01-01T10:50:44.305Z",
   "lastStatus": 200,
-  "lastMs": 298,
+  "lastMs": 236,
   "lastError": null,
   "idle": false,
-  "lastOk": "2027-01-01T09:50:22.265Z",
+  "lastOk": "2027-01-01T10:50:44.305Z",
   "consecutiveFailures": 0,
   "lastItems": 0
  },
@@ -10141,6 +10141,14 @@
  "meduza": {
   "runs": [
    {
+    "t": "2027-01-01T10:50:44.393Z",
+    "ok": true,
+    "ms": 77,
+    "n": 0,
+    "fresh": 0,
+    "status": 200
+   },
+   {
     "t": "2027-01-01T10:30:24.340Z",
     "ok": true,
     "ms": 76,
@@ -10899,27 +10907,27 @@
     "n": 0,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-31T02:44:44.217Z",
-    "ok": true,
-    "ms": 181,
-    "n": 0,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2027-01-01T10:30:24.340Z",
+  "lastRun": "2027-01-01T10:50:44.393Z",
   "lastStatus": 200,
-  "lastMs": 76,
+  "lastMs": 77,
   "lastError": null,
   "idle": false,
-  "lastOk": "2027-01-01T10:30:24.340Z",
+  "lastOk": "2027-01-01T10:50:44.393Z",
   "consecutiveFailures": 0,
   "lastItems": 0
  },
  "moscowtimes": {
   "runs": [
+   {
+    "t": "2027-01-01T10:50:44.456Z",
+    "ok": true,
+    "ms": 56,
+    "n": 0,
+    "fresh": 0,
+    "status": 200
+   },
    {
     "t": "2027-01-01T10:30:24.400Z",
     "ok": true,
@@ -11679,27 +11687,27 @@
     "n": 0,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-31T02:44:44.396Z",
-    "ok": true,
-    "ms": 166,
-    "n": 0,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2027-01-01T10:30:24.400Z",
+  "lastRun": "2027-01-01T10:50:44.456Z",
   "lastStatus": 200,
-  "lastMs": 54,
+  "lastMs": 56,
   "lastError": null,
   "idle": false,
-  "lastOk": "2027-01-01T10:30:24.400Z",
+  "lastOk": "2027-01-01T10:50:44.456Z",
   "consecutiveFailures": 0,
   "lastItems": 0
  },
  "tass": {
   "runs": [
+   {
+    "t": "2027-01-01T10:50:45.511Z",
+    "ok": true,
+    "ms": 1041,
+    "n": 0,
+    "fresh": 0,
+    "status": 200
+   },
    {
     "t": "2027-01-01T10:30:25.421Z",
     "ok": true,
@@ -12459,27 +12467,27 @@
     "n": 0,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-31T02:44:45.380Z",
-    "ok": true,
-    "ms": 963,
-    "n": 0,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2027-01-01T10:30:25.421Z",
+  "lastRun": "2027-01-01T10:50:45.511Z",
   "lastStatus": 200,
-  "lastMs": 1013,
+  "lastMs": 1041,
   "lastError": null,
   "idle": false,
-  "lastOk": "2027-01-01T10:30:25.421Z",
+  "lastOk": "2027-01-01T10:50:45.511Z",
   "consecutiveFailures": 0,
   "lastItems": 0
  },
  "ria": {
   "runs": [
+   {
+    "t": "2027-01-01T10:50:46.200Z",
+    "ok": true,
+    "ms": 681,
+    "n": 0,
+    "fresh": 0,
+    "status": 200
+   },
    {
     "t": "2027-01-01T10:30:26.088Z",
     "ok": true,
@@ -13239,22 +13247,14 @@
     "n": 0,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-31T02:44:46.403Z",
-    "ok": true,
-    "ms": 1010,
-    "n": 0,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2027-01-01T10:30:26.088Z",
+  "lastRun": "2027-01-01T10:50:46.200Z",
   "lastStatus": 200,
-  "lastMs": 662,
+  "lastMs": 681,
   "lastError": null,
   "idle": false,
-  "lastOk": "2027-01-01T10:30:26.088Z",
+  "lastOk": "2027-01-01T10:50:46.200Z",
   "consecutiveFailures": 0,
   "lastItems": 0
  },
