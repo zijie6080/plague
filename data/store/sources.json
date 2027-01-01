@@ -2,6 +2,14 @@
  "rpn-telegram": {
   "runs": [
    {
+    "t": "2027-01-01T11:21:31.831Z",
+    "ok": true,
+    "ms": 599,
+    "n": 0,
+    "fresh": 0,
+    "status": 200
+   },
+   {
     "t": "2027-01-01T11:11:31.446Z",
     "ok": true,
     "ms": 566,
@@ -760,22 +768,14 @@
     "n": 0,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-31T19:18:09.563Z",
-    "ok": true,
-    "ms": 584,
-    "n": 0,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2027-01-01T11:11:31.446Z",
+  "lastRun": "2027-01-01T11:21:31.831Z",
   "lastStatus": 200,
-  "lastMs": 566,
+  "lastMs": 599,
   "lastError": null,
   "idle": false,
-  "lastOk": "2027-01-01T11:11:31.446Z",
+  "lastOk": "2027-01-01T11:21:31.831Z",
   "consecutiveFailures": 0,
   "lastItems": 0
  },
@@ -7801,6 +7801,14 @@
  "gnews-en": {
   "runs": [
    {
+    "t": "2027-01-01T11:21:32.042Z",
+    "ok": true,
+    "ms": 205,
+    "n": 2,
+    "fresh": 0,
+    "status": 200
+   },
+   {
     "t": "2027-01-01T10:00:41.968Z",
     "ok": false,
     "ms": 7751,
@@ -8559,27 +8567,27 @@
     "n": 2,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-31T08:35:42.082Z",
-    "ok": true,
-    "ms": 199,
-    "n": 2,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2027-01-01T10:00:41.968Z",
-  "lastStatus": 503,
-  "lastMs": 7751,
-  "lastError": "HTTP 503",
+  "lastRun": "2027-01-01T11:21:32.042Z",
+  "lastStatus": 200,
+  "lastMs": 205,
+  "lastError": null,
   "idle": false,
-  "lastOk": "2027-01-01T05:19:24.689Z",
-  "consecutiveFailures": 6,
-  "lastItems": 0
+  "lastOk": "2027-01-01T11:21:32.042Z",
+  "consecutiveFailures": 0,
+  "lastItems": 2
  },
  "gnews-ru": {
   "runs": [
+   {
+    "t": "2027-01-01T11:21:32.221Z",
+    "ok": true,
+    "ms": 177,
+    "n": 1,
+    "fresh": 0,
+    "status": 200
+   },
    {
     "t": "2027-01-01T10:00:58.266Z",
     "ok": false,
@@ -9339,24 +9347,16 @@
     "n": 1,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2026-12-31T08:35:42.270Z",
-    "ok": true,
-    "ms": 187,
-    "n": 2,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2027-01-01T10:00:58.266Z",
-  "lastStatus": 503,
-  "lastMs": 5432,
-  "lastError": "HTTP 503",
+  "lastRun": "2027-01-01T11:21:32.221Z",
+  "lastStatus": 200,
+  "lastMs": 177,
+  "lastError": null,
   "idle": false,
-  "lastOk": "2027-01-01T05:19:24.856Z",
-  "consecutiveFailures": 6,
-  "lastItems": 0
+  "lastOk": "2027-01-01T11:21:32.221Z",
+  "consecutiveFailures": 0,
+  "lastItems": 1
  },
  "gnews-zh": {
   "runs": [
