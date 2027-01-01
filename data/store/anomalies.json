@@ -1,5 +1,27 @@
 [
  {
+  "id": "source_down|rpn-38",
+  "rule": "source_down",
+  "severity": "info",
+  "t": "2027-01-01T17:22:44.702Z",
+  "persistent": true,
+  "subject": {
+   "type": "source",
+   "source": "rpn-38"
+  },
+  "title": {
+   "en": "Rospotrebnadzor · Irkutsk Oblast office unreachable (40 attempts)",
+   "zh": "俄消费者权益保护局 · 伊尔库茨克州分局无法访问（连续 40 次）"
+  },
+  "detail": {
+   "en": "UND_ERR_CONNECT_TIMEOUT",
+   "zh": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "firstSeen": "2026-10-07T21:36:44.769Z",
+  "lastSeen": "2027-01-01T17:22:21.621Z",
+  "active": true
+ },
+ {
   "id": "price|paracetamol|moscow",
   "rule": "price_index",
   "severity": "watch",
@@ -21,7 +43,7 @@
    "zh": "同款商品价格中位数较首次观测为 111.9（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
   },
   "firstSeen": "2026-12-11T15:23:24.289Z",
-  "lastSeen": "2027-01-01T17:12:21.783Z",
+  "lastSeen": "2027-01-01T17:22:21.621Z",
   "active": true
  },
  {
@@ -46,7 +68,7 @@
    "zh": "同款商品价格中位数较首次观测为 133.3（基准 = 100）。阈值：上涨 10% 为关注，上涨 25% 为警报。"
   },
   "firstSeen": "2026-12-04T12:54:41.436Z",
-  "lastSeen": "2027-01-01T17:12:21.783Z",
+  "lastSeen": "2027-01-01T17:22:21.621Z",
   "active": true
  },
  {
@@ -71,7 +93,7 @@
    "zh": "有现货商品 21 款（72 小时峰值 21 款）；可购量 146（峰值 13063）。"
   },
   "firstSeen": "2026-10-23T18:23:28.300Z",
-  "lastSeen": "2027-01-01T17:12:21.783Z",
+  "lastSeen": "2027-01-01T17:22:21.621Z",
   "active": true
  },
  {
@@ -96,7 +118,7 @@
    "zh": "有现货商品 23 款（72 小时峰值 24 款）；可购量 44（峰值 111）。"
   },
   "firstSeen": "2026-12-19T06:31:04.627Z",
-  "lastSeen": "2027-01-01T17:12:21.783Z",
+  "lastSeen": "2027-01-01T17:22:21.621Z",
   "active": true
  },
  {
@@ -118,29 +140,7 @@
    "zh": "UND_ERR_CONNECT_TIMEOUT"
   },
   "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2027-01-01T17:12:21.783Z",
-  "active": true
- },
- {
-  "id": "source_down|rpn-38",
-  "rule": "source_down",
-  "severity": "info",
-  "t": "2027-01-01T13:21:53.814Z",
-  "persistent": true,
-  "subject": {
-   "type": "source",
-   "source": "rpn-38"
-  },
-  "title": {
-   "en": "Rospotrebnadzor · Irkutsk Oblast office unreachable (39 attempts)",
-   "zh": "俄消费者权益保护局 · 伊尔库茨克州分局无法访问（连续 39 次）"
-  },
-  "detail": {
-   "en": "UND_ERR_CONNECT_TIMEOUT",
-   "zh": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "firstSeen": "2026-10-07T21:36:44.769Z",
-  "lastSeen": "2027-01-01T17:12:21.783Z",
+  "lastSeen": "2027-01-01T17:22:21.621Z",
   "active": true
  },
  {
