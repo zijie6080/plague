@@ -2,6 +2,14 @@
  "rpn-telegram": {
   "runs": [
    {
+    "t": "2027-01-02T08:24:05.011Z",
+    "ok": true,
+    "ms": 552,
+    "n": 0,
+    "fresh": 0,
+    "status": 200
+   },
+   {
     "t": "2027-01-02T08:14:04.911Z",
     "ok": true,
     "ms": 535,
@@ -760,22 +768,14 @@
     "n": 0,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2027-01-01T16:21:31.630Z",
-    "ok": true,
-    "ms": 655,
-    "n": 0,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2027-01-02T08:14:04.911Z",
+  "lastRun": "2027-01-02T08:24:05.011Z",
   "lastStatus": 200,
-  "lastMs": 535,
+  "lastMs": 552,
   "lastError": null,
   "idle": false,
-  "lastOk": "2027-01-02T08:14:04.911Z",
+  "lastOk": "2027-01-02T08:24:05.011Z",
   "consecutiveFailures": 0,
   "lastItems": 0
  },
@@ -7801,6 +7801,14 @@
  "gnews-en": {
   "runs": [
    {
+    "t": "2027-01-02T08:24:05.295Z",
+    "ok": true,
+    "ms": 278,
+    "n": 2,
+    "fresh": 0,
+    "status": 200
+   },
+   {
     "t": "2027-01-02T08:14:07.596Z",
     "ok": true,
     "ms": 274,
@@ -8559,27 +8567,27 @@
     "n": 2,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2027-01-01T11:21:32.042Z",
-    "ok": true,
-    "ms": 205,
-    "n": 2,
-    "fresh": 0,
-    "status": 200
    }
   ],
-  "lastRun": "2027-01-02T08:14:07.596Z",
+  "lastRun": "2027-01-02T08:24:05.295Z",
   "lastStatus": 200,
-  "lastMs": 274,
+  "lastMs": 278,
   "lastError": null,
   "idle": false,
-  "lastOk": "2027-01-02T08:14:07.596Z",
+  "lastOk": "2027-01-02T08:24:05.295Z",
   "consecutiveFailures": 0,
-  "lastItems": 1
+  "lastItems": 2
  },
  "gnews-ru": {
   "runs": [
+   {
+    "t": "2027-01-02T08:24:05.444Z",
+    "ok": true,
+    "ms": 149,
+    "n": 0,
+    "fresh": 0,
+    "status": 200
+   },
    {
     "t": "2027-01-02T08:14:07.757Z",
     "ok": true,
@@ -9339,22 +9347,14 @@
     "n": 1,
     "fresh": 0,
     "status": 200
-   },
-   {
-    "t": "2027-01-01T10:00:58.266Z",
-    "ok": false,
-    "ms": 5432,
-    "n": 0,
-    "fresh": 0,
-    "status": 503
    }
   ],
-  "lastRun": "2027-01-02T08:14:07.757Z",
+  "lastRun": "2027-01-02T08:24:05.444Z",
   "lastStatus": 200,
-  "lastMs": 161,
+  "lastMs": 149,
   "lastError": null,
   "idle": false,
-  "lastOk": "2027-01-02T08:14:07.757Z",
+  "lastOk": "2027-01-02T08:24:05.444Z",
   "consecutiveFailures": 0,
   "lastItems": 0
  },
